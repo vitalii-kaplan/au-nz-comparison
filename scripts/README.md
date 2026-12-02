@@ -14,6 +14,10 @@ Without options, `reproduce_article.py` prepares the source data, runs the depen
 
 Use `--skip-preparation` only when the prepared AU/NZ tables already exist and are known to correspond to the current source inputs.
 
+Australian preparation defaults to `--au-scope higher-education`. To build source-label tables for the six course-based sectors in a separate directory, run `python3 -m scripts.prepare_australia --au-scope six-course-sectors`.
+
+Use `python3 scripts/reproduce_article.py --au-scope six-course-sectors --run-tests --build-pdf` to reproduce the CMS article. This mode prepares and harmonises the six-sector AU and pooled NZ inputs, runs the full analysis in an isolated workspace, saves the results and manifests under `data/results/cms-six-sector/`, and regenerates the CMS tables and figures. With `--build-pdf` it compiles `article_cms/manuscript.pdf`. The [CMS sector evidence notes](../article_cms/nz-sector-evidence.md) describe the scope. For `--skip-preparation`, supply the prepared source-label tables from a previous run or the standalone preparation commands.
+
 ## Preparation scripts
 
 - `prepare_new_zealand.py` builds and validates the four annual New Zealand source-label tables and their pooled table.

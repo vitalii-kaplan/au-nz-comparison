@@ -88,17 +88,30 @@ def generate_outputs(
         threshold = count["threshold_min_decisions_each"]
         mean = by_key[(threshold, "Paired t-test")]
         median = by_key[(threshold, "Wilcoxon signed-rank")]
+        median_lower_pp = float(median["ci_lower"]) * 100
+        median_lower = f"{median_lower_pp:.1f}"
+        if median_lower == "-0.0":
+            median_lower = f"{median_lower_pp:.2g}"
         paired_lines.append(
             f"{threshold} & {count['included_pairs']} & "
             f"{float(mean['effect_estimate'])*100:.1f} ({float(mean['ci_lower'])*100:.1f}, {float(mean['ci_upper'])*100:.1f}) & "
-            f"{float(median['effect_estimate'])*100:.1f} ({float(median['ci_lower'])*100:.1f}, {float(median['ci_upper'])*100:.1f}) & "
+            f"{float(median['effect_estimate'])*100:.1f} ({median_lower}, {float(median['ci_upper'])*100:.1f}) & "
             f"{int(count['included_au_decisions']):,} & {int(count['included_nz_decisions']):,} "
             + r"\\"
         )
+    paired_intervals_exclude_zero = all(
+        row["interval_excludes_null"] == "true"
+        for row in sensitivity
+        if row["method"] in ("Paired t-test", "Wilcoxon signed-rank")
+    )
+    paired_interval_note = (
+        " All displayed mean and median intervals exclude zero."
+        if paired_intervals_exclude_zero else ""
+    )
     paired_lines += [
         r"\bottomrule",
         r"\end{tabular}",
-        r"\parbox{0.94\textwidth}{\scriptsize Notes: Threshold 0 includes every pooled matched origin. All displayed mean and median intervals exclude zero. Differences are Australia minus New Zealand.}",
+        rf"\parbox{{0.94\textwidth}}{{\scriptsize Notes: Threshold 0 includes every pooled matched origin.{paired_interval_note} Differences are Australia minus New Zealand.}}",
         r"\end{table}",
     ]
 

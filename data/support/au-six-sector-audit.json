@@ -1,0 +1,234 @@
+{
+  "source_sha256": "d5c15a5f638339173575c6424dad8a83328f46bfc35dd46f7e89a14dd64b4045",
+  "baseline_matched_sha256": "14fab02d2e3f97169de9beb2ef521e668d2b68ea8f8755ff4950170d2e134faf",
+  "sectors": [
+    "Higher Education Sector",
+    "Independent ELICOS Sector",
+    "Non-Award Sector",
+    "Postgraduate Research Sector",
+    "Schools Sector",
+    "Vocational Education and Training Sector"
+  ],
+  "years": [
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "filters": {
+    "client_location": "Outside Australia",
+    "applicant_type": "Primary"
+  },
+  "funnel": {
+    "source_rows": 2046442,
+    "outside_rows": 1098276,
+    "outside_primary_rows": 834310,
+    "outside_primary_period_rows": 169476,
+    "selected_rows": 163318
+  },
+  "exclusions": [
+    {
+      "year": 2022,
+      "sector": "Higher Education Sector",
+      "label": "Not Specified",
+      "status": "unknown",
+      "grants": 0,
+      "refusals": 10,
+      "decisions": 10
+    },
+    {
+      "year": 2022,
+      "sector": "Higher Education Sector",
+      "label": "Refugee",
+      "status": "unknown",
+      "grants": 1,
+      "refusals": 0,
+      "decisions": 1
+    },
+    {
+      "year": 2022,
+      "sector": "Independent ELICOS Sector",
+      "label": "Not Specified",
+      "status": "unknown",
+      "grants": 0,
+      "refusals": 1,
+      "decisions": 1
+    },
+    {
+      "year": 2022,
+      "sector": "Non-Award Sector",
+      "label": "Netherlands Antilles",
+      "status": "unmatched",
+      "grants": 1,
+      "refusals": 0,
+      "decisions": 1
+    },
+    {
+      "year": 2022,
+      "sector": "Vocational Education and Training Sector",
+      "label": "Not Specified",
+      "status": "unknown",
+      "grants": 0,
+      "refusals": 7,
+      "decisions": 7
+    },
+    {
+      "year": 2023,
+      "sector": "Higher Education Sector",
+      "label": "Not Specified",
+      "status": "unknown",
+      "grants": 0,
+      "refusals": 10,
+      "decisions": 10
+    },
+    {
+      "year": 2023,
+      "sector": "Independent ELICOS Sector",
+      "label": "Not Specified",
+      "status": "unknown",
+      "grants": 0,
+      "refusals": 1,
+      "decisions": 1
+    },
+    {
+      "year": 2023,
+      "sector": "Vocational Education and Training Sector",
+      "label": "Not Specified",
+      "status": "unknown",
+      "grants": 0,
+      "refusals": 8,
+      "decisions": 8
+    },
+    {
+      "year": 2024,
+      "sector": "Higher Education Sector",
+      "label": "Not Specified",
+      "status": "unknown",
+      "grants": 0,
+      "refusals": 4,
+      "decisions": 4
+    },
+    {
+      "year": 2024,
+      "sector": "Independent ELICOS Sector",
+      "label": "Not Specified",
+      "status": "unknown",
+      "grants": 0,
+      "refusals": 7,
+      "decisions": 7
+    },
+    {
+      "year": 2024,
+      "sector": "Non-Award Sector",
+      "label": "Not Specified",
+      "status": "unknown",
+      "grants": 0,
+      "refusals": 1,
+      "decisions": 1
+    },
+    {
+      "year": 2024,
+      "sector": "Vocational Education and Training Sector",
+      "label": "Not Specified",
+      "status": "unknown",
+      "grants": 0,
+      "refusals": 6,
+      "decisions": 6
+    },
+    {
+      "year": 2025,
+      "sector": "Higher Education Sector",
+      "label": "Not Specified",
+      "status": "unknown",
+      "grants": 0,
+      "refusals": 3,
+      "decisions": 3
+    },
+    {
+      "year": 2025,
+      "sector": "Independent ELICOS Sector",
+      "label": "Not Specified",
+      "status": "unknown",
+      "grants": 0,
+      "refusals": 1,
+      "decisions": 1
+    },
+    {
+      "year": 2025,
+      "sector": "Vocational Education and Training Sector",
+      "label": "Not Specified",
+      "status": "unknown",
+      "grants": 0,
+      "refusals": 2,
+      "decisions": 2
+    }
+  ],
+  "raw_decisions": 1166181,
+  "au": {
+    "original": {
+      "origins": 192,
+      "decisions": 737424,
+      "grants": 639078
+    },
+    "six_sector": {
+      "origins": 205,
+      "decisions": 1166118,
+      "grants": 966283
+    }
+  },
+  "new_au_origins": [
+    "American Samoa",
+    "Andorra",
+    "Cuba",
+    "Equatorial Guinea",
+    "Gambia",
+    "Gibraltar",
+    "Guadeloupe",
+    "Guinea-Bissau",
+    "Mauritania",
+    "New Caledonia",
+    "New Zealand",
+    "Pitcairn",
+    "Republic of Moldova"
+  ],
+  "new_matched_origins": [
+    "Cuba",
+    "Gambia",
+    "Republic of Moldova"
+  ],
+  "original": {
+    "matched_origins": 173,
+    "mean_gap_pp": 16.321229112564282,
+    "median_gap_pp": 9.443352590088239,
+    "au_higher": 122,
+    "nz_higher": 32,
+    "equal": 19
+  },
+  "six_sector_fixed": {
+    "matched_origins": 173,
+    "mean_gap_pp": 10.189775080416752,
+    "median_gap_pp": 4.6729357465760675,
+    "au_higher": 104,
+    "nz_higher": 60,
+    "equal": 9
+  },
+  "six_sector_rematched": {
+    "matched_origins": 176,
+    "mean_gap_pp": 9.911564585153206,
+    "median_gap_pp": 4.4793250161451805,
+    "au_higher": 105,
+    "nz_higher": 62,
+    "equal": 9
+  },
+  "output_sha256": {
+    "comparison_by_origin.csv": "2b6c05001e3d681367703eb244aabdd060a74bb3fdc93ffe5412812d1d95bbf2",
+    "matched_country_2022-2025.csv": "54c218533c68ef86899f6647d266578177ce3b9115ba445f510bfc3ed43fdb99",
+    "matched_country_year.csv": "5760073a40a12d927898318018f20230ce6f662dc1d01d28ab407d15cb4458de",
+    "sector_summary.csv": "f1ac2536c7d17a6ad8f871971eb6fa5fbcdddb6d5a395bd8fe2aeff6e583e4d3",
+    "student_visa_decisions_2022-2025-m49.csv": "8c36c83500b2a363e4cb16e3b49e3bd03207573f9276ff0e84d48df1abe1bc7a",
+    "student_visa_decisions_2022-m49.csv": "d32ac9624b4248a8dc22c3fef3a2a369e9fa93f71d001ed9d309c784ab61d5f4",
+    "student_visa_decisions_2023-m49.csv": "1a2251ec80da47c7776e45c2b33a40472c1ca53c79777d15c6763b80d52c9163",
+    "student_visa_decisions_2024-m49.csv": "8f27f53349816e4288b5bc80c9b564c0dc8215b7c784de01f8cadf0b846bee8e",
+    "student_visa_decisions_2025-m49.csv": "fab7583bcb21932981ebfee2534d6b6303e3834bd9d13b06d4ea86a998f97a02"
+  }
+}

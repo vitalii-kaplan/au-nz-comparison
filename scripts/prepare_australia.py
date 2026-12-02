@@ -29,6 +29,20 @@ FILTERS = {
     "applicant_type": "Primary",
     "sector": "Higher Education Sector",
 }
+BASELINE_SCOPE = "higher-education"
+SIX_SECTOR_SCOPE = "six-course-sectors"
+SIX_COURSE_SECTORS = (
+    FILTERS["sector"],
+    "Independent ELICOS Sector",
+    "Non-Award Sector",
+    "Postgraduate Research Sector",
+    "Schools Sector",
+    "Vocational Education and Training Sector",
+)
+SECTOR_SCOPES = {
+    BASELINE_SCOPE: (FILTERS["sector"],),
+    SIX_SECTOR_SCOPE: SIX_COURSE_SECTORS,
+}
 OUTPUT_COLUMNS = [
     "Country",
     "Number approved",
@@ -56,9 +70,22 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", type=Path, default=DEFAULT_INPUT)
     parser.add_argument("--schema", type=Path, default=DEFAULT_SCHEMA)
-    parser.add_argument("--output-dir", type=Path, default=DEFAULT_OUTPUT_DIR)
-    parser.add_argument("--report", type=Path, default=DEFAULT_REPORT)
-    return parser.parse_args()
+    parser.add_argument("--output-dir", type=Path)
+    parser.add_argument("--report", type=Path)
+    parser.add_argument(
+        "--au-scope", choices=SECTOR_SCOPES, default=BASELINE_SCOPE,
+        help="Australian sector coverage (default: %(default)s)",
+    )
+    args = parser.parse_args()
+    if args.au_scope == SIX_SECTOR_SCOPE:
+        args.output_dir = args.output_dir or DEFAULT_OUTPUT_DIR / SIX_SECTOR_SCOPE
+        args.report = args.report or DEFAULT_REPORT.with_name("australia-six-course-sectors-preparation-audit.json")
+        if args.output_dir.resolve() == DEFAULT_OUTPUT_DIR.resolve() or args.report.resolve() == DEFAULT_REPORT.resolve():
+            parser.error("Six-sector preparation requires a separate output directory and report")
+    else:
+        args.output_dir = args.output_dir or DEFAULT_OUTPUT_DIR
+        args.report = args.report or DEFAULT_REPORT
+    return args
 
 
 def display_path(path: Path) -> str:
@@ -172,7 +199,14 @@ def sha256(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def extract(input_path: Path) -> tuple[dict[int, list[dict[str, Any]]], dict[str, Any]]:
+def extract(
+    input_path: Path, *, au_scope: str = BASELINE_SCOPE
+) -> tuple[dict[int, list[dict[str, Any]]], dict[str, Any]]:
+    sectors = SECTOR_SCOPES[au_scope]
+    sector_funnel_key = (
+        "outside_primary_higher_education_rows"
+        if au_scope == BASELINE_SCOPE else "outside_primary_six_course_sectors_rows"
+    )
     annual_totals: dict[int, dict[str, list[int]]] = {
         year: defaultdict(lambda: [0, 0, 0]) for year in TARGET_YEARS
     }
@@ -180,7 +214,7 @@ def extract(input_path: Path) -> tuple[dict[int, list[dict[str, Any]]], dict[str
         "source_rows": 0,
         "outside_australia_rows": 0,
         "outside_primary_rows": 0,
-        "outside_primary_higher_education_rows": 0,
+        sector_funnel_key: 0,
         "selected_calendar_year_rows": 0,
     }
     source_reconciliation_failures = 0
@@ -220,9 +254,9 @@ def extract(input_path: Path) -> tuple[dict[int, list[dict[str, Any]]], dict[str
             if row["applicant_type"] != FILTERS["applicant_type"]:
                 continue
             funnel["outside_primary_rows"] += 1
-            if row["sector"] != FILTERS["sector"]:
+            if row["sector"] not in sectors:
                 continue
-            funnel["outside_primary_higher_education_rows"] += 1
+            funnel[sector_funnel_key] += 1
 
             year = calendar_year(
                 row["financial_year_of_decision"], row["month"], line=line_number
@@ -295,7 +329,7 @@ def extract(input_path: Path) -> tuple[dict[int, list[dict[str, Any]]], dict[str
     audit = {
         "source_file": display_path(input_path),
         "source_sha256": sha256(input_path),
-        "filters": FILTERS,
+        "filters": FILTERS if au_scope == BASELINE_SCOPE else {**FILTERS, "sector": list(sectors)},
         "calendar_year_rule": {
             "M01_M06": "financial-year starting year (July-December)",
             "M07_M12": "financial-year starting year plus one (January-June)",
@@ -325,7 +359,7 @@ def combine_annual_rows(
 def main() -> int:
     args = parse_args()
     validate_schema(args.schema)
-    annual_rows, audit = extract(args.input)
+    annual_rows, audit = extract(args.input, au_scope=args.au_scope)
     combined_rows = combine_annual_rows(annual_rows)
 
     output_files: list[dict[str, Any]] = []

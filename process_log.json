@@ -897,6 +897,202 @@
         "article_cms/README.md",
         "process_log.json"
       ]
+    },
+    {
+      "id": "041",
+      "date": "2026-12-02",
+      "phase": "cms_design_audit",
+      "status": "exploratory",
+      "summary": "Audited study population comparability and checked sensitivity to Australian sector selection on fixed matched-origin support.",
+      "verification": [
+        "Reproduced baseline Australian grant and decision counts for all 173 matched origins from source rows before comparing broader sector coverage.",
+        "Checked published INZ visa-category coverage and existing annual matched results."
+      ],
+      "artifacts": [
+        "article_cms/design-audit.md"
+      ]
+    },
+    {
+      "id": "042",
+      "date": "2026-12-02",
+      "phase": "cms_improvements_and_nz_source_verification",
+      "status": "statically_validated",
+      "summary": "Recorded the author's Australian sample-selection concern and the design audit findings in Improvements.md.",
+      "verification": [
+        "Checked the four official INZ annual releases and the four extracted CSV headers. All pool visa categories within nationality and year, with no education-sector breakdown.",
+        "Confirmed that the 2025 description explicitly lists Foreign Government Supported Student visas. The underlying coverage change remains unverified."
+      ],
+      "artifacts": [
+        "article_cms/Improvements.md",
+        "process_log.json"
+      ]
+    },
+    {
+      "id": "043",
+      "date": "2026-12-02",
+      "phase": "cms_nz_au_category_crosswalk",
+      "status": "statically_validated",
+      "summary": "Documented possible overlaps between the published NZ visa categories and Australian student visa sectors.",
+      "verification": [
+        "Checked visa eligibility and course coverage against Immigration New Zealand and the Australian Home Affairs sector glossary.",
+        "Recorded that the pooled NZ releases cannot quantify or assign decisions to Australian sectors."
+      ],
+      "artifacts": [
+        "article_cms/Improvements.md",
+        "process_log.json"
+      ]
+    },
+    {
+      "id": "044",
+      "date": "2026-12-02",
+      "phase": "cms_exact_australian_filters",
+      "status": "empirically_verified",
+      "summary": "Converted the sector crosswalk to exact Australian CSV values and documented the primary-applicant restriction.",
+      "verification": [
+        "Enumerated applicant types and primary-applicant sector values in the Australian source CSV for offshore decisions in calendar years 2022–2025.",
+        "Checked the Australian primary and secondary criteria and the INZ coverage definition against the separate Dependent Child Student Visa."
+      ],
+      "artifacts": [
+        "article_cms/Improvements.md",
+        "process_log.json"
+      ]
+    },
+    {
+      "id": "045",
+      "date": "2026-12-02",
+      "phase": "cms_six_sector_comparison",
+      "status": "empirically_verified",
+      "summary": "Computed sector shares and grant rates and rebuilt the alternative Australian and matched tables for six course-based sectors.",
+      "verification": [
+        "Verified the immutable Australian input digest and reproduced baseline Australian annual country counts and the canonical pooled matched table.",
+        "Reconciled selected grants, refusals and decisions to the normalised outputs plus audited exclusions.",
+        "Ran the comparison twice and verified identical output hashes."
+      ],
+      "artifacts": [
+        "src/compare_au_course_sectors.py",
+        "data/results/robustness/au-six-sector/",
+        "data/support/au-six-sector-audit.json",
+        "article_cms/Improvements.md"
+      ]
+    },
+    {
+      "id": "046",
+      "date": "2026-12-02",
+      "phase": "cms_six_sector_source_evidence",
+      "status": "statically_validated",
+      "summary": "Preserved the original INZ coverage descriptions in local source HTML and documented the evidence for each Australian sector.",
+      "verification": [
+        "Rechecked the four live annual releases and compared their named coverage with the local source snapshots.",
+        "Verified the local HTML byte-for-byte against the original files in the study's Zenodo archive.",
+        "Grounded the six-sector crosswalk in official course and visa definitions, with limits on evidence of actual sector representation."
+      ],
+      "artifacts": [
+        "article_cms/nz-sector-evidence.md",
+        "article_cms/sources/inz/",
+        "article_cms/Improvements.md"
+      ]
+    },
+    {
+      "id": "047",
+      "date": "2026-12-02",
+      "phase": "cms_sector_comparison_integration",
+      "status": "empirically_verified",
+      "summary": "Integrated the sourced course-sector crosswalk and the six-sector sensitivity results into the CMS manuscript.",
+      "changes": [
+        "Added an Australian scope option for Higher Education and six course-based sectors to preparation and reproduction.",
+        "Added the crosswalk to Data, reported the fixed and recomputed match results in Sensitivity Analysis, and defined the descriptive validity and sector-coverage limits.",
+        "Rebuilt the CMS PDF and updated the AI disclosure."
+      ],
+      "verification": [
+        "Ran all 32 existing tests and completed the six-sector reproduction route using existing prepared inputs.",
+        "Verified the Higher Education preparation files against the original files byte-for-byte and reconciled the six-sector decision totals.",
+        "Checked the compiled manuscript and inspected the rendered crosswalk."
+      ],
+      "artifacts": [
+        "article_cms/manuscript.tex",
+        "article_cms/manuscript.pdf",
+        "article_cms/bibliography.bib",
+        "article_cms/README.md",
+        "scripts/prepare_australia.py",
+        "scripts/reproduce_article.py",
+        "src/compare_au_course_sectors.py",
+        "data/support/australia-six-course-sectors-preparation-audit.json"
+      ]
+    },
+    {
+      "id": "048",
+      "date": "2026-12-02",
+      "phase": "cms_six_sector_primary_analysis",
+      "status": "empirically_verified",
+      "summary": "Rebuilt the CMS article around the six-course-sector Australian population as its sole analysis scope.",
+      "changes": [
+        "Ran the complete analysis on six-sector Australian and pooled New Zealand data in an isolated workspace.",
+        "Regenerated CMS tables and figures and updated the manuscript throughout to the 176-origin comparison.",
+        "Updated the interpretation of the adjusted model and threshold results to reflect their new confidence intervals.",
+        "Routed the six-sector reproduction option to the CMS manuscript and scoped its generated results and manifests."
+      ],
+      "verification": [
+        "All 19 analysis stages and all 32 repository tests passed.",
+        "Checked manuscript wording and rendered PDF against the new results and scanned for superseded Higher Education figures.",
+        "Confirmed the original preprint and its tracked analytical manifests were unchanged."
+      ],
+      "artifacts": [
+        "article_cms/manuscript.tex",
+        "article_cms/manuscript.pdf",
+        "article_cms/tables/",
+        "article_cms/figures/",
+        "scripts/reproduce_article.py",
+        "data/results/cms-six-sector/"
+      ]
+    },
+    {
+      "id": "049",
+      "date": "2026-12-02",
+      "phase": "cms_remaining_study_improvements",
+      "status": "exploratory",
+      "summary": "Updated the CMS improvement notes to reflect the six-sector study and prioritised the remaining checks.",
+      "verification": [
+        "Checked the current six-sector annual, pooled and adjusted outputs.",
+        "Computed descriptive checks on the existing matched tables for the 167 eligible model origins and the 121 origins matched in all four years."
+      ],
+      "artifacts": [
+        "article_cms/Improvements.md",
+        "article_cms/README.md"
+      ]
+    },
+    {
+      "id": "050",
+      "date": "2026-12-02",
+      "phase": "cms_temporal_scope",
+      "status": "statically_validated",
+      "summary": "Reserved year-to-year analysis for the next study using the six-sector dataset.",
+      "verification": [
+        "Checked the conclusion and limitations in the rebuilt CMS PDF and moved annual checks out of the CMS improvement priorities."
+      ],
+      "artifacts": [
+        "article_cms/manuscript.tex",
+        "article_cms/manuscript.pdf",
+        "article_cms/Improvements.md",
+        "article_cms/README.md"
+      ]
+    },
+    {
+      "id": "051",
+      "date": "2026-12-02",
+      "phase": "cms_review_draft_freeze",
+      "status": "empirically_verified",
+      "summary": "Aligned the abstract and conclusion, clarified uncertainty assumptions, and froze the first simulated review draft.",
+      "verification": [
+        "Verified hashes for 64 registered analytical and publication artifacts and compared all 14 imported assets with the generated versions.",
+        "Checked six-sector summary statistics and preparation counts against manuscript values and inspected the rebuilt PDF text."
+      ],
+      "artifacts": [
+        "article_cms/manuscript.tex",
+        "article_cms/manuscript.pdf",
+        "article_cms/review/draft-01.md",
+        "article_cms/review/draft-01.pdf",
+        "article_cms/review/draft-01.sha256"
+      ]
     }
   ]
 }

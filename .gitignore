@@ -42,6 +42,7 @@ data/prepared/**/*.parquet
 data/results/**/*.csv
 data/results/**/*.parquet
 data/results/**/*.sqlite
+data/results/cms-six-sector/
 
 # LaTeX build artifacts.
 article/*.aux

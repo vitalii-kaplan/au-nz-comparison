@@ -1,0 +1,186 @@
+{
+  "source_file": "data/original/australia/student_visa_grant_rates_2005_2026-02-28.csv",
+  "source_sha256": "d5c15a5f638339173575c6424dad8a83328f46bfc35dd46f7e89a14dd64b4045",
+  "filters": {
+    "client_location": "Outside Australia",
+    "applicant_type": "Primary",
+    "sector": [
+      "Higher Education Sector",
+      "Independent ELICOS Sector",
+      "Non-Award Sector",
+      "Postgraduate Research Sector",
+      "Schools Sector",
+      "Vocational Education and Training Sector"
+    ]
+  },
+  "calendar_year_rule": {
+    "M01_M06": "financial-year starting year (July-December)",
+    "M07_M12": "financial-year starting year plus one (January-June)"
+  },
+  "target_calendar_years": [
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "filter_funnel": {
+    "source_rows": 2046442,
+    "outside_australia_rows": 1098276,
+    "outside_primary_rows": 834310,
+    "outside_primary_six_course_sectors_rows": 804836,
+    "selected_calendar_year_rows": 163318
+  },
+  "source_reconciliation_failures": 0,
+  "selected_source_rate_failures": 0,
+  "annual": [
+    {
+      "calendar_year": 2022,
+      "selected_source_rows": 42922,
+      "country_rows": 191,
+      "number_approved": 248239,
+      "number_declined": 51251,
+      "total_applications_legacy_decision_total": 299490,
+      "financial_years_used": [
+        "2021-22",
+        "2022-23"
+      ],
+      "months_used": [
+        "M01 Jul",
+        "M02 Aug",
+        "M03 Sep",
+        "M04 Oct",
+        "M05 Nov",
+        "M06 Dec",
+        "M07 Jan",
+        "M08 Feb",
+        "M09 Mar",
+        "M10 Apr",
+        "M11 May",
+        "M12 Jun"
+      ]
+    },
+    {
+      "calendar_year": 2023,
+      "selected_source_rows": 45265,
+      "country_rows": 192,
+      "number_approved": 296870,
+      "number_declined": 76035,
+      "total_applications_legacy_decision_total": 372905,
+      "financial_years_used": [
+        "2022-23",
+        "2023-24"
+      ],
+      "months_used": [
+        "M01 Jul",
+        "M02 Aug",
+        "M03 Sep",
+        "M04 Oct",
+        "M05 Nov",
+        "M06 Dec",
+        "M07 Jan",
+        "M08 Feb",
+        "M09 Mar",
+        "M10 Apr",
+        "M11 May",
+        "M12 Jun"
+      ]
+    },
+    {
+      "calendar_year": 2024,
+      "selected_source_rows": 38393,
+      "country_rows": 186,
+      "number_approved": 223993,
+      "number_declined": 44269,
+      "total_applications_legacy_decision_total": 268262,
+      "financial_years_used": [
+        "2023-24",
+        "2024-25"
+      ],
+      "months_used": [
+        "M01 Jul",
+        "M02 Aug",
+        "M03 Sep",
+        "M04 Oct",
+        "M05 Nov",
+        "M06 Dec",
+        "M07 Jan",
+        "M08 Feb",
+        "M09 Mar",
+        "M10 Apr",
+        "M11 May",
+        "M12 Jun"
+      ]
+    },
+    {
+      "calendar_year": 2025,
+      "selected_source_rows": 36738,
+      "country_rows": 188,
+      "number_approved": 197183,
+      "number_declined": 28341,
+      "total_applications_legacy_decision_total": 225524,
+      "financial_years_used": [
+        "2024-25",
+        "2025-26 to 30 April 2026"
+      ],
+      "months_used": [
+        "M01 Jul",
+        "M02 Aug",
+        "M03 Sep",
+        "M04 Oct",
+        "M05 Nov",
+        "M06 Dec",
+        "M07 Jan",
+        "M08 Feb",
+        "M09 Mar",
+        "M10 Apr",
+        "M11 May",
+        "M12 Jun"
+      ]
+    }
+  ],
+  "status": "passed",
+  "schema_file": "data/schema.json",
+  "outputs": [
+    {
+      "period": "2022",
+      "file": "data/prepared/australia/six-course-sectors/student_visa_decisions_2022.csv",
+      "sha256": "7d800d8d4a8d451889b4b73c5cc83e57cd49344da15814637a90c119b73e6216"
+    },
+    {
+      "period": "2023",
+      "file": "data/prepared/australia/six-course-sectors/student_visa_decisions_2023.csv",
+      "sha256": "b5109f04d75c238038f235aae55e9a3b922f8306ab528a6316de64d877daa695"
+    },
+    {
+      "period": "2024",
+      "file": "data/prepared/australia/six-course-sectors/student_visa_decisions_2024.csv",
+      "sha256": "9d7c326967b15ba8612b6a25825f6bbc7c6aad303807af62a65d2c18a8724c49"
+    },
+    {
+      "period": "2025",
+      "file": "data/prepared/australia/six-course-sectors/student_visa_decisions_2025.csv",
+      "sha256": "adc83d1036a714bfd3eafd6248e783cb6867045f6310e9ca0144bda39c53f785"
+    },
+    {
+      "period": "2022-2025",
+      "file": "data/prepared/australia/six-course-sectors/student_visa_decisions_2022-2025.csv",
+      "sha256": "0a3b7ed81b41a2ef991f258efaddcf33e35e4eb908e15b6413863bca4dce1750"
+    }
+  ],
+  "combined": {
+    "country_rows": 208,
+    "number_approved": 966285,
+    "number_declined": 199896,
+    "total_applications_legacy_decision_total": 1166181
+  },
+  "validation": {
+    "source_counts_reconcile": true,
+    "source_rates_reconcile": true,
+    "annual_aggregation_conserves_counts": true,
+    "combined_aggregation_conserves_annual_counts": true,
+    "output_columns_match_schema": true,
+    "country_keys_unique_within_each_output": true,
+    "country_keys_sorted": true,
+    "prepared_rates_recalculated_from_aggregated_counts": true
+  }
+}

@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+from math import ceil, floor
 import csv
 import hashlib
 import json
@@ -132,7 +133,7 @@ Destination test & {p_format(coefficient['p_value'])} \\
 \begin{{tikzpicture}}
 \begin{{axis}}[
   width=0.88\linewidth, height=5.2cm,
-  xmin=-2, xmax=18, ymin=0.5, ymax=1.5,
+  xmin={min(-2, floor(difference_lower)-1)}, xmax={max(18, ceil(difference_upper)+1)}, ymin=0.5, ymax=1.5,
   xlabel={{Difference (percentage points)}},
   ytick={{1}}, yticklabels={{{{AU--NZ}}}},
   title={{(b) Probability contrast}},

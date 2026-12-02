@@ -12,13 +12,16 @@ For initial submission, CMS lists editable LaTeX as an accepted main manuscript 
 
 Journal requirements were checked on 2 December 2026. Recheck the instructions before submission.
 
+The CMS draft uses six Australian course-based sectors throughout and includes a sourced [sector crosswalk](nz-sector-evidence.md). The analyses cover 176 matched origins. Recreate the results, tables, figures and PDF with `python3 scripts/reproduce_article.py --au-scope six-course-sectors --run-tests --build-pdf` from the repository root. The [preparation and reproduction instructions](../scripts/README.md) explain the output locations.
+
 ## Article and public record
 
 - Title: *Comparison of Student Visa Decision Outcomes Between Australia and New Zealand Across Applicant-Origin Countries*
 - Published preprint DOI: [10.5281/zenodo.23739706](https://doi.org/10.5281/zenodo.23739706)
 - Concept DOI: [10.5281/zenodo.23739705](https://doi.org/10.5281/zenodo.23739705)
 - Zenodo status verified through the public API on 2 December 2026: version 1.0, published 28 October 2026, open access, CC BY 4.0, resource type `Preprint`.
-- Current manuscript source: [`../article/article.tex`](../article/article.tex)
+- CMS manuscript source: [`manuscript.tex`](manuscript.tex)
+- Archived preprint source: [`../article/article.tex`](../article/article.tex)
 
 Springer Nature states that posting a preprint is not prior publication and does not prevent journal consideration. The preprint DOI and licence must be disclosed during submission. If the journal article is published, the Zenodo record should be updated with the journal citation, DOI, and URL.
 
@@ -67,8 +70,8 @@ The following findings are based on the repository state inspected on 2 December
 | Area | Current state | Required action |
 | --- | --- | --- |
 | Journal format | `../article/article.tex` uses the LLNCS class and bibliography style. | Create a CMS-specific working copy using the current Springer Nature template and journal citation style. Do not overwrite the preprint source. |
-| Word limit | `texcount` reports 7,679 words before the generated bibliography. Extracted text from the current PDF is about 9,923 words, so the submission is likely over the 9,000-word inclusive limit. | Establish a reproducible journal-count method, then reduce the manuscript to a safe margin below 9,000 words including references. |
-| Review anonymity | The current title page contains the author, email, ORCID, and preprint DOI. The text and bibliography identify the public repository and earlier author work. | Produce a separate title page and an anonymized review manuscript/package according to the live submission workflow. Preserve necessary source and data citations while avoiding gratuitous identity cues. Record the preprint DOI in the portal and cover letter. |
+| Word limit | The 9,000-word inclusive audit is pending for the revised six-sector draft. | Establish a reproducible journal-count method, then reduce the manuscript to a safe margin below 9,000 words including references. |
+| Review anonymity | The working draft contains the author, email and ORCID. The text and bibliography identify the public repository and earlier author work. | Produce a separate title page and an anonymized review package according to the live submission workflow. Preserve necessary source and data citations. Record the earlier preprint and its DOI in the portal and cover letter. |
 | Declarations | The CMS draft includes the required headings and an AI-use statement for CMS preparation. | Confirm the full AI-use statement against the history of the submitted version. |
 | Data and code availability | The draft identifies the dataset DOI and the repository with reproduction instructions. | Add the exact release or commit for the submission if available. |
 | Figures and tables | Publication artifacts are generated as LaTeX inputs under `../article/figures/` and `../article/tables/`. | Check title and legend limits, monochrome table rules, final dimensions, embedded fonts, and whether each figure needs a separate upload file. |
@@ -77,7 +80,11 @@ The following findings are based on the repository state inspected on 2 December
 
 ## Submission to-do plan
 
-- [ ] 1. Verify and freeze the evidence base.
+See [Improvements.md](Improvements.md#3-remaining-priorities-for-the-six-sector-study) for the remaining study-design and interpretation checks before simulated review.
+
+The CMS manuscript reports the pooled six-sector comparison. Year-to-year analysis and origin-composition weighting belong to the next study, which will use the same dataset.
+
+- [x] 1. Verify and freeze the evidence base.
 - [x] 2. Create the CMS manuscript draft.
 - [x] 3. Add the Declarations section.
 - [ ] 4. Simulate peer review and record the findings and responses.
@@ -111,6 +118,7 @@ Completion gate: a CMS-formatted draft builds cleanly without altering scientifi
 
 ### 4. Simulate peer review and record the findings and responses
 
+- Use [frozen review draft 01](review/draft-01.md), which identifies the exact PDF and its build inputs.
 - Have Codex act as a simulated CMS reviewer on a versioned draft before any word-limit cuts. Assess journal fit, the contribution to migration studies, data comparability, methods, the link between evidence and claims, limitations, and presentation. Use [the repository's statistical reviewer instructions](../agents/STATISTICS_REVIEWER.md) for the statistical assessment.
 - Create `review/round-01-reviewer-report.md` for the manuscript version reviewed, an editorial recommendation, and numbered major and minor comments with section references and requested changes.
 - Create `review/round-01-author-response.md` for point-by-point responses, planned actions, and the locations of any revisions once applied. Add separate numbered files for further rounds as needed.
