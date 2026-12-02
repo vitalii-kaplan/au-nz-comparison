@@ -816,6 +816,87 @@
         "README.md",
         "process_log.json"
       ]
+    },
+    {
+      "id": "037",
+      "date": "2026-12-02",
+      "phase": "cms_submission_planning",
+      "status": "statically_validated",
+      "summary": "Created a journal-specific workspace and evidence-based preparation plan for submitting the matched-origin article to Comparative Migration Studies.",
+      "changes": [
+        "Created article_cms/README.md with the verified Original Article requirements, journal-fit assessment, current-manuscript gap audit, staged preparation plan, completion gates, and proposed submission-package structure.",
+        "Kept article/article.tex and all scientific results unchanged while reserving article_cms/ for venue-specific derivatives.",
+        "Recorded the published preprint DOI, concept DOI, version, publication date, access status, and licence from the live Zenodo record."
+      ],
+      "verification": [
+        "Checked the live CMS aims and scope, submission guidelines, Original Article requirements, pre-submission checklist, and Springer journal policies on 2 December 2026.",
+        "Verified through the Zenodo API that 10.5281/zenodo.23739706 is the open CC BY 4.0 version 1.0 preprint published on 28 October 2026.",
+        "Inspected the current LLNCS manuscript, author metadata, bibliography, public repository references, generated tables and figures, and absence of a CMS Declarations section.",
+        "Measured 7,679 words with texcount before the generated bibliography and approximately 9,923 words in extracted PDF text, identifying the 9,000-word inclusive limit as a preparation gate."
+      ],
+      "artifacts": [
+        "article_cms/README.md",
+        "process_log.json"
+      ]
+    },
+    {
+      "id": "038",
+      "date": "2026-12-02",
+      "phase": "cms_submission_plan_revision",
+      "status": "statically_validated",
+      "summary": "Updated the CMS submission checklist to schedule declarations and simulated peer review before the word-count reduction.",
+      "changes": [
+        "Added an ordered Markdown checklist in article_cms/README.md.",
+        "Specified separate simulated reviewer and author response files for each review round."
+      ],
+      "verification": [
+        "Checked that declarations and simulated peer review precede the 9,000-word reduction in both the checklist and the detailed plan."
+      ],
+      "artifacts": [
+        "article_cms/README.md",
+        "process_log.json"
+      ]
+    },
+    {
+      "id": "039",
+      "date": "2026-12-02",
+      "phase": "cms_manuscript_formatting",
+      "status": "empirically_verified",
+      "summary": "Built the CMS manuscript copy with the official Springer Nature LaTeX template.",
+      "changes": [
+        "Ported the manuscript front matter and citations to the Springer Nature class and author–year bibliography style.",
+        "Copied the bibliography, tables, and figure sources. Adjusted two figure layouts for the template width.",
+        "Updated the CMS checklist and documented the submission guidance for editable LaTeX sources."
+      ],
+      "verification": [
+        "Built the 40-page A4 PDF from a clean copy of the CMS sources using pdfLaTeX and BibTeX in TeX Live 2024.",
+        "Checked the final log for unresolved citations, references, and overfull boxes. Inspected rendered title, table, and figure pages.",
+        "Confirmed that the copied bibliography and tables match the source files byte for byte."
+      ],
+      "artifacts": [
+        "article_cms/",
+        "process_log.json"
+      ]
+    },
+    {
+      "id": "040",
+      "date": "2026-12-02",
+      "phase": "cms_declarations",
+      "status": "empirically_verified",
+      "summary": "Added author-confirmed declarations and documented Codex assistance with the CMS draft.",
+      "changes": [
+        "Added the dataset DOI, repository reference, sole-author contributions, and statements on funding, competing interests, and acknowledgements.",
+        "Added an AI-use statement for CMS manuscript preparation and updated the checklist."
+      ],
+      "verification": [
+        "Checked Springer Nature's current AI manuscript preparation policy and confirmed the new declarations in the rebuilt 41-page PDF."
+      ],
+      "artifacts": [
+        "article_cms/manuscript.tex",
+        "article_cms/manuscript.pdf",
+        "article_cms/README.md",
+        "process_log.json"
+      ]
     }
   ]
 }
