@@ -1,0 +1,11 @@
+model,diagnostic,value,interpretation
+pooled_country_fixed_effects,converged,true,IRLS convergence status
+pooled_country_fixed_effects,iterations,5,IRLS iterations
+pooled_country_fixed_effects,covariance_method,country-cluster-robust sandwich (CR1),coefficient uncertainty estimator
+pooled_country_fixed_effects,reference_destination,NZ,factor reference level
+pooled_country_fixed_effects,outcome_invariant_countries_excluded,9,countries with all approvals or all declines across included observations
+pooled_country_fixed_effects,excluded_country_names,Belize;Cabo Verde;Iceland;Liechtenstein;Marshall Islands;Palau;Saint Lucia;Suriname;Togo,auditable list of outcome-invariant exclusions
+pooled_country_fixed_effects,extreme_fitted_probabilities,0,"fitted values outside [1e-6, 1-1e-6]"
+pooled_country_fixed_effects,captured_warnings,none,all model warnings captured during fitting
+pooled_country_fixed_effects,separation_check,passed: finite coefficients and SEs; absolute values <= 25,unresolved complete or quasi-complete separation screen
+pooled_country_fixed_effects,overdispersion_ratio,53.3387788228938,Pearson chi-square divided by residual degrees of freedom

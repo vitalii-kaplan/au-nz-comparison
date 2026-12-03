@@ -1,0 +1,1386 @@
+destination_code,destination_country,year,origin_country,positive_decisions,negative_decisions,decision_total,approval_rate
+AU,Australia,2022,Afghanistan,11,9,20,0.55
+AU,Australia,2022,Albania,12,17,29,0.41379310344827586
+AU,Australia,2022,Algeria,7,7,14,0.5
+AU,Australia,2022,Andorra,8,1,9,0.8888888888888888
+AU,Australia,2022,Angola,0,1,1,0.0
+AU,Australia,2022,Antigua and Barbuda,2,0,2,1.0
+AU,Australia,2022,Argentina,1272,27,1299,0.9792147806004619
+AU,Australia,2022,Armenia,9,2,11,0.8181818181818182
+AU,Australia,2022,Austria,215,3,218,0.9862385321100917
+AU,Australia,2022,Azerbaijan,19,1,20,0.95
+AU,Australia,2022,Bahamas,3,2,5,0.6
+AU,Australia,2022,Bahrain,7,1,8,0.875
+AU,Australia,2022,Bangladesh,3098,269,3367,0.9201069201069201
+AU,Australia,2022,Belarus,13,3,16,0.8125
+AU,Australia,2022,Belgium,282,4,286,0.986013986013986
+AU,Australia,2022,Belize,1,0,1,1.0
+AU,Australia,2022,Bermuda,1,0,1,1.0
+AU,Australia,2022,Bhutan,3493,1354,4847,0.7206519496595832
+AU,Australia,2022,Bolivia (Plurinational State of),51,3,54,0.9444444444444444
+AU,Australia,2022,Bosnia and Herzegovina,7,0,7,1.0
+AU,Australia,2022,Botswana,35,4,39,0.8974358974358975
+AU,Australia,2022,Brazil,9910,137,10047,0.9863640887827212
+AU,Australia,2022,Brunei Darussalam,119,1,120,0.9916666666666667
+AU,Australia,2022,Bulgaria,22,1,23,0.9565217391304348
+AU,Australia,2022,Burkina Faso,0,1,1,0.0
+AU,Australia,2022,Burundi,8,4,12,0.6666666666666666
+AU,Australia,2022,Cambodia,1216,108,1324,0.918429003021148
+AU,Australia,2022,Cameroon,8,14,22,0.36363636363636365
+AU,Australia,2022,Canada,1707,14,1721,0.9918651946542708
+AU,Australia,2022,Chad,0,1,1,0.0
+AU,Australia,2022,Chile,2779,207,2986,0.9306764902880107
+AU,Australia,2022,China,49863,2739,52602,0.9479297365119197
+AU,Australia,2022,"China, Hong Kong Special Administrative Region",4167,121,4288,0.9717817164179104
+AU,Australia,2022,"China, Macao Special Administrative Region",139,4,143,0.972027972027972
+AU,Australia,2022,Colombia,16108,967,17075,0.9433674963396779
+AU,Australia,2022,Comoros,3,0,3,1.0
+AU,Australia,2022,Congo,0,1,1,0.0
+AU,Australia,2022,Costa Rica,27,2,29,0.9310344827586207
+AU,Australia,2022,Croatia,16,1,17,0.9411764705882353
+AU,Australia,2022,Cuba,7,6,13,0.5384615384615384
+AU,Australia,2022,Cyprus,8,2,10,0.8
+AU,Australia,2022,Czechia,209,0,209,1.0
+AU,Australia,2022,Côte d’Ivoire,3,3,6,0.5
+AU,Australia,2022,Democratic People's Republic of Korea,1,0,1,1.0
+AU,Australia,2022,Democratic Republic of the Congo,11,3,14,0.7857142857142857
+AU,Australia,2022,Denmark,652,2,654,0.9969418960244648
+AU,Australia,2022,Dominica,6,0,6,1.0
+AU,Australia,2022,Dominican Republic,14,1,15,0.9333333333333333
+AU,Australia,2022,Ecuador,681,26,707,0.9632248939179632
+AU,Australia,2022,Egypt,256,243,499,0.5130260521042084
+AU,Australia,2022,El Salvador,32,2,34,0.9411764705882353
+AU,Australia,2022,Equatorial Guinea,1,0,1,1.0
+AU,Australia,2022,Eritrea,3,2,5,0.6
+AU,Australia,2022,Estonia,28,1,29,0.9655172413793104
+AU,Australia,2022,Ethiopia,112,11,123,0.9105691056910569
+AU,Australia,2022,Fiji,1471,148,1619,0.9085855466337245
+AU,Australia,2022,Finland,158,2,160,0.9875
+AU,Australia,2022,France,1601,44,1645,0.9732522796352584
+AU,Australia,2022,Gambia,0,1,1,0.0
+AU,Australia,2022,Georgia,3,1,4,0.75
+AU,Australia,2022,Germany,2898,20,2918,0.9931459904043866
+AU,Australia,2022,Ghana,150,68,218,0.6880733944954128
+AU,Australia,2022,Greece,23,4,27,0.8518518518518519
+AU,Australia,2022,Grenada,1,0,1,1.0
+AU,Australia,2022,Guatemala,62,2,64,0.96875
+AU,Australia,2022,Guinea,2,0,2,1.0
+AU,Australia,2022,Guinea-Bissau,0,2,2,0.0
+AU,Australia,2022,Haiti,3,0,3,1.0
+AU,Australia,2022,Honduras,14,1,15,0.9333333333333333
+AU,Australia,2022,Hungary,74,2,76,0.9736842105263158
+AU,Australia,2022,Iceland,16,0,16,1.0
+AU,Australia,2022,India,31596,14655,46251,0.6831419861192191
+AU,Australia,2022,Indonesia,6873,572,7445,0.9231699126930826
+AU,Australia,2022,Iran (Islamic Republic of),710,40,750,0.9466666666666667
+AU,Australia,2022,Iraq,33,12,45,0.7333333333333333
+AU,Australia,2022,Ireland,234,5,239,0.9790794979079498
+AU,Australia,2022,Israel,25,3,28,0.8928571428571429
+AU,Australia,2022,Italy,1368,59,1427,0.9586545199719692
+AU,Australia,2022,Jamaica,5,0,5,1.0
+AU,Australia,2022,Japan,5322,26,5348,0.9951383694839192
+AU,Australia,2022,Jordan,106,29,135,0.7851851851851852
+AU,Australia,2022,Kazakhstan,79,4,83,0.9518072289156626
+AU,Australia,2022,Kenya,2590,353,2943,0.8800543662928983
+AU,Australia,2022,Kiribati,75,0,75,1.0
+AU,Australia,2022,Kosovo,7,1,8,0.875
+AU,Australia,2022,Kuwait,161,6,167,0.9640718562874252
+AU,Australia,2022,Kyrgyzstan,23,2,25,0.92
+AU,Australia,2022,Lao People's Democratic Republic,413,111,524,0.7881679389312977
+AU,Australia,2022,Latvia,16,2,18,0.8888888888888888
+AU,Australia,2022,Lebanon,141,98,239,0.5899581589958159
+AU,Australia,2022,Lesotho,2,0,2,1.0
+AU,Australia,2022,Liberia,5,8,13,0.38461538461538464
+AU,Australia,2022,Libya,2,0,2,1.0
+AU,Australia,2022,Liechtenstein,4,0,4,1.0
+AU,Australia,2022,Lithuania,242,16,258,0.937984496124031
+AU,Australia,2022,Luxembourg,15,1,16,0.9375
+AU,Australia,2022,Madagascar,7,2,9,0.7777777777777778
+AU,Australia,2022,Malawi,25,7,32,0.78125
+AU,Australia,2022,Malaysia,5086,418,5504,0.9240552325581395
+AU,Australia,2022,Maldives,71,1,72,0.9861111111111112
+AU,Australia,2022,Mali,0,1,1,0.0
+AU,Australia,2022,Malta,8,0,8,1.0
+AU,Australia,2022,Marshall Islands,26,0,26,1.0
+AU,Australia,2022,Mauritius,486,74,560,0.8678571428571429
+AU,Australia,2022,Mexico,1700,40,1740,0.9770114942528736
+AU,Australia,2022,Micronesia (Federated States of),33,0,33,1.0
+AU,Australia,2022,Monaco,3,0,3,1.0
+AU,Australia,2022,Mongolia,889,162,1051,0.845861084681256
+AU,Australia,2022,Montenegro,4,0,4,1.0
+AU,Australia,2022,Morocco,13,6,19,0.6842105263157895
+AU,Australia,2022,Mozambique,16,0,16,1.0
+AU,Australia,2022,Myanmar,918,569,1487,0.6173503698722259
+AU,Australia,2022,Namibia,7,0,7,1.0
+AU,Australia,2022,Naoero,63,2,65,0.9692307692307692
+AU,Australia,2022,Nepal,21844,10971,32815,0.6656711869571842
+AU,Australia,2022,Netherlands (Kingdom of the),642,3,645,0.9953488372093023
+AU,Australia,2022,New Caledonia,3,0,3,1.0
+AU,Australia,2022,Nicaragua,6,0,6,1.0
+AU,Australia,2022,Niger,3,0,3,1.0
+AU,Australia,2022,Nigeria,1171,367,1538,0.7613784135240572
+AU,Australia,2022,North Macedonia,34,2,36,0.9444444444444444
+AU,Australia,2022,Norway,1573,5,1578,0.9968314321926489
+AU,Australia,2022,Oman,54,2,56,0.9642857142857143
+AU,Australia,2022,Pakistan,5853,6222,12075,0.48472049689440994
+AU,Australia,2022,Palau,21,0,21,1.0
+AU,Australia,2022,Panama,23,0,23,1.0
+AU,Australia,2022,Papua New Guinea,581,37,618,0.9401294498381877
+AU,Australia,2022,Paraguay,69,1,70,0.9857142857142858
+AU,Australia,2022,Peru,908,43,951,0.9547844374342797
+AU,Australia,2022,Philippines,9529,2975,12504,0.7620761356365963
+AU,Australia,2022,Pitcairn,1,0,1,1.0
+AU,Australia,2022,Poland,193,8,201,0.9601990049751243
+AU,Australia,2022,Portugal,155,7,162,0.9567901234567902
+AU,Australia,2022,Puerto Rico,2,0,2,1.0
+AU,Australia,2022,Qatar,5,3,8,0.625
+AU,Australia,2022,Republic of Korea,2929,103,3032,0.9660290237467019
+AU,Australia,2022,Republic of Moldova,1,2,3,0.3333333333333333
+AU,Australia,2022,Romania,51,6,57,0.8947368421052632
+AU,Australia,2022,Russian Federation,282,33,315,0.8952380952380953
+AU,Australia,2022,Rwanda,14,12,26,0.5384615384615384
+AU,Australia,2022,Saint Helena,3,0,3,1.0
+AU,Australia,2022,Saint Kitts and Nevis,3,0,3,1.0
+AU,Australia,2022,Samoa,68,0,68,1.0
+AU,Australia,2022,San Marino,1,0,1,1.0
+AU,Australia,2022,Saudi Arabia,813,34,847,0.9598583234946871
+AU,Australia,2022,Senegal,2,0,2,1.0
+AU,Australia,2022,Serbia,23,1,24,0.9583333333333334
+AU,Australia,2022,Seychelles,8,1,9,0.8888888888888888
+AU,Australia,2022,Sierra Leone,11,8,19,0.5789473684210527
+AU,Australia,2022,Singapore,2696,39,2735,0.9857404021937842
+AU,Australia,2022,Sint Maarten (Dutch part),1,0,1,1.0
+AU,Australia,2022,Slovakia,160,2,162,0.9876543209876543
+AU,Australia,2022,Slovenia,20,2,22,0.9090909090909091
+AU,Australia,2022,Solomon Islands,135,1,136,0.9926470588235294
+AU,Australia,2022,Somalia,1,6,7,0.14285714285714285
+AU,Australia,2022,South Africa,345,34,379,0.9102902374670184
+AU,Australia,2022,South Sudan,2,2,4,0.5
+AU,Australia,2022,Spain,2962,72,3034,0.976268951878708
+AU,Australia,2022,Sri Lanka,4140,362,4502,0.9195912927587738
+AU,Australia,2022,State of Palestine,17,2,19,0.8947368421052632
+AU,Australia,2022,Sudan,9,2,11,0.8181818181818182
+AU,Australia,2022,Suriname,1,0,1,1.0
+AU,Australia,2022,Sweden,642,4,646,0.9938080495356038
+AU,Australia,2022,Switzerland,510,5,515,0.9902912621359223
+AU,Australia,2022,Syrian Arab Republic,11,6,17,0.6470588235294118
+AU,Australia,2022,Taiwan,1984,69,2053,0.9663906478324403
+AU,Australia,2022,Tajikistan,0,1,1,0.0
+AU,Australia,2022,Thailand,11425,4419,15844,0.7210931582933603
+AU,Australia,2022,Timor-Leste,151,0,151,1.0
+AU,Australia,2022,Togo,0,4,4,0.0
+AU,Australia,2022,Tonga,187,1,188,0.9946808510638298
+AU,Australia,2022,Trinidad and Tobago,4,0,4,1.0
+AU,Australia,2022,Tunisia,8,3,11,0.7272727272727273
+AU,Australia,2022,Turkmenistan,1,0,1,1.0
+AU,Australia,2022,Tuvalu,22,1,23,0.9565217391304348
+AU,Australia,2022,Türkiye,1851,596,2447,0.7564364527993461
+AU,Australia,2022,Uganda,120,12,132,0.9090909090909091
+AU,Australia,2022,Ukraine,23,2,25,0.92
+AU,Australia,2022,United Arab Emirates,104,7,111,0.9369369369369369
+AU,Australia,2022,United Kingdom of Great Britain and Northern Ireland,1595,39,1634,0.9761321909424725
+AU,Australia,2022,United Republic of Tanzania,39,8,47,0.8297872340425532
+AU,Australia,2022,United States of America,3751,19,3770,0.9949602122015915
+AU,Australia,2022,Uruguay,104,5,109,0.9541284403669725
+AU,Australia,2022,Uzbekistan,35,30,65,0.5384615384615384
+AU,Australia,2022,Vanuatu,40,5,45,0.8888888888888888
+AU,Australia,2022,Venezuela (Bolivarian Republic of),62,19,81,0.7654320987654321
+AU,Australia,2022,Viet Nam,8241,534,8775,0.9391452991452991
+AU,Australia,2022,Yemen,18,1,19,0.9473684210526315
+AU,Australia,2022,Zambia,60,17,77,0.7792207792207793
+AU,Australia,2022,Zimbabwe,488,150,638,0.7648902821316614
+AU,Australia,2023,Afghanistan,15,8,23,0.6521739130434783
+AU,Australia,2023,Albania,14,14,28,0.5
+AU,Australia,2023,Algeria,7,3,10,0.7
+AU,Australia,2023,Andorra,5,0,5,1.0
+AU,Australia,2023,Angola,0,1,1,0.0
+AU,Australia,2023,Antigua and Barbuda,2,0,2,1.0
+AU,Australia,2023,Argentina,1079,26,1105,0.9764705882352941
+AU,Australia,2023,Armenia,7,0,7,1.0
+AU,Australia,2023,Austria,181,1,182,0.9945054945054945
+AU,Australia,2023,Azerbaijan,33,15,48,0.6875
+AU,Australia,2023,Bahamas,3,0,3,1.0
+AU,Australia,2023,Bahrain,8,0,8,1.0
+AU,Australia,2023,Bangladesh,6564,1221,7785,0.843159922928709
+AU,Australia,2023,Barbados,1,0,1,1.0
+AU,Australia,2023,Belarus,7,0,7,1.0
+AU,Australia,2023,Belgium,287,1,288,0.9965277777777778
+AU,Australia,2023,Belize,2,0,2,1.0
+AU,Australia,2023,Benin,3,1,4,0.75
+AU,Australia,2023,Bermuda,1,0,1,1.0
+AU,Australia,2023,Bhutan,7126,1637,8763,0.8131918292822093
+AU,Australia,2023,Bolivia (Plurinational State of),66,20,86,0.7674418604651163
+AU,Australia,2023,Bosnia and Herzegovina,12,0,12,1.0
+AU,Australia,2023,Botswana,61,8,69,0.8840579710144928
+AU,Australia,2023,Brazil,9792,226,10018,0.9774406069075664
+AU,Australia,2023,Brunei Darussalam,84,1,85,0.9882352941176471
+AU,Australia,2023,Bulgaria,23,2,25,0.92
+AU,Australia,2023,Burkina Faso,1,0,1,1.0
+AU,Australia,2023,Burundi,6,7,13,0.46153846153846156
+AU,Australia,2023,Cabo Verde,1,0,1,1.0
+AU,Australia,2023,Cambodia,1127,153,1280,0.88046875
+AU,Australia,2023,Cameroon,10,14,24,0.4166666666666667
+AU,Australia,2023,Canada,1447,17,1464,0.9883879781420765
+AU,Australia,2023,Chad,2,0,2,1.0
+AU,Australia,2023,Chile,2597,229,2826,0.918966737438075
+AU,Australia,2023,China,70835,4855,75690,0.9358567842515524
+AU,Australia,2023,"China, Hong Kong Special Administrative Region",2891,94,2985,0.9685092127303182
+AU,Australia,2023,"China, Macao Special Administrative Region",166,4,170,0.9764705882352941
+AU,Australia,2023,Colombia,17685,2036,19721,0.8967597991988235
+AU,Australia,2023,Congo,1,2,3,0.3333333333333333
+AU,Australia,2023,Costa Rica,31,1,32,0.96875
+AU,Australia,2023,Croatia,17,0,17,1.0
+AU,Australia,2023,Cuba,3,0,3,1.0
+AU,Australia,2023,Cyprus,10,2,12,0.8333333333333334
+AU,Australia,2023,Czechia,173,4,177,0.9774011299435028
+AU,Australia,2023,Côte d’Ivoire,3,1,4,0.75
+AU,Australia,2023,Democratic People's Republic of Korea,1,1,2,0.5
+AU,Australia,2023,Democratic Republic of the Congo,7,7,14,0.5
+AU,Australia,2023,Denmark,734,1,735,0.998639455782313
+AU,Australia,2023,Djibouti,1,0,1,1.0
+AU,Australia,2023,Dominica,5,0,5,1.0
+AU,Australia,2023,Dominican Republic,14,1,15,0.9333333333333333
+AU,Australia,2023,Ecuador,1766,202,1968,0.8973577235772358
+AU,Australia,2023,Egypt,200,788,988,0.20242914979757085
+AU,Australia,2023,El Salvador,35,1,36,0.9722222222222222
+AU,Australia,2023,Equatorial Guinea,0,1,1,0.0
+AU,Australia,2023,Eritrea,2,2,4,0.5
+AU,Australia,2023,Estonia,19,7,26,0.7307692307692307
+AU,Australia,2023,Eswatini,2,1,3,0.6666666666666666
+AU,Australia,2023,Ethiopia,135,20,155,0.8709677419354839
+AU,Australia,2023,Fiji,2637,712,3349,0.7873992236488504
+AU,Australia,2023,Finland,113,2,115,0.9826086956521739
+AU,Australia,2023,France,1685,52,1737,0.970063327576281
+AU,Australia,2023,French Polynesia,1,0,1,1.0
+AU,Australia,2023,Gabon,1,2,3,0.3333333333333333
+AU,Australia,2023,Gambia,3,0,3,1.0
+AU,Australia,2023,Georgia,4,0,4,1.0
+AU,Australia,2023,Germany,2494,13,2507,0.9948145193458316
+AU,Australia,2023,Ghana,167,117,284,0.5880281690140845
+AU,Australia,2023,Gibraltar,1,0,1,1.0
+AU,Australia,2023,Greece,22,0,22,1.0
+AU,Australia,2023,Grenada,1,0,1,1.0
+AU,Australia,2023,Guatemala,64,2,66,0.9696969696969697
+AU,Australia,2023,Guinea,1,1,2,0.5
+AU,Australia,2023,Guinea-Bissau,0,1,1,0.0
+AU,Australia,2023,Haiti,2,0,2,1.0
+AU,Australia,2023,Honduras,12,3,15,0.8
+AU,Australia,2023,Hungary,56,1,57,0.9824561403508771
+AU,Australia,2023,Iceland,18,0,18,1.0
+AU,Australia,2023,India,45534,22491,68025,0.6693715545755237
+AU,Australia,2023,Indonesia,6295,703,6998,0.8995427264932838
+AU,Australia,2023,Iran (Islamic Republic of),1226,60,1286,0.9533437013996889
+AU,Australia,2023,Iraq,20,25,45,0.4444444444444444
+AU,Australia,2023,Ireland,184,5,189,0.9735449735449735
+AU,Australia,2023,Israel,44,2,46,0.9565217391304348
+AU,Australia,2023,Italy,1257,54,1311,0.9588100686498856
+AU,Australia,2023,Jamaica,5,0,5,1.0
+AU,Australia,2023,Japan,5880,48,5928,0.9919028340080972
+AU,Australia,2023,Jordan,135,57,192,0.703125
+AU,Australia,2023,Kazakhstan,65,3,68,0.9558823529411765
+AU,Australia,2023,Kenya,5003,3035,8038,0.6224185120676785
+AU,Australia,2023,Kiribati,52,4,56,0.9285714285714286
+AU,Australia,2023,Kosovo,1,0,1,1.0
+AU,Australia,2023,Kuwait,184,3,187,0.983957219251337
+AU,Australia,2023,Kyrgyzstan,18,5,23,0.782608695652174
+AU,Australia,2023,Lao People's Democratic Republic,525,136,661,0.794251134644478
+AU,Australia,2023,Latvia,19,4,23,0.8260869565217391
+AU,Australia,2023,Lebanon,142,111,253,0.5612648221343873
+AU,Australia,2023,Liberia,1,16,17,0.058823529411764705
+AU,Australia,2023,Liechtenstein,4,0,4,1.0
+AU,Australia,2023,Lithuania,212,16,228,0.9298245614035088
+AU,Australia,2023,Luxembourg,17,0,17,1.0
+AU,Australia,2023,Madagascar,8,8,16,0.5
+AU,Australia,2023,Malawi,32,18,50,0.64
+AU,Australia,2023,Malaysia,4213,422,4635,0.9089536138079828
+AU,Australia,2023,Maldives,86,3,89,0.9662921348314607
+AU,Australia,2023,Malta,5,0,5,1.0
+AU,Australia,2023,Marshall Islands,20,0,20,1.0
+AU,Australia,2023,Mauritania,0,2,2,0.0
+AU,Australia,2023,Mauritius,527,124,651,0.8095238095238095
+AU,Australia,2023,Mexico,1982,60,2042,0.970617042115573
+AU,Australia,2023,Micronesia (Federated States of),31,1,32,0.96875
+AU,Australia,2023,Monaco,1,0,1,1.0
+AU,Australia,2023,Mongolia,1856,659,2515,0.7379721669980119
+AU,Australia,2023,Morocco,43,20,63,0.6825396825396826
+AU,Australia,2023,Mozambique,6,2,8,0.75
+AU,Australia,2023,Myanmar,334,255,589,0.567062818336163
+AU,Australia,2023,Namibia,6,0,6,1.0
+AU,Australia,2023,Naoero,42,1,43,0.9767441860465116
+AU,Australia,2023,Nepal,14530,11975,26505,0.5481984531220524
+AU,Australia,2023,Netherlands (Kingdom of the),539,4,543,0.992633517495396
+AU,Australia,2023,New Caledonia,0,1,1,0.0
+AU,Australia,2023,New Zealand,2,0,2,1.0
+AU,Australia,2023,Nicaragua,5,1,6,0.8333333333333334
+AU,Australia,2023,Niger,1,2,3,0.3333333333333333
+AU,Australia,2023,Nigeria,935,862,1797,0.5203116304952699
+AU,Australia,2023,North Macedonia,47,3,50,0.94
+AU,Australia,2023,Norway,1628,4,1632,0.9975490196078431
+AU,Australia,2023,Oman,66,3,69,0.9565217391304348
+AU,Australia,2023,Pakistan,9219,8846,18065,0.5103238306116801
+AU,Australia,2023,Palau,37,0,37,1.0
+AU,Australia,2023,Panama,23,1,24,0.9583333333333334
+AU,Australia,2023,Papua New Guinea,583,89,672,0.8675595238095238
+AU,Australia,2023,Paraguay,87,2,89,0.9775280898876404
+AU,Australia,2023,Peru,1037,139,1176,0.8818027210884354
+AU,Australia,2023,Philippines,14724,5795,20519,0.7175788293776499
+AU,Australia,2023,Pitcairn,1,0,1,1.0
+AU,Australia,2023,Poland,189,11,200,0.945
+AU,Australia,2023,Portugal,158,6,164,0.9634146341463414
+AU,Australia,2023,Puerto Rico,2,0,2,1.0
+AU,Australia,2023,Qatar,3,1,4,0.75
+AU,Australia,2023,Republic of Korea,2454,91,2545,0.9642436149312377
+AU,Australia,2023,Republic of Moldova,3,3,6,0.5
+AU,Australia,2023,Romania,49,3,52,0.9423076923076923
+AU,Australia,2023,Russian Federation,306,53,359,0.8523676880222841
+AU,Australia,2023,Rwanda,21,11,32,0.65625
+AU,Australia,2023,Réunion,3,0,3,1.0
+AU,Australia,2023,Saint Helena,1,0,1,1.0
+AU,Australia,2023,Saint Kitts and Nevis,2,0,2,1.0
+AU,Australia,2023,Saint Lucia,2,0,2,1.0
+AU,Australia,2023,Samoa,70,1,71,0.9859154929577465
+AU,Australia,2023,San Marino,4,1,5,0.8
+AU,Australia,2023,Saudi Arabia,1360,25,1385,0.9819494584837545
+AU,Australia,2023,Senegal,3,1,4,0.75
+AU,Australia,2023,Serbia,18,1,19,0.9473684210526315
+AU,Australia,2023,Seychelles,6,0,6,1.0
+AU,Australia,2023,Sierra Leone,12,19,31,0.3870967741935484
+AU,Australia,2023,Singapore,2347,22,2369,0.990713381173491
+AU,Australia,2023,Sint Maarten (Dutch part),1,0,1,1.0
+AU,Australia,2023,Slovakia,102,3,105,0.9714285714285714
+AU,Australia,2023,Slovenia,17,0,17,1.0
+AU,Australia,2023,Solomon Islands,80,7,87,0.9195402298850575
+AU,Australia,2023,Somalia,0,3,3,0.0
+AU,Australia,2023,South Africa,281,56,337,0.8338278931750742
+AU,Australia,2023,South Sudan,1,11,12,0.08333333333333333
+AU,Australia,2023,Spain,2985,62,3047,0.9796521168362323
+AU,Australia,2023,Sri Lanka,6695,723,7418,0.9025343758425451
+AU,Australia,2023,State of Palestine,30,4,34,0.8823529411764706
+AU,Australia,2023,Sudan,11,7,18,0.6111111111111112
+AU,Australia,2023,Suriname,1,0,1,1.0
+AU,Australia,2023,Sweden,529,6,535,0.9887850467289719
+AU,Australia,2023,Switzerland,580,2,582,0.9965635738831615
+AU,Australia,2023,Syrian Arab Republic,14,5,19,0.7368421052631579
+AU,Australia,2023,Taiwan,1823,56,1879,0.9701969132517296
+AU,Australia,2023,Tajikistan,2,0,2,1.0
+AU,Australia,2023,Thailand,5998,2552,8550,0.7015204678362573
+AU,Australia,2023,Timor-Leste,130,1,131,0.9923664122137404
+AU,Australia,2023,Togo,0,2,2,0.0
+AU,Australia,2023,Tonga,104,8,112,0.9285714285714286
+AU,Australia,2023,Trinidad and Tobago,5,0,5,1.0
+AU,Australia,2023,Tunisia,7,3,10,0.7
+AU,Australia,2023,Turkmenistan,5,3,8,0.625
+AU,Australia,2023,Tuvalu,34,0,34,1.0
+AU,Australia,2023,Türkiye,2403,991,3394,0.7080141426045964
+AU,Australia,2023,Uganda,127,64,191,0.6649214659685864
+AU,Australia,2023,Ukraine,41,7,48,0.8541666666666666
+AU,Australia,2023,United Arab Emirates,173,5,178,0.9719101123595506
+AU,Australia,2023,United Kingdom of Great Britain and Northern Ireland,1476,31,1507,0.9794293297942933
+AU,Australia,2023,United Republic of Tanzania,38,19,57,0.6666666666666666
+AU,Australia,2023,United States of America,4284,23,4307,0.9946598560482934
+AU,Australia,2023,Uruguay,85,5,90,0.9444444444444444
+AU,Australia,2023,Uzbekistan,78,81,159,0.49056603773584906
+AU,Australia,2023,Vanuatu,64,2,66,0.9696969696969697
+AU,Australia,2023,Venezuela (Bolivarian Republic of),113,58,171,0.6608187134502924
+AU,Australia,2023,Viet Nam,12169,2045,14214,0.8561277613620374
+AU,Australia,2023,Yemen,19,4,23,0.8260869565217391
+AU,Australia,2023,Zambia,48,29,77,0.6233766233766234
+AU,Australia,2023,Zimbabwe,503,284,787,0.639135959339263
+AU,Australia,2024,Afghanistan,5,6,11,0.45454545454545453
+AU,Australia,2024,Albania,6,5,11,0.5454545454545454
+AU,Australia,2024,Algeria,7,2,9,0.7777777777777778
+AU,Australia,2024,American Samoa,1,0,1,1.0
+AU,Australia,2024,Andorra,3,0,3,1.0
+AU,Australia,2024,Angola,0,1,1,0.0
+AU,Australia,2024,Antigua and Barbuda,1,0,1,1.0
+AU,Australia,2024,Argentina,576,57,633,0.909952606635071
+AU,Australia,2024,Armenia,7,1,8,0.875
+AU,Australia,2024,Austria,185,1,186,0.9946236559139785
+AU,Australia,2024,Azerbaijan,12,6,18,0.6666666666666666
+AU,Australia,2024,Bahamas,1,0,1,1.0
+AU,Australia,2024,Bahrain,5,0,5,1.0
+AU,Australia,2024,Bangladesh,8123,577,8700,0.9336781609195403
+AU,Australia,2024,Barbados,5,0,5,1.0
+AU,Australia,2024,Belarus,4,0,4,1.0
+AU,Australia,2024,Belgium,250,6,256,0.9765625
+AU,Australia,2024,Benin,1,0,1,1.0
+AU,Australia,2024,Bhutan,1723,401,2124,0.8112052730696798
+AU,Australia,2024,Bolivia (Plurinational State of),36,16,52,0.6923076923076923
+AU,Australia,2024,Bosnia and Herzegovina,5,1,6,0.8333333333333334
+AU,Australia,2024,Botswana,65,8,73,0.8904109589041096
+AU,Australia,2024,Brazil,5528,502,6030,0.9167495854063018
+AU,Australia,2024,Brunei Darussalam,111,1,112,0.9910714285714286
+AU,Australia,2024,Bulgaria,25,1,26,0.9615384615384616
+AU,Australia,2024,Burkina Faso,1,1,2,0.5
+AU,Australia,2024,Burundi,1,2,3,0.3333333333333333
+AU,Australia,2024,Cabo Verde,1,0,1,1.0
+AU,Australia,2024,Cambodia,1384,122,1506,0.9189907038512616
+AU,Australia,2024,Cameroon,4,12,16,0.25
+AU,Australia,2024,Canada,1797,13,1810,0.992817679558011
+AU,Australia,2024,Chad,0,1,1,0.0
+AU,Australia,2024,Chile,1359,106,1465,0.9276450511945392
+AU,Australia,2024,China,75853,4003,79856,0.949872270086155
+AU,Australia,2024,"China, Hong Kong Special Administrative Region",2836,95,2931,0.9675878539747527
+AU,Australia,2024,"China, Macao Special Administrative Region",168,2,170,0.9882352941176471
+AU,Australia,2024,Colombia,2675,2919,5594,0.478190918841616
+AU,Australia,2024,Comoros,3,0,3,1.0
+AU,Australia,2024,Costa Rica,20,1,21,0.9523809523809523
+AU,Australia,2024,Croatia,21,0,21,1.0
+AU,Australia,2024,Cuba,1,4,5,0.2
+AU,Australia,2024,Cyprus,13,2,15,0.8666666666666667
+AU,Australia,2024,Czechia,163,9,172,0.9476744186046512
+AU,Australia,2024,Côte d’Ivoire,2,0,2,1.0
+AU,Australia,2024,Democratic Republic of the Congo,4,7,11,0.36363636363636365
+AU,Australia,2024,Denmark,729,1,730,0.9986301369863013
+AU,Australia,2024,Djibouti,2,0,2,1.0
+AU,Australia,2024,Dominica,3,0,3,1.0
+AU,Australia,2024,Dominican Republic,11,2,13,0.8461538461538461
+AU,Australia,2024,Ecuador,850,483,1333,0.6376594148537135
+AU,Australia,2024,Egypt,104,85,189,0.5502645502645502
+AU,Australia,2024,El Salvador,11,1,12,0.9166666666666666
+AU,Australia,2024,Equatorial Guinea,1,0,1,1.0
+AU,Australia,2024,Eritrea,1,0,1,1.0
+AU,Australia,2024,Estonia,11,1,12,0.9166666666666666
+AU,Australia,2024,Eswatini,3,0,3,1.0
+AU,Australia,2024,Ethiopia,110,12,122,0.9016393442622951
+AU,Australia,2024,Fiji,939,342,1281,0.7330210772833724
+AU,Australia,2024,Finland,138,1,139,0.9928057553956835
+AU,Australia,2024,France,1798,57,1855,0.9692722371967655
+AU,Australia,2024,French Polynesia,1,0,1,1.0
+AU,Australia,2024,Gambia,3,0,3,1.0
+AU,Australia,2024,Georgia,9,1,10,0.9
+AU,Australia,2024,Germany,2946,10,2956,0.996617050067659
+AU,Australia,2024,Ghana,86,73,159,0.5408805031446541
+AU,Australia,2024,Greece,25,1,26,0.9615384615384616
+AU,Australia,2024,Guadeloupe,1,0,1,1.0
+AU,Australia,2024,Guatemala,54,4,58,0.9310344827586207
+AU,Australia,2024,Guinea,1,0,1,1.0
+AU,Australia,2024,Guinea-Bissau,0,1,1,0.0
+AU,Australia,2024,Haiti,2,0,2,1.0
+AU,Australia,2024,Honduras,10,1,11,0.9090909090909091
+AU,Australia,2024,Hungary,52,4,56,0.9285714285714286
+AU,Australia,2024,Iceland,16,0,16,1.0
+AU,Australia,2024,India,32229,10052,42281,0.7622572786830965
+AU,Australia,2024,Indonesia,7058,345,7403,0.953397271376469
+AU,Australia,2024,Iran (Islamic Republic of),946,113,1059,0.8932955618508026
+AU,Australia,2024,Iraq,18,13,31,0.5806451612903226
+AU,Australia,2024,Ireland,207,3,210,0.9857142857142858
+AU,Australia,2024,Israel,34,3,37,0.918918918918919
+AU,Australia,2024,Italy,1271,53,1324,0.9599697885196374
+AU,Australia,2024,Jamaica,7,1,8,0.875
+AU,Australia,2024,Japan,5651,55,5706,0.9903610234840519
+AU,Australia,2024,Jordan,102,57,159,0.6415094339622641
+AU,Australia,2024,Kazakhstan,80,29,109,0.7339449541284404
+AU,Australia,2024,Kenya,958,1780,2738,0.34989043097151207
+AU,Australia,2024,Kiribati,88,1,89,0.9887640449438202
+AU,Australia,2024,Kosovo,7,1,8,0.875
+AU,Australia,2024,Kuwait,250,3,253,0.9881422924901185
+AU,Australia,2024,Kyrgyzstan,6,5,11,0.5454545454545454
+AU,Australia,2024,Lao People's Democratic Republic,300,88,388,0.7731958762886598
+AU,Australia,2024,Latvia,18,3,21,0.8571428571428571
+AU,Australia,2024,Lebanon,63,49,112,0.5625
+AU,Australia,2024,Lesotho,3,0,3,1.0
+AU,Australia,2024,Liberia,2,0,2,1.0
+AU,Australia,2024,Libya,1,0,1,1.0
+AU,Australia,2024,Liechtenstein,4,0,4,1.0
+AU,Australia,2024,Lithuania,168,21,189,0.8888888888888888
+AU,Australia,2024,Luxembourg,26,1,27,0.9629629629629629
+AU,Australia,2024,Madagascar,8,0,8,1.0
+AU,Australia,2024,Malawi,16,4,20,0.8
+AU,Australia,2024,Malaysia,4106,157,4263,0.9631714754867464
+AU,Australia,2024,Maldives,99,1,100,0.99
+AU,Australia,2024,Mali,1,1,2,0.5
+AU,Australia,2024,Malta,9,0,9,1.0
+AU,Australia,2024,Marshall Islands,7,0,7,1.0
+AU,Australia,2024,Mauritania,1,0,1,1.0
+AU,Australia,2024,Mauritius,459,69,528,0.8693181818181818
+AU,Australia,2024,Mexico,1820,45,1865,0.9758713136729222
+AU,Australia,2024,Micronesia (Federated States of),24,0,24,1.0
+AU,Australia,2024,Monaco,2,0,2,1.0
+AU,Australia,2024,Mongolia,635,463,1098,0.5783242258652095
+AU,Australia,2024,Morocco,41,16,57,0.7192982456140351
+AU,Australia,2024,Mozambique,14,1,15,0.9333333333333333
+AU,Australia,2024,Myanmar,138,133,271,0.5092250922509225
+AU,Australia,2024,Namibia,3,1,4,0.75
+AU,Australia,2024,Naoero,46,1,47,0.9787234042553191
+AU,Australia,2024,Nepal,8272,2284,10556,0.7836301629405078
+AU,Australia,2024,Netherlands (Kingdom of the),549,1,550,0.9981818181818182
+AU,Australia,2024,New Caledonia,1,0,1,1.0
+AU,Australia,2024,Nicaragua,3,2,5,0.6
+AU,Australia,2024,Niger,0,2,2,0.0
+AU,Australia,2024,Nigeria,209,416,625,0.3344
+AU,Australia,2024,North Macedonia,25,6,31,0.8064516129032258
+AU,Australia,2024,Norway,1723,2,1725,0.998840579710145
+AU,Australia,2024,Oman,92,0,92,1.0
+AU,Australia,2024,Pakistan,2923,7003,9926,0.2944791456780173
+AU,Australia,2024,Palau,6,0,6,1.0
+AU,Australia,2024,Panama,26,1,27,0.9629629629629629
+AU,Australia,2024,Papua New Guinea,688,108,796,0.864321608040201
+AU,Australia,2024,Paraguay,59,1,60,0.9833333333333333
+AU,Australia,2024,Peru,428,236,664,0.6445783132530121
+AU,Australia,2024,Philippines,4720,4598,9318,0.506546469199399
+AU,Australia,2024,Poland,174,6,180,0.9666666666666667
+AU,Australia,2024,Portugal,148,6,154,0.961038961038961
+AU,Australia,2024,Qatar,5,0,5,1.0
+AU,Australia,2024,Republic of Korea,3046,89,3135,0.9716108452950558
+AU,Australia,2024,Republic of Moldova,0,2,2,0.0
+AU,Australia,2024,Romania,51,1,52,0.9807692307692307
+AU,Australia,2024,Russian Federation,229,21,250,0.916
+AU,Australia,2024,Rwanda,14,4,18,0.7777777777777778
+AU,Australia,2024,Réunion,1,1,2,0.5
+AU,Australia,2024,Saint Kitts and Nevis,5,0,5,1.0
+AU,Australia,2024,Saint Lucia,1,0,1,1.0
+AU,Australia,2024,Samoa,59,0,59,1.0
+AU,Australia,2024,San Marino,4,0,4,1.0
+AU,Australia,2024,Sao Tome and Principe,1,0,1,1.0
+AU,Australia,2024,Saudi Arabia,1047,20,1067,0.9812558575445174
+AU,Australia,2024,Senegal,1,2,3,0.3333333333333333
+AU,Australia,2024,Serbia,14,1,15,0.9333333333333333
+AU,Australia,2024,Seychelles,7,2,9,0.7777777777777778
+AU,Australia,2024,Sierra Leone,4,9,13,0.3076923076923077
+AU,Australia,2024,Singapore,2554,39,2593,0.9849595063632858
+AU,Australia,2024,Sint Maarten (Dutch part),1,0,1,1.0
+AU,Australia,2024,Slovakia,67,4,71,0.9436619718309859
+AU,Australia,2024,Slovenia,10,1,11,0.9090909090909091
+AU,Australia,2024,Solomon Islands,138,7,145,0.9517241379310345
+AU,Australia,2024,Somalia,0,1,1,0.0
+AU,Australia,2024,South Africa,247,36,283,0.872791519434629
+AU,Australia,2024,South Sudan,2,7,9,0.2222222222222222
+AU,Australia,2024,Spain,2437,57,2494,0.9771451483560545
+AU,Australia,2024,Sri Lanka,6192,686,6878,0.9002617039837162
+AU,Australia,2024,State of Palestine,15,0,15,1.0
+AU,Australia,2024,Sudan,10,5,15,0.6666666666666666
+AU,Australia,2024,Sweden,591,4,595,0.9932773109243698
+AU,Australia,2024,Switzerland,605,4,609,0.993431855500821
+AU,Australia,2024,Syrian Arab Republic,11,5,16,0.6875
+AU,Australia,2024,Taiwan,2414,45,2459,0.9816998779991867
+AU,Australia,2024,Tajikistan,3,0,3,1.0
+AU,Australia,2024,Thailand,2286,763,3049,0.7497540177107248
+AU,Australia,2024,Timor-Leste,153,11,164,0.9329268292682927
+AU,Australia,2024,Tonga,106,8,114,0.9298245614035088
+AU,Australia,2024,Trinidad and Tobago,4,0,4,1.0
+AU,Australia,2024,Tunisia,6,0,6,1.0
+AU,Australia,2024,Turkmenistan,2,1,3,0.6666666666666666
+AU,Australia,2024,Tuvalu,39,1,40,0.975
+AU,Australia,2024,Türkiye,1321,816,2137,0.6181562938699111
+AU,Australia,2024,Uganda,65,30,95,0.6842105263157895
+AU,Australia,2024,Ukraine,33,0,33,1.0
+AU,Australia,2024,United Arab Emirates,422,3,425,0.9929411764705882
+AU,Australia,2024,United Kingdom of Great Britain and Northern Ireland,1616,34,1650,0.9793939393939394
+AU,Australia,2024,United Republic of Tanzania,23,2,25,0.92
+AU,Australia,2024,United States of America,5612,29,5641,0.9948590675412161
+AU,Australia,2024,Uruguay,47,6,53,0.8867924528301887
+AU,Australia,2024,Uzbekistan,173,31,204,0.8480392156862745
+AU,Australia,2024,Vanuatu,115,4,119,0.9663865546218487
+AU,Australia,2024,Venezuela (Bolivarian Republic of),21,53,74,0.28378378378378377
+AU,Australia,2024,Viet Nam,7349,2984,10333,0.7112164908545437
+AU,Australia,2024,Yemen,11,1,12,0.9166666666666666
+AU,Australia,2024,Zambia,31,21,52,0.5961538461538461
+AU,Australia,2024,Zimbabwe,364,205,569,0.6397188049209139
+AU,Australia,2025,Afghanistan,5,7,12,0.4166666666666667
+AU,Australia,2025,Albania,7,7,14,0.5
+AU,Australia,2025,Algeria,12,2,14,0.8571428571428571
+AU,Australia,2025,Andorra,1,0,1,1.0
+AU,Australia,2025,Angola,1,3,4,0.25
+AU,Australia,2025,Antigua and Barbuda,2,0,2,1.0
+AU,Australia,2025,Argentina,398,97,495,0.804040404040404
+AU,Australia,2025,Armenia,7,2,9,0.7777777777777778
+AU,Australia,2025,Austria,198,4,202,0.9801980198019802
+AU,Australia,2025,Azerbaijan,14,3,17,0.8235294117647058
+AU,Australia,2025,Bahamas,2,0,2,1.0
+AU,Australia,2025,Bahrain,2,0,2,1.0
+AU,Australia,2025,Bangladesh,11035,862,11897,0.9275447591829873
+AU,Australia,2025,Barbados,1,1,2,0.5
+AU,Australia,2025,Belarus,12,1,13,0.9230769230769231
+AU,Australia,2025,Belgium,220,5,225,0.9777777777777777
+AU,Australia,2025,Benin,2,0,2,1.0
+AU,Australia,2025,Bhutan,2142,212,2354,0.9099405267629567
+AU,Australia,2025,Bolivia (Plurinational State of),23,8,31,0.7419354838709677
+AU,Australia,2025,Bosnia and Herzegovina,2,2,4,0.5
+AU,Australia,2025,Botswana,59,5,64,0.921875
+AU,Australia,2025,Brazil,3761,650,4411,0.8526411244615734
+AU,Australia,2025,Brunei Darussalam,112,0,112,1.0
+AU,Australia,2025,Bulgaria,28,2,30,0.9333333333333333
+AU,Australia,2025,Burkina Faso,1,2,3,0.3333333333333333
+AU,Australia,2025,Burundi,6,2,8,0.75
+AU,Australia,2025,Cabo Verde,1,0,1,1.0
+AU,Australia,2025,Cambodia,1383,138,1521,0.9092702169625246
+AU,Australia,2025,Cameroon,9,17,26,0.34615384615384615
+AU,Australia,2025,Canada,1586,15,1601,0.9906308557151781
+AU,Australia,2025,Cayman Islands,1,0,1,1.0
+AU,Australia,2025,Chad,1,0,1,1.0
+AU,Australia,2025,Chile,1011,105,1116,0.9059139784946236
+AU,Australia,2025,China,55552,3860,59412,0.935029960277385
+AU,Australia,2025,"China, Hong Kong Special Administrative Region",2694,75,2769,0.9729144095341279
+AU,Australia,2025,"China, Macao Special Administrative Region",156,2,158,0.9873417721518988
+AU,Australia,2025,Colombia,1381,447,1828,0.7554704595185996
+AU,Australia,2025,Comoros,1,0,1,1.0
+AU,Australia,2025,Congo,0,1,1,0.0
+AU,Australia,2025,Costa Rica,16,2,18,0.8888888888888888
+AU,Australia,2025,Croatia,20,1,21,0.9523809523809523
+AU,Australia,2025,Cuba,1,0,1,1.0
+AU,Australia,2025,Cyprus,4,2,6,0.6666666666666666
+AU,Australia,2025,Czechia,168,10,178,0.9438202247191011
+AU,Australia,2025,Côte d’Ivoire,1,3,4,0.25
+AU,Australia,2025,Democratic People's Republic of Korea,1,0,1,1.0
+AU,Australia,2025,Democratic Republic of the Congo,8,7,15,0.5333333333333333
+AU,Australia,2025,Denmark,612,2,614,0.996742671009772
+AU,Australia,2025,Djibouti,6,0,6,1.0
+AU,Australia,2025,Dominica,7,0,7,1.0
+AU,Australia,2025,Dominican Republic,7,0,7,1.0
+AU,Australia,2025,Ecuador,463,111,574,0.8066202090592335
+AU,Australia,2025,Egypt,139,165,304,0.45723684210526316
+AU,Australia,2025,El Salvador,9,3,12,0.75
+AU,Australia,2025,Eritrea,3,0,3,1.0
+AU,Australia,2025,Estonia,11,2,13,0.8461538461538461
+AU,Australia,2025,Eswatini,4,0,4,1.0
+AU,Australia,2025,Ethiopia,149,9,158,0.9430379746835443
+AU,Australia,2025,Fiji,547,191,738,0.7411924119241192
+AU,Australia,2025,Finland,112,1,113,0.9911504424778761
+AU,Australia,2025,France,1714,85,1799,0.952751528627015
+AU,Australia,2025,French Polynesia,0,1,1,0.0
+AU,Australia,2025,Gabon,6,0,6,1.0
+AU,Australia,2025,Gambia,3,0,3,1.0
+AU,Australia,2025,Georgia,5,0,5,1.0
+AU,Australia,2025,Germany,2881,30,2911,0.9896942631398145
+AU,Australia,2025,Ghana,123,18,141,0.8723404255319149
+AU,Australia,2025,Greece,29,2,31,0.9354838709677419
+AU,Australia,2025,Grenada,2,0,2,1.0
+AU,Australia,2025,Guatemala,28,1,29,0.9655172413793104
+AU,Australia,2025,Guinea,0,3,3,0.0
+AU,Australia,2025,Guyana,1,0,1,1.0
+AU,Australia,2025,Haiti,0,2,2,0.0
+AU,Australia,2025,Honduras,4,0,4,1.0
+AU,Australia,2025,Hungary,63,5,68,0.9264705882352942
+AU,Australia,2025,Iceland,22,0,22,1.0
+AU,Australia,2025,India,28741,9007,37748,0.7613913319910989
+AU,Australia,2025,Indonesia,6780,593,7373,0.9195714091957141
+AU,Australia,2025,Iran (Islamic Republic of),759,71,830,0.9144578313253012
+AU,Australia,2025,Iraq,19,13,32,0.59375
+AU,Australia,2025,Ireland,190,4,194,0.979381443298969
+AU,Australia,2025,Israel,18,3,21,0.8571428571428571
+AU,Australia,2025,Italy,1195,52,1247,0.958299919807538
+AU,Australia,2025,Jamaica,3,0,3,1.0
+AU,Australia,2025,Japan,4590,99,4689,0.9788867562380038
+AU,Australia,2025,Jordan,112,70,182,0.6153846153846154
+AU,Australia,2025,Kazakhstan,62,7,69,0.8985507246376812
+AU,Australia,2025,Kenya,2137,897,3034,0.7043506921555702
+AU,Australia,2025,Kiribati,57,0,57,1.0
+AU,Australia,2025,Kosovo,3,0,3,1.0
+AU,Australia,2025,Kuwait,237,4,241,0.983402489626556
+AU,Australia,2025,Kyrgyzstan,6,0,6,1.0
+AU,Australia,2025,Lao People's Democratic Republic,281,82,363,0.7741046831955923
+AU,Australia,2025,Latvia,23,5,28,0.8214285714285714
+AU,Australia,2025,Lebanon,62,29,91,0.6813186813186813
+AU,Australia,2025,Lesotho,2,0,2,1.0
+AU,Australia,2025,Liberia,3,3,6,0.5
+AU,Australia,2025,Liechtenstein,7,0,7,1.0
+AU,Australia,2025,Lithuania,145,11,156,0.9294871794871795
+AU,Australia,2025,Luxembourg,26,0,26,1.0
+AU,Australia,2025,Madagascar,6,5,11,0.5454545454545454
+AU,Australia,2025,Malawi,20,0,20,1.0
+AU,Australia,2025,Malaysia,3706,141,3847,0.9633480634260463
+AU,Australia,2025,Maldives,144,1,145,0.993103448275862
+AU,Australia,2025,Mali,1,43,44,0.022727272727272728
+AU,Australia,2025,Malta,6,2,8,0.75
+AU,Australia,2025,Marshall Islands,28,0,28,1.0
+AU,Australia,2025,Mauritania,1,0,1,1.0
+AU,Australia,2025,Mauritius,390,127,517,0.7543520309477756
+AU,Australia,2025,Mexico,1904,83,1987,0.9582284851534978
+AU,Australia,2025,Micronesia (Federated States of),41,0,41,1.0
+AU,Australia,2025,Monaco,34,0,34,1.0
+AU,Australia,2025,Mongolia,466,261,727,0.640990371389271
+AU,Australia,2025,Montenegro,3,0,3,1.0
+AU,Australia,2025,Morocco,29,14,43,0.6744186046511628
+AU,Australia,2025,Mozambique,11,2,13,0.8461538461538461
+AU,Australia,2025,Myanmar,67,80,147,0.4557823129251701
+AU,Australia,2025,Namibia,9,3,12,0.75
+AU,Australia,2025,Naoero,39,0,39,1.0
+AU,Australia,2025,Nepal,15268,2695,17963,0.8499693815064299
+AU,Australia,2025,Netherlands (Kingdom of the),455,5,460,0.9891304347826086
+AU,Australia,2025,New Caledonia,2,3,5,0.4
+AU,Australia,2025,New Zealand,4,0,4,1.0
+AU,Australia,2025,Nicaragua,3,0,3,1.0
+AU,Australia,2025,Niger,1,0,1,1.0
+AU,Australia,2025,Nigeria,337,103,440,0.7659090909090909
+AU,Australia,2025,North Macedonia,18,3,21,0.8571428571428571
+AU,Australia,2025,Norway,1389,4,1393,0.9971284996410624
+AU,Australia,2025,Oman,113,0,113,1.0
+AU,Australia,2025,Pakistan,1556,1541,3097,0.5024216984178237
+AU,Australia,2025,Palau,33,0,33,1.0
+AU,Australia,2025,Panama,29,1,30,0.9666666666666667
+AU,Australia,2025,Papua New Guinea,699,134,833,0.8391356542617047
+AU,Australia,2025,Paraguay,43,5,48,0.8958333333333334
+AU,Australia,2025,Peru,285,76,361,0.7894736842105263
+AU,Australia,2025,Philippines,3899,1587,5486,0.7107181917608458
+AU,Australia,2025,Poland,181,11,192,0.9427083333333334
+AU,Australia,2025,Portugal,150,9,159,0.9433962264150944
+AU,Australia,2025,Puerto Rico,1,0,1,1.0
+AU,Australia,2025,Qatar,7,0,7,1.0
+AU,Australia,2025,Republic of Korea,3811,167,3978,0.9580191050779286
+AU,Australia,2025,Republic of Moldova,4,2,6,0.6666666666666666
+AU,Australia,2025,Romania,49,3,52,0.9423076923076923
+AU,Australia,2025,Russian Federation,181,29,210,0.861904761904762
+AU,Australia,2025,Rwanda,20,4,24,0.8333333333333334
+AU,Australia,2025,Réunion,3,2,5,0.6
+AU,Australia,2025,Saint Helena,1,0,1,1.0
+AU,Australia,2025,Saint Lucia,1,0,1,1.0
+AU,Australia,2025,Samoa,74,0,74,1.0
+AU,Australia,2025,San Marino,2,0,2,1.0
+AU,Australia,2025,Sao Tome and Principe,1,0,1,1.0
+AU,Australia,2025,Saudi Arabia,1490,19,1509,0.9874088800530152
+AU,Australia,2025,Senegal,2,0,2,1.0
+AU,Australia,2025,Serbia,16,2,18,0.8888888888888888
+AU,Australia,2025,Seychelles,5,0,5,1.0
+AU,Australia,2025,Sierra Leone,6,2,8,0.75
+AU,Australia,2025,Singapore,2266,29,2295,0.987363834422658
+AU,Australia,2025,Slovakia,78,8,86,0.9069767441860465
+AU,Australia,2025,Slovenia,14,1,15,0.9333333333333333
+AU,Australia,2025,Solomon Islands,197,4,201,0.9800995024875622
+AU,Australia,2025,Somalia,1,0,1,1.0
+AU,Australia,2025,South Africa,229,14,243,0.9423868312757202
+AU,Australia,2025,South Sudan,4,1,5,0.8
+AU,Australia,2025,Spain,2002,97,2099,0.9537875178656503
+AU,Australia,2025,Sri Lanka,4394,390,4784,0.9184782608695652
+AU,Australia,2025,State of Palestine,8,1,9,0.8888888888888888
+AU,Australia,2025,Sudan,12,4,16,0.75
+AU,Australia,2025,Suriname,2,0,2,1.0
+AU,Australia,2025,Sweden,527,4,531,0.992467043314501
+AU,Australia,2025,Switzerland,643,5,648,0.9922839506172839
+AU,Australia,2025,Syrian Arab Republic,4,6,10,0.4
+AU,Australia,2025,Taiwan,2493,49,2542,0.9807238394964595
+AU,Australia,2025,Tajikistan,1,0,1,1.0
+AU,Australia,2025,Thailand,1681,756,2437,0.6897825194911776
+AU,Australia,2025,Timor-Leste,144,9,153,0.9411764705882353
+AU,Australia,2025,Tonga,145,3,148,0.9797297297297297
+AU,Australia,2025,Trinidad and Tobago,9,1,10,0.9
+AU,Australia,2025,Tunisia,27,2,29,0.9310344827586207
+AU,Australia,2025,Turkmenistan,1,1,2,0.5
+AU,Australia,2025,Tuvalu,30,0,30,1.0
+AU,Australia,2025,Türkiye,911,536,1447,0.6295784381478922
+AU,Australia,2025,Uganda,115,13,128,0.8984375
+AU,Australia,2025,Ukraine,28,4,32,0.875
+AU,Australia,2025,United Arab Emirates,416,5,421,0.9881235154394299
+AU,Australia,2025,United Kingdom of Great Britain and Northern Ireland,1558,39,1597,0.9755792110206637
+AU,Australia,2025,United Republic of Tanzania,33,4,37,0.8918918918918919
+AU,Australia,2025,United States of America,5443,39,5482,0.9928858080992339
+AU,Australia,2025,Uruguay,29,5,34,0.8529411764705882
+AU,Australia,2025,Uzbekistan,195,47,242,0.8057851239669421
+AU,Australia,2025,Vanuatu,66,5,71,0.9295774647887324
+AU,Australia,2025,Venezuela (Bolivarian Republic of),16,22,38,0.42105263157894735
+AU,Australia,2025,Viet Nam,5111,815,5926,0.862470469119136
+AU,Australia,2025,Yemen,4,0,4,1.0
+AU,Australia,2025,Zambia,48,13,61,0.7868852459016393
+AU,Australia,2025,Zimbabwe,382,109,491,0.7780040733197556
+NZ,New Zealand,2022,Afghanistan,3,7,10,0.3
+NZ,New Zealand,2022,Albania,2,1,3,0.6666666666666666
+NZ,New Zealand,2022,Algeria,1,0,1,1.0
+NZ,New Zealand,2022,Argentina,48,3,51,0.9411764705882353
+NZ,New Zealand,2022,Austria,42,0,42,1.0
+NZ,New Zealand,2022,Azerbaijan,1,0,1,1.0
+NZ,New Zealand,2022,Bahamas,1,0,1,1.0
+NZ,New Zealand,2022,Bahrain,1,0,1,1.0
+NZ,New Zealand,2022,Bangladesh,45,8,53,0.8490566037735849
+NZ,New Zealand,2022,Barbados,1,0,1,1.0
+NZ,New Zealand,2022,Belarus,3,1,4,0.75
+NZ,New Zealand,2022,Belgium,19,1,20,0.95
+NZ,New Zealand,2022,Benin,1,1,2,0.5
+NZ,New Zealand,2022,Bhutan,6,0,6,1.0
+NZ,New Zealand,2022,Bolivia (Plurinational State of),7,0,7,1.0
+NZ,New Zealand,2022,Bosnia and Herzegovina,1,0,1,1.0
+NZ,New Zealand,2022,Botswana,1,0,1,1.0
+NZ,New Zealand,2022,Brazil,358,22,380,0.9421052631578948
+NZ,New Zealand,2022,Brunei Darussalam,4,0,4,1.0
+NZ,New Zealand,2022,Cabo Verde,1,0,1,1.0
+NZ,New Zealand,2022,Cambodia,78,2,80,0.975
+NZ,New Zealand,2022,Cameroon,2,3,5,0.4
+NZ,New Zealand,2022,Canada,263,5,268,0.9813432835820896
+NZ,New Zealand,2022,Chile,217,9,226,0.9601769911504425
+NZ,New Zealand,2022,China,5161,210,5371,0.9609011357289146
+NZ,New Zealand,2022,"China, Hong Kong Special Administrative Region",247,5,252,0.9801587301587301
+NZ,New Zealand,2022,"China, Macao Special Administrative Region",10,0,10,1.0
+NZ,New Zealand,2022,Colombia,199,25,224,0.8883928571428571
+NZ,New Zealand,2022,Costa Rica,1,0,1,1.0
+NZ,New Zealand,2022,Croatia,1,0,1,1.0
+NZ,New Zealand,2022,Czechia,10,1,11,0.9090909090909091
+NZ,New Zealand,2022,Democratic Republic of the Congo,1,0,1,1.0
+NZ,New Zealand,2022,Denmark,32,0,32,1.0
+NZ,New Zealand,2022,Dominican Republic,0,2,2,0.0
+NZ,New Zealand,2022,Ecuador,6,0,6,1.0
+NZ,New Zealand,2022,Egypt,17,2,19,0.8947368421052632
+NZ,New Zealand,2022,El Salvador,2,0,2,1.0
+NZ,New Zealand,2022,Estonia,1,0,1,1.0
+NZ,New Zealand,2022,Ethiopia,4,1,5,0.8
+NZ,New Zealand,2022,Fiji,114,11,125,0.912
+NZ,New Zealand,2022,Finland,11,1,12,0.9166666666666666
+NZ,New Zealand,2022,France,133,0,133,1.0
+NZ,New Zealand,2022,Georgia,0,1,1,0.0
+NZ,New Zealand,2022,Germany,679,5,684,0.9926900584795322
+NZ,New Zealand,2022,Ghana,16,5,21,0.7619047619047619
+NZ,New Zealand,2022,Greece,3,0,3,1.0
+NZ,New Zealand,2022,Guatemala,1,0,1,1.0
+NZ,New Zealand,2022,Guinea,0,1,1,0.0
+NZ,New Zealand,2022,Guyana,1,0,1,1.0
+NZ,New Zealand,2022,Honduras,1,0,1,1.0
+NZ,New Zealand,2022,Hungary,5,0,5,1.0
+NZ,New Zealand,2022,Iceland,1,0,1,1.0
+NZ,New Zealand,2022,India,1812,700,2512,0.7213375796178344
+NZ,New Zealand,2022,Indonesia,325,9,334,0.9730538922155688
+NZ,New Zealand,2022,Iran (Islamic Republic of),7,2,9,0.7777777777777778
+NZ,New Zealand,2022,Iraq,7,2,9,0.7777777777777778
+NZ,New Zealand,2022,Ireland,6,0,6,1.0
+NZ,New Zealand,2022,Israel,4,0,4,1.0
+NZ,New Zealand,2022,Italy,50,2,52,0.9615384615384616
+NZ,New Zealand,2022,Jamaica,3,1,4,0.75
+NZ,New Zealand,2022,Japan,780,10,790,0.9873417721518988
+NZ,New Zealand,2022,Jordan,15,3,18,0.8333333333333334
+NZ,New Zealand,2022,Kazakhstan,11,7,18,0.6111111111111112
+NZ,New Zealand,2022,Kenya,15,4,19,0.7894736842105263
+NZ,New Zealand,2022,Kiribati,14,0,14,1.0
+NZ,New Zealand,2022,Kuwait,73,0,73,1.0
+NZ,New Zealand,2022,Kyrgyzstan,1,0,1,1.0
+NZ,New Zealand,2022,Lao People's Democratic Republic,37,0,37,1.0
+NZ,New Zealand,2022,Latvia,4,0,4,1.0
+NZ,New Zealand,2022,Lebanon,7,1,8,0.875
+NZ,New Zealand,2022,Liberia,0,2,2,0.0
+NZ,New Zealand,2022,Libya,2,1,3,0.6666666666666666
+NZ,New Zealand,2022,Liechtenstein,1,0,1,1.0
+NZ,New Zealand,2022,Lithuania,1,0,1,1.0
+NZ,New Zealand,2022,Luxembourg,2,0,2,1.0
+NZ,New Zealand,2022,Malawi,1,0,1,1.0
+NZ,New Zealand,2022,Malaysia,579,10,589,0.9830220713073005
+NZ,New Zealand,2022,Maldives,4,2,6,0.6666666666666666
+NZ,New Zealand,2022,Malta,1,0,1,1.0
+NZ,New Zealand,2022,Marshall Islands,1,0,1,1.0
+NZ,New Zealand,2022,Mauritius,5,1,6,0.8333333333333334
+NZ,New Zealand,2022,Mexico,43,3,46,0.9347826086956522
+NZ,New Zealand,2022,Micronesia (Federated States of),1,0,1,1.0
+NZ,New Zealand,2022,Mongolia,6,1,7,0.8571428571428571
+NZ,New Zealand,2022,Morocco,1,1,2,0.5
+NZ,New Zealand,2022,Mozambique,1,0,1,1.0
+NZ,New Zealand,2022,Myanmar,42,15,57,0.7368421052631579
+NZ,New Zealand,2022,Namibia,1,1,2,0.5
+NZ,New Zealand,2022,Naoero,3,0,3,1.0
+NZ,New Zealand,2022,Nepal,125,79,204,0.6127450980392157
+NZ,New Zealand,2022,Netherlands (Kingdom of the),34,0,34,1.0
+NZ,New Zealand,2022,Nigeria,41,26,67,0.6119402985074627
+NZ,New Zealand,2022,North Macedonia,2,0,2,1.0
+NZ,New Zealand,2022,Norway,31,0,31,1.0
+NZ,New Zealand,2022,Oman,30,1,31,0.967741935483871
+NZ,New Zealand,2022,Pakistan,73,18,91,0.8021978021978022
+NZ,New Zealand,2022,Panama,22,0,22,1.0
+NZ,New Zealand,2022,Papua New Guinea,33,6,39,0.8461538461538461
+NZ,New Zealand,2022,Paraguay,5,0,5,1.0
+NZ,New Zealand,2022,Peru,31,3,34,0.9117647058823529
+NZ,New Zealand,2022,Philippines,568,36,604,0.9403973509933775
+NZ,New Zealand,2022,Poland,2,0,2,1.0
+NZ,New Zealand,2022,Portugal,7,0,7,1.0
+NZ,New Zealand,2022,Republic of Korea,621,14,635,0.9779527559055118
+NZ,New Zealand,2022,Republic of Moldova,1,0,1,1.0
+NZ,New Zealand,2022,Romania,4,0,4,1.0
+NZ,New Zealand,2022,Russian Federation,79,29,108,0.7314814814814815
+NZ,New Zealand,2022,Rwanda,3,2,5,0.6
+NZ,New Zealand,2022,Saint Kitts and Nevis,1,0,1,1.0
+NZ,New Zealand,2022,Samoa,47,0,47,1.0
+NZ,New Zealand,2022,Saudi Arabia,27,5,32,0.84375
+NZ,New Zealand,2022,Seychelles,1,0,1,1.0
+NZ,New Zealand,2022,Sierra Leone,0,1,1,0.0
+NZ,New Zealand,2022,Singapore,129,6,135,0.9555555555555556
+NZ,New Zealand,2022,Slovakia,7,0,7,1.0
+NZ,New Zealand,2022,Slovenia,1,0,1,1.0
+NZ,New Zealand,2022,Solomon Islands,16,0,16,1.0
+NZ,New Zealand,2022,South Africa,43,9,52,0.8269230769230769
+NZ,New Zealand,2022,South Sudan,0,3,3,0.0
+NZ,New Zealand,2022,Spain,58,0,58,1.0
+NZ,New Zealand,2022,Sri Lanka,256,189,445,0.5752808988764045
+NZ,New Zealand,2022,State of Palestine,1,2,3,0.3333333333333333
+NZ,New Zealand,2022,Sudan,1,0,1,1.0
+NZ,New Zealand,2022,Suriname,1,0,1,1.0
+NZ,New Zealand,2022,Sweden,44,0,44,1.0
+NZ,New Zealand,2022,Switzerland,64,0,64,1.0
+NZ,New Zealand,2022,Syrian Arab Republic,2,2,4,0.5
+NZ,New Zealand,2022,Taiwan,155,4,159,0.9748427672955975
+NZ,New Zealand,2022,Thailand,842,37,879,0.9579067121729238
+NZ,New Zealand,2022,Timor-Leste,9,0,9,1.0
+NZ,New Zealand,2022,Tonga,52,3,55,0.9454545454545454
+NZ,New Zealand,2022,Trinidad and Tobago,3,0,3,1.0
+NZ,New Zealand,2022,Tunisia,0,1,1,0.0
+NZ,New Zealand,2022,Tuvalu,4,0,4,1.0
+NZ,New Zealand,2022,Türkiye,7,4,11,0.6363636363636364
+NZ,New Zealand,2022,Uganda,1,1,2,0.5
+NZ,New Zealand,2022,Ukraine,5,1,6,0.8333333333333334
+NZ,New Zealand,2022,United Arab Emirates,2,0,2,1.0
+NZ,New Zealand,2022,United Kingdom of Great Britain and Northern Ireland,89,2,91,0.978021978021978
+NZ,New Zealand,2022,United Republic of Tanzania,3,1,4,0.75
+NZ,New Zealand,2022,United States of America,707,19,726,0.9738292011019284
+NZ,New Zealand,2022,Uruguay,5,2,7,0.7142857142857143
+NZ,New Zealand,2022,Uzbekistan,2,0,2,1.0
+NZ,New Zealand,2022,Vanuatu,9,0,9,1.0
+NZ,New Zealand,2022,Venezuela (Bolivarian Republic of),2,1,3,0.6666666666666666
+NZ,New Zealand,2022,Viet Nam,351,73,424,0.8278301886792453
+NZ,New Zealand,2022,Yemen,3,5,8,0.375
+NZ,New Zealand,2022,Zambia,3,0,3,1.0
+NZ,New Zealand,2022,Zimbabwe,17,6,23,0.7391304347826086
+NZ,New Zealand,2023,Afghanistan,3,14,17,0.17647058823529413
+NZ,New Zealand,2023,Albania,2,1,3,0.6666666666666666
+NZ,New Zealand,2023,Algeria,1,0,1,1.0
+NZ,New Zealand,2023,Angola,0,2,2,0.0
+NZ,New Zealand,2023,Argentina,99,10,109,0.908256880733945
+NZ,New Zealand,2023,Austria,73,0,73,1.0
+NZ,New Zealand,2023,Azerbaijan,1,1,2,0.5
+NZ,New Zealand,2023,Bangladesh,81,91,172,0.47093023255813954
+NZ,New Zealand,2023,Belarus,2,1,3,0.6666666666666666
+NZ,New Zealand,2023,Belgium,50,0,50,1.0
+NZ,New Zealand,2023,Belize,1,0,1,1.0
+NZ,New Zealand,2023,Benin,1,1,2,0.5
+NZ,New Zealand,2023,Bermuda,1,1,2,0.5
+NZ,New Zealand,2023,Bhutan,8,1,9,0.8888888888888888
+NZ,New Zealand,2023,Bolivia (Plurinational State of),10,1,11,0.9090909090909091
+NZ,New Zealand,2023,Botswana,4,0,4,1.0
+NZ,New Zealand,2023,Brazil,782,57,839,0.932061978545888
+NZ,New Zealand,2023,Brunei Darussalam,10,0,10,1.0
+NZ,New Zealand,2023,Bulgaria,2,1,3,0.6666666666666666
+NZ,New Zealand,2023,Burundi,0,2,2,0.0
+NZ,New Zealand,2023,Cambodia,142,25,167,0.8502994011976048
+NZ,New Zealand,2023,Cameroon,2,6,8,0.25
+NZ,New Zealand,2023,Canada,294,4,298,0.9865771812080537
+NZ,New Zealand,2023,Chile,522,40,562,0.9288256227758007
+NZ,New Zealand,2023,China,9009,417,9426,0.9557606619987269
+NZ,New Zealand,2023,"China, Hong Kong Special Administrative Region",371,9,380,0.9763157894736842
+NZ,New Zealand,2023,"China, Macao Special Administrative Region",14,1,15,0.9333333333333333
+NZ,New Zealand,2023,Colombia,343,32,375,0.9146666666666666
+NZ,New Zealand,2023,Congo,0,2,2,0.0
+NZ,New Zealand,2023,Costa Rica,5,0,5,1.0
+NZ,New Zealand,2023,Croatia,4,0,4,1.0
+NZ,New Zealand,2023,Cuba,1,0,1,1.0
+NZ,New Zealand,2023,Czechia,17,0,17,1.0
+NZ,New Zealand,2023,Democratic People's Republic of Korea,0,1,1,0.0
+NZ,New Zealand,2023,Democratic Republic of the Congo,0,2,2,0.0
+NZ,New Zealand,2023,Denmark,102,1,103,0.9902912621359223
+NZ,New Zealand,2023,Dominica,0,1,1,0.0
+NZ,New Zealand,2023,Dominican Republic,6,0,6,1.0
+NZ,New Zealand,2023,Ecuador,92,7,99,0.9292929292929293
+NZ,New Zealand,2023,Egypt,11,10,21,0.5238095238095238
+NZ,New Zealand,2023,El Salvador,2,0,2,1.0
+NZ,New Zealand,2023,Eritrea,1,1,2,0.5
+NZ,New Zealand,2023,Estonia,1,0,1,1.0
+NZ,New Zealand,2023,Eswatini,2,0,2,1.0
+NZ,New Zealand,2023,Ethiopia,3,3,6,0.5
+NZ,New Zealand,2023,Fiji,210,59,269,0.7806691449814126
+NZ,New Zealand,2023,Finland,23,0,23,1.0
+NZ,New Zealand,2023,France,304,14,318,0.9559748427672956
+NZ,New Zealand,2023,Gambia,0,2,2,0.0
+NZ,New Zealand,2023,Georgia,2,1,3,0.6666666666666666
+NZ,New Zealand,2023,Germany,1363,5,1368,0.9963450292397661
+NZ,New Zealand,2023,Ghana,21,29,50,0.42
+NZ,New Zealand,2023,Greece,4,1,5,0.8
+NZ,New Zealand,2023,Grenada,1,1,2,0.5
+NZ,New Zealand,2023,Guatemala,2,1,3,0.6666666666666666
+NZ,New Zealand,2023,Guyana,1,1,2,0.5
+NZ,New Zealand,2023,Haiti,0,1,1,0.0
+NZ,New Zealand,2023,Honduras,1,2,3,0.3333333333333333
+NZ,New Zealand,2023,Hungary,14,0,14,1.0
+NZ,New Zealand,2023,Iceland,3,0,3,1.0
+NZ,New Zealand,2023,India,5074,3523,8597,0.5902058857741073
+NZ,New Zealand,2023,Indonesia,381,19,400,0.9525
+NZ,New Zealand,2023,Iran (Islamic Republic of),134,109,243,0.551440329218107
+NZ,New Zealand,2023,Iraq,7,14,21,0.3333333333333333
+NZ,New Zealand,2023,Ireland,33,1,34,0.9705882352941176
+NZ,New Zealand,2023,Israel,7,2,9,0.7777777777777778
+NZ,New Zealand,2023,Italy,237,0,237,1.0
+NZ,New Zealand,2023,Jamaica,2,0,2,1.0
+NZ,New Zealand,2023,Japan,2076,8,2084,0.9961612284069098
+NZ,New Zealand,2023,Jordan,10,14,24,0.4166666666666667
+NZ,New Zealand,2023,Kazakhstan,17,4,21,0.8095238095238095
+NZ,New Zealand,2023,Kenya,25,23,48,0.5208333333333334
+NZ,New Zealand,2023,Kiribati,11,23,34,0.3235294117647059
+NZ,New Zealand,2023,Kuwait,67,1,68,0.9852941176470589
+NZ,New Zealand,2023,Kyrgyzstan,4,2,6,0.6666666666666666
+NZ,New Zealand,2023,Lao People's Democratic Republic,48,6,54,0.8888888888888888
+NZ,New Zealand,2023,Latvia,3,0,3,1.0
+NZ,New Zealand,2023,Lebanon,4,1,5,0.8
+NZ,New Zealand,2023,Liberia,0,3,3,0.0
+NZ,New Zealand,2023,Libya,2,5,7,0.2857142857142857
+NZ,New Zealand,2023,Lithuania,3,0,3,1.0
+NZ,New Zealand,2023,Luxembourg,4,0,4,1.0
+NZ,New Zealand,2023,Madagascar,0,1,1,0.0
+NZ,New Zealand,2023,Malawi,3,2,5,0.6
+NZ,New Zealand,2023,Malaysia,403,16,419,0.9618138424821002
+NZ,New Zealand,2023,Maldives,15,4,19,0.7894736842105263
+NZ,New Zealand,2023,Malta,1,0,1,1.0
+NZ,New Zealand,2023,Marshall Islands,1,0,1,1.0
+NZ,New Zealand,2023,Mauritius,10,2,12,0.8333333333333334
+NZ,New Zealand,2023,Mexico,139,7,146,0.952054794520548
+NZ,New Zealand,2023,Micronesia (Federated States of),1,0,1,1.0
+NZ,New Zealand,2023,Mongolia,19,26,45,0.4222222222222222
+NZ,New Zealand,2023,Morocco,1,1,2,0.5
+NZ,New Zealand,2023,Mozambique,1,0,1,1.0
+NZ,New Zealand,2023,Myanmar,138,72,210,0.6571428571428571
+NZ,New Zealand,2023,Namibia,1,0,1,1.0
+NZ,New Zealand,2023,Naoero,2,0,2,1.0
+NZ,New Zealand,2023,Nepal,552,1566,2118,0.26062322946175637
+NZ,New Zealand,2023,Netherlands (Kingdom of the),95,2,97,0.979381443298969
+NZ,New Zealand,2023,Nigeria,55,76,131,0.4198473282442748
+NZ,New Zealand,2023,Norway,121,5,126,0.9603174603174603
+NZ,New Zealand,2023,Oman,33,1,34,0.9705882352941176
+NZ,New Zealand,2023,Pakistan,134,127,261,0.5134099616858238
+NZ,New Zealand,2023,Palau,3,0,3,1.0
+NZ,New Zealand,2023,Panama,6,1,7,0.8571428571428571
+NZ,New Zealand,2023,Papua New Guinea,82,15,97,0.845360824742268
+NZ,New Zealand,2023,Paraguay,6,1,7,0.8571428571428571
+NZ,New Zealand,2023,Peru,36,3,39,0.9230769230769231
+NZ,New Zealand,2023,Philippines,914,237,1151,0.794092093831451
+NZ,New Zealand,2023,Poland,14,0,14,1.0
+NZ,New Zealand,2023,Portugal,16,2,18,0.8888888888888888
+NZ,New Zealand,2023,Republic of Korea,1179,21,1200,0.9825
+NZ,New Zealand,2023,Romania,1,0,1,1.0
+NZ,New Zealand,2023,Russian Federation,189,124,313,0.6038338658146964
+NZ,New Zealand,2023,Rwanda,3,6,9,0.3333333333333333
+NZ,New Zealand,2023,Saint Lucia,3,0,3,1.0
+NZ,New Zealand,2023,Saint Vincent and the Grenadines,3,0,3,1.0
+NZ,New Zealand,2023,Samoa,56,6,62,0.9032258064516129
+NZ,New Zealand,2023,Saudi Arabia,40,12,52,0.7692307692307693
+NZ,New Zealand,2023,Senegal,0,2,2,0.0
+NZ,New Zealand,2023,Seychelles,1,0,1,1.0
+NZ,New Zealand,2023,Singapore,241,7,248,0.9717741935483871
+NZ,New Zealand,2023,Slovakia,10,0,10,1.0
+NZ,New Zealand,2023,Slovenia,1,0,1,1.0
+NZ,New Zealand,2023,Solomon Islands,38,0,38,1.0
+NZ,New Zealand,2023,Somalia,0,1,1,0.0
+NZ,New Zealand,2023,South Africa,52,43,95,0.5473684210526316
+NZ,New Zealand,2023,South Sudan,0,1,1,0.0
+NZ,New Zealand,2023,Spain,150,0,150,1.0
+NZ,New Zealand,2023,Sri Lanka,983,231,1214,0.8097199341021417
+NZ,New Zealand,2023,State of Palestine,3,3,6,0.5
+NZ,New Zealand,2023,Sudan,5,9,14,0.35714285714285715
+NZ,New Zealand,2023,Sweden,70,1,71,0.9859154929577465
+NZ,New Zealand,2023,Switzerland,133,3,136,0.9779411764705882
+NZ,New Zealand,2023,Syrian Arab Republic,2,11,13,0.15384615384615385
+NZ,New Zealand,2023,Taiwan,252,9,261,0.9655172413793104
+NZ,New Zealand,2023,Tajikistan,0,1,1,0.0
+NZ,New Zealand,2023,Thailand,1532,149,1681,0.9113622843545509
+NZ,New Zealand,2023,Timor-Leste,18,0,18,1.0
+NZ,New Zealand,2023,Tonga,116,18,134,0.8656716417910447
+NZ,New Zealand,2023,Trinidad and Tobago,1,1,2,0.5
+NZ,New Zealand,2023,Tunisia,1,0,1,1.0
+NZ,New Zealand,2023,Tuvalu,18,1,19,0.9473684210526315
+NZ,New Zealand,2023,Türkiye,11,19,30,0.36666666666666664
+NZ,New Zealand,2023,Uganda,4,3,7,0.5714285714285714
+NZ,New Zealand,2023,Ukraine,2,1,3,0.6666666666666666
+NZ,New Zealand,2023,United Kingdom of Great Britain and Northern Ireland,191,6,197,0.9695431472081218
+NZ,New Zealand,2023,United Republic of Tanzania,4,6,10,0.4
+NZ,New Zealand,2023,United States of America,1863,31,1894,0.9836325237592397
+NZ,New Zealand,2023,Uruguay,17,2,19,0.8947368421052632
+NZ,New Zealand,2023,Uzbekistan,0,7,7,0.0
+NZ,New Zealand,2023,Vanuatu,16,4,20,0.8
+NZ,New Zealand,2023,Venezuela (Bolivarian Republic of),8,4,12,0.6666666666666666
+NZ,New Zealand,2023,Viet Nam,529,133,662,0.7990936555891238
+NZ,New Zealand,2023,Yemen,2,3,5,0.4
+NZ,New Zealand,2023,Zambia,2,3,5,0.4
+NZ,New Zealand,2023,Zimbabwe,24,41,65,0.36923076923076925
+NZ,New Zealand,2024,Afghanistan,3,25,28,0.10714285714285714
+NZ,New Zealand,2024,Albania,1,0,1,1.0
+NZ,New Zealand,2024,Algeria,0,4,4,0.0
+NZ,New Zealand,2024,Argentina,67,16,83,0.8072289156626506
+NZ,New Zealand,2024,Austria,72,0,72,1.0
+NZ,New Zealand,2024,Azerbaijan,2,0,2,1.0
+NZ,New Zealand,2024,Bahrain,2,0,2,1.0
+NZ,New Zealand,2024,Bangladesh,301,364,665,0.45263157894736844
+NZ,New Zealand,2024,Barbados,1,0,1,1.0
+NZ,New Zealand,2024,Belarus,2,0,2,1.0
+NZ,New Zealand,2024,Belgium,58,0,58,1.0
+NZ,New Zealand,2024,Belize,3,0,3,1.0
+NZ,New Zealand,2024,Bhutan,84,23,107,0.7850467289719626
+NZ,New Zealand,2024,Bolivia (Plurinational State of),11,5,16,0.6875
+NZ,New Zealand,2024,Botswana,4,3,7,0.5714285714285714
+NZ,New Zealand,2024,Brazil,473,93,566,0.8356890459363958
+NZ,New Zealand,2024,Brunei Darussalam,7,0,7,1.0
+NZ,New Zealand,2024,Bulgaria,4,0,4,1.0
+NZ,New Zealand,2024,Cambodia,157,20,177,0.8870056497175142
+NZ,New Zealand,2024,Cameroon,0,8,8,0.0
+NZ,New Zealand,2024,Canada,346,5,351,0.9857549857549858
+NZ,New Zealand,2024,Chad,0,11,11,0.0
+NZ,New Zealand,2024,Chile,331,46,377,0.8779840848806366
+NZ,New Zealand,2024,China,10400,432,10832,0.9601181683899557
+NZ,New Zealand,2024,"China, Hong Kong Special Administrative Region",393,10,403,0.9751861042183623
+NZ,New Zealand,2024,"China, Macao Special Administrative Region",25,4,29,0.8620689655172413
+NZ,New Zealand,2024,Colombia,329,168,497,0.6619718309859155
+NZ,New Zealand,2024,Costa Rica,3,1,4,0.75
+NZ,New Zealand,2024,Czechia,27,0,27,1.0
+NZ,New Zealand,2024,Democratic Republic of the Congo,2,5,7,0.2857142857142857
+NZ,New Zealand,2024,Denmark,95,0,95,1.0
+NZ,New Zealand,2024,Djibouti,0,1,1,0.0
+NZ,New Zealand,2024,Dominica,1,0,1,1.0
+NZ,New Zealand,2024,Dominican Republic,0,3,3,0.0
+NZ,New Zealand,2024,Ecuador,51,38,89,0.5730337078651685
+NZ,New Zealand,2024,Egypt,12,8,20,0.6
+NZ,New Zealand,2024,El Salvador,1,0,1,1.0
+NZ,New Zealand,2024,Eritrea,1,0,1,1.0
+NZ,New Zealand,2024,Estonia,3,0,3,1.0
+NZ,New Zealand,2024,Eswatini,2,1,3,0.6666666666666666
+NZ,New Zealand,2024,Ethiopia,9,7,16,0.5625
+NZ,New Zealand,2024,Fiji,175,57,232,0.7543103448275862
+NZ,New Zealand,2024,Finland,21,7,28,0.75
+NZ,New Zealand,2024,France,294,7,301,0.9767441860465116
+NZ,New Zealand,2024,Gambia,0,2,2,0.0
+NZ,New Zealand,2024,Georgia,1,1,2,0.5
+NZ,New Zealand,2024,Germany,1678,7,1685,0.9958456973293769
+NZ,New Zealand,2024,Ghana,12,20,32,0.375
+NZ,New Zealand,2024,Greece,3,0,3,1.0
+NZ,New Zealand,2024,Grenada,1,0,1,1.0
+NZ,New Zealand,2024,Guatemala,1,0,1,1.0
+NZ,New Zealand,2024,Honduras,6,0,6,1.0
+NZ,New Zealand,2024,Hungary,16,1,17,0.9411764705882353
+NZ,New Zealand,2024,Iceland,2,0,2,1.0
+NZ,New Zealand,2024,India,5452,5698,11150,0.48896860986547086
+NZ,New Zealand,2024,Indonesia,583,57,640,0.9109375
+NZ,New Zealand,2024,Iran (Islamic Republic of),97,107,204,0.47549019607843135
+NZ,New Zealand,2024,Iraq,2,3,5,0.4
+NZ,New Zealand,2024,Ireland,34,1,35,0.9714285714285714
+NZ,New Zealand,2024,Israel,11,0,11,1.0
+NZ,New Zealand,2024,Italy,209,0,209,1.0
+NZ,New Zealand,2024,Jamaica,2,0,2,1.0
+NZ,New Zealand,2024,Japan,2367,13,2380,0.9945378151260504
+NZ,New Zealand,2024,Jordan,16,9,25,0.64
+NZ,New Zealand,2024,Kazakhstan,12,8,20,0.6
+NZ,New Zealand,2024,Kenya,34,54,88,0.38636363636363635
+NZ,New Zealand,2024,Kiribati,27,0,27,1.0
+NZ,New Zealand,2024,Kuwait,96,4,100,0.96
+NZ,New Zealand,2024,Kyrgyzstan,2,3,5,0.4
+NZ,New Zealand,2024,Lao People's Democratic Republic,140,7,147,0.9523809523809523
+NZ,New Zealand,2024,Latvia,2,0,2,1.0
+NZ,New Zealand,2024,Lebanon,3,2,5,0.6
+NZ,New Zealand,2024,Liberia,0,1,1,0.0
+NZ,New Zealand,2024,Libya,0,1,1,0.0
+NZ,New Zealand,2024,Lithuania,1,1,2,0.5
+NZ,New Zealand,2024,Luxembourg,6,0,6,1.0
+NZ,New Zealand,2024,Malawi,2,1,3,0.6666666666666666
+NZ,New Zealand,2024,Malaysia,445,20,465,0.956989247311828
+NZ,New Zealand,2024,Maldives,13,2,15,0.8666666666666667
+NZ,New Zealand,2024,Malta,1,0,1,1.0
+NZ,New Zealand,2024,Marshall Islands,3,0,3,1.0
+NZ,New Zealand,2024,Mauritius,7,1,8,0.875
+NZ,New Zealand,2024,Mexico,123,16,139,0.8848920863309353
+NZ,New Zealand,2024,Mongolia,25,38,63,0.3968253968253968
+NZ,New Zealand,2024,Morocco,4,5,9,0.4444444444444444
+NZ,New Zealand,2024,Mozambique,2,1,3,0.6666666666666666
+NZ,New Zealand,2024,Myanmar,223,322,545,0.4091743119266055
+NZ,New Zealand,2024,Namibia,1,2,3,0.3333333333333333
+NZ,New Zealand,2024,Naoero,1,0,1,1.0
+NZ,New Zealand,2024,Nepal,1128,1905,3033,0.37190900098911966
+NZ,New Zealand,2024,Netherlands (Kingdom of the),86,1,87,0.9885057471264368
+NZ,New Zealand,2024,Nicaragua,1,0,1,1.0
+NZ,New Zealand,2024,Niger,0,1,1,0.0
+NZ,New Zealand,2024,Nigeria,55,106,161,0.3416149068322981
+NZ,New Zealand,2024,North Macedonia,1,0,1,1.0
+NZ,New Zealand,2024,Norway,103,1,104,0.9903846153846154
+NZ,New Zealand,2024,Oman,42,3,45,0.9333333333333333
+NZ,New Zealand,2024,Pakistan,153,487,640,0.2390625
+NZ,New Zealand,2024,Palau,1,0,1,1.0
+NZ,New Zealand,2024,Panama,3,2,5,0.6
+NZ,New Zealand,2024,Papua New Guinea,69,9,78,0.8846153846153846
+NZ,New Zealand,2024,Paraguay,2,1,3,0.6666666666666666
+NZ,New Zealand,2024,Peru,40,21,61,0.6557377049180327
+NZ,New Zealand,2024,Philippines,985,360,1345,0.7323420074349443
+NZ,New Zealand,2024,Poland,16,0,16,1.0
+NZ,New Zealand,2024,Portugal,18,0,18,1.0
+NZ,New Zealand,2024,Republic of Korea,1208,24,1232,0.9805194805194806
+NZ,New Zealand,2024,Romania,6,0,6,1.0
+NZ,New Zealand,2024,Russian Federation,145,43,188,0.7712765957446809
+NZ,New Zealand,2024,Rwanda,2,2,4,0.5
+NZ,New Zealand,2024,Saint Lucia,2,0,2,1.0
+NZ,New Zealand,2024,Samoa,49,2,51,0.9607843137254902
+NZ,New Zealand,2024,Saudi Arabia,34,19,53,0.6415094339622641
+NZ,New Zealand,2024,Sierra Leone,0,2,2,0.0
+NZ,New Zealand,2024,Singapore,220,10,230,0.9565217391304348
+NZ,New Zealand,2024,Slovakia,12,0,12,1.0
+NZ,New Zealand,2024,Solomon Islands,19,3,22,0.8636363636363636
+NZ,New Zealand,2024,Somalia,0,2,2,0.0
+NZ,New Zealand,2024,South Africa,59,51,110,0.5363636363636364
+NZ,New Zealand,2024,South Sudan,1,0,1,1.0
+NZ,New Zealand,2024,Spain,69,0,69,1.0
+NZ,New Zealand,2024,Sri Lanka,1716,508,2224,0.7715827338129496
+NZ,New Zealand,2024,State of Palestine,3,0,3,1.0
+NZ,New Zealand,2024,Sudan,2,5,7,0.2857142857142857
+NZ,New Zealand,2024,Suriname,2,0,2,1.0
+NZ,New Zealand,2024,Sweden,71,0,71,1.0
+NZ,New Zealand,2024,Switzerland,104,3,107,0.9719626168224299
+NZ,New Zealand,2024,Syrian Arab Republic,2,8,10,0.2
+NZ,New Zealand,2024,Taiwan,303,12,315,0.9619047619047619
+NZ,New Zealand,2024,Tajikistan,2,0,2,1.0
+NZ,New Zealand,2024,Thailand,1424,175,1599,0.890556597873671
+NZ,New Zealand,2024,Timor-Leste,45,2,47,0.9574468085106383
+NZ,New Zealand,2024,Togo,0,1,1,0.0
+NZ,New Zealand,2024,Tonga,96,17,113,0.8495575221238938
+NZ,New Zealand,2024,Trinidad and Tobago,3,0,3,1.0
+NZ,New Zealand,2024,Tuvalu,17,0,17,1.0
+NZ,New Zealand,2024,Türkiye,11,39,50,0.22
+NZ,New Zealand,2024,Uganda,4,5,9,0.4444444444444444
+NZ,New Zealand,2024,Ukraine,8,1,9,0.8888888888888888
+NZ,New Zealand,2024,United Arab Emirates,26,0,26,1.0
+NZ,New Zealand,2024,United Kingdom of Great Britain and Northern Ireland,192,0,192,1.0
+NZ,New Zealand,2024,United Republic of Tanzania,6,8,14,0.42857142857142855
+NZ,New Zealand,2024,United States of America,2120,34,2154,0.9842154131847726
+NZ,New Zealand,2024,Uruguay,17,4,21,0.8095238095238095
+NZ,New Zealand,2024,Uzbekistan,1,1,2,0.5
+NZ,New Zealand,2024,Vanuatu,21,0,21,1.0
+NZ,New Zealand,2024,Venezuela (Bolivarian Republic of),9,2,11,0.8181818181818182
+NZ,New Zealand,2024,Viet Nam,694,178,872,0.7958715596330275
+NZ,New Zealand,2024,Yemen,1,3,4,0.25
+NZ,New Zealand,2024,Zambia,5,3,8,0.625
+NZ,New Zealand,2024,Zimbabwe,19,37,56,0.3392857142857143
+NZ,New Zealand,2025,Afghanistan,1,15,16,0.0625
+NZ,New Zealand,2025,Algeria,3,3,6,0.5
+NZ,New Zealand,2025,Angola,0,1,1,0.0
+NZ,New Zealand,2025,Argentina,70,18,88,0.7954545454545454
+NZ,New Zealand,2025,Armenia,2,2,4,0.5
+NZ,New Zealand,2025,Australia,2,0,2,1.0
+NZ,New Zealand,2025,Austria,84,0,84,1.0
+NZ,New Zealand,2025,Bahrain,1,0,1,1.0
+NZ,New Zealand,2025,Bangladesh,678,414,1092,0.6208791208791209
+NZ,New Zealand,2025,Barbados,1,0,1,1.0
+NZ,New Zealand,2025,Belarus,2,1,3,0.6666666666666666
+NZ,New Zealand,2025,Belgium,58,0,58,1.0
+NZ,New Zealand,2025,Benin,0,3,3,0.0
+NZ,New Zealand,2025,Bhutan,53,64,117,0.452991452991453
+NZ,New Zealand,2025,Bolivia (Plurinational State of),10,2,12,0.8333333333333334
+NZ,New Zealand,2025,Brazil,569,93,662,0.8595166163141994
+NZ,New Zealand,2025,Brunei Darussalam,6,0,6,1.0
+NZ,New Zealand,2025,Bulgaria,4,1,5,0.8
+NZ,New Zealand,2025,Burundi,0,2,2,0.0
+NZ,New Zealand,2025,Cambodia,188,5,193,0.9740932642487047
+NZ,New Zealand,2025,Cameroon,0,8,8,0.0
+NZ,New Zealand,2025,Canada,270,3,273,0.989010989010989
+NZ,New Zealand,2025,Chad,0,3,3,0.0
+NZ,New Zealand,2025,Chile,232,48,280,0.8285714285714286
+NZ,New Zealand,2025,China,9704,139,9843,0.9858782891394899
+NZ,New Zealand,2025,"China, Hong Kong Special Administrative Region",360,2,362,0.994475138121547
+NZ,New Zealand,2025,"China, Macao Special Administrative Region",15,0,15,1.0
+NZ,New Zealand,2025,Colombia,294,167,461,0.6377440347071583
+NZ,New Zealand,2025,Congo,0,1,1,0.0
+NZ,New Zealand,2025,Costa Rica,5,1,6,0.8333333333333334
+NZ,New Zealand,2025,Croatia,1,0,1,1.0
+NZ,New Zealand,2025,Czechia,42,0,42,1.0
+NZ,New Zealand,2025,Democratic Republic of the Congo,0,6,6,0.0
+NZ,New Zealand,2025,Denmark,90,0,90,1.0
+NZ,New Zealand,2025,Dominica,1,0,1,1.0
+NZ,New Zealand,2025,Dominican Republic,2,0,2,1.0
+NZ,New Zealand,2025,Ecuador,31,27,58,0.5344827586206896
+NZ,New Zealand,2025,Egypt,15,23,38,0.39473684210526316
+NZ,New Zealand,2025,El Salvador,1,0,1,1.0
+NZ,New Zealand,2025,Eritrea,1,0,1,1.0
+NZ,New Zealand,2025,Estonia,2,0,2,1.0
+NZ,New Zealand,2025,Ethiopia,9,3,12,0.75
+NZ,New Zealand,2025,Fiji,147,40,187,0.786096256684492
+NZ,New Zealand,2025,Finland,28,0,28,1.0
+NZ,New Zealand,2025,France,270,2,272,0.9926470588235294
+NZ,New Zealand,2025,Gambia,1,0,1,1.0
+NZ,New Zealand,2025,Georgia,1,0,1,1.0
+NZ,New Zealand,2025,Germany,1956,5,1961,0.9974502804691484
+NZ,New Zealand,2025,Ghana,11,18,29,0.3793103448275862
+NZ,New Zealand,2025,Greece,1,0,1,1.0
+NZ,New Zealand,2025,Grenada,1,0,1,1.0
+NZ,New Zealand,2025,Guatemala,2,1,3,0.6666666666666666
+NZ,New Zealand,2025,Guinea,0,1,1,0.0
+NZ,New Zealand,2025,Guyana,3,0,3,1.0
+NZ,New Zealand,2025,Haiti,1,3,4,0.25
+NZ,New Zealand,2025,Honduras,0,1,1,0.0
+NZ,New Zealand,2025,Hungary,20,0,20,1.0
+NZ,New Zealand,2025,Iceland,3,0,3,1.0
+NZ,New Zealand,2025,India,4276,2838,7114,0.6010683159966264
+NZ,New Zealand,2025,Indonesia,520,10,530,0.9811320754716981
+NZ,New Zealand,2025,Iran (Islamic Republic of),92,74,166,0.5542168674698795
+NZ,New Zealand,2025,Iraq,4,3,7,0.5714285714285714
+NZ,New Zealand,2025,Ireland,32,0,32,1.0
+NZ,New Zealand,2025,Israel,10,3,13,0.7692307692307693
+NZ,New Zealand,2025,Italy,299,2,301,0.9933554817275747
+NZ,New Zealand,2025,Jamaica,4,0,4,1.0
+NZ,New Zealand,2025,Japan,2330,2,2332,0.9991423670668954
+NZ,New Zealand,2025,Jordan,9,8,17,0.5294117647058824
+NZ,New Zealand,2025,Kazakhstan,21,0,21,1.0
+NZ,New Zealand,2025,Kenya,55,68,123,0.44715447154471544
+NZ,New Zealand,2025,Kiribati,29,0,29,1.0
+NZ,New Zealand,2025,Kuwait,135,1,136,0.9926470588235294
+NZ,New Zealand,2025,Kyrgyzstan,3,0,3,1.0
+NZ,New Zealand,2025,Lao People's Democratic Republic,210,5,215,0.9767441860465116
+NZ,New Zealand,2025,Latvia,2,1,3,0.6666666666666666
+NZ,New Zealand,2025,Lebanon,2,3,5,0.4
+NZ,New Zealand,2025,Liberia,0,3,3,0.0
+NZ,New Zealand,2025,Liechtenstein,2,0,2,1.0
+NZ,New Zealand,2025,Lithuania,4,0,4,1.0
+NZ,New Zealand,2025,Luxembourg,5,0,5,1.0
+NZ,New Zealand,2025,Malawi,0,1,1,0.0
+NZ,New Zealand,2025,Malaysia,507,2,509,0.9960707269155207
+NZ,New Zealand,2025,Maldives,11,1,12,0.9166666666666666
+NZ,New Zealand,2025,Mali,3,1,4,0.75
+NZ,New Zealand,2025,Marshall Islands,1,0,1,1.0
+NZ,New Zealand,2025,Mauritius,10,1,11,0.9090909090909091
+NZ,New Zealand,2025,Mexico,129,10,139,0.9280575539568345
+NZ,New Zealand,2025,Micronesia (Federated States of),1,0,1,1.0
+NZ,New Zealand,2025,Mongolia,57,5,62,0.9193548387096774
+NZ,New Zealand,2025,Morocco,3,1,4,0.75
+NZ,New Zealand,2025,Myanmar,226,239,465,0.4860215053763441
+NZ,New Zealand,2025,Namibia,2,1,3,0.6666666666666666
+NZ,New Zealand,2025,Naoero,2,0,2,1.0
+NZ,New Zealand,2025,Nepal,1024,918,1942,0.5272914521112255
+NZ,New Zealand,2025,Netherlands (Kingdom of the),79,0,79,1.0
+NZ,New Zealand,2025,Nigeria,80,111,191,0.418848167539267
+NZ,New Zealand,2025,North Macedonia,1,0,1,1.0
+NZ,New Zealand,2025,Norway,150,1,151,0.9933774834437086
+NZ,New Zealand,2025,Oman,26,1,27,0.9629629629629629
+NZ,New Zealand,2025,Pakistan,185,216,401,0.4613466334164589
+NZ,New Zealand,2025,Palau,1,0,1,1.0
+NZ,New Zealand,2025,Panama,3,0,3,1.0
+NZ,New Zealand,2025,Papua New Guinea,61,9,70,0.8714285714285714
+NZ,New Zealand,2025,Paraguay,6,1,7,0.8571428571428571
+NZ,New Zealand,2025,Peru,37,30,67,0.5522388059701493
+NZ,New Zealand,2025,Philippines,1151,67,1218,0.944991789819376
+NZ,New Zealand,2025,Poland,17,0,17,1.0
+NZ,New Zealand,2025,Portugal,11,0,11,1.0
+NZ,New Zealand,2025,Republic of Korea,1179,6,1185,0.9949367088607595
+NZ,New Zealand,2025,Republic of Moldova,2,1,3,0.6666666666666666
+NZ,New Zealand,2025,Romania,10,2,12,0.8333333333333334
+NZ,New Zealand,2025,Russian Federation,85,25,110,0.7727272727272727
+NZ,New Zealand,2025,Rwanda,3,0,3,1.0
+NZ,New Zealand,2025,Saint Kitts and Nevis,1,1,2,0.5
+NZ,New Zealand,2025,Saint Lucia,1,0,1,1.0
+NZ,New Zealand,2025,Samoa,37,1,38,0.9736842105263158
+NZ,New Zealand,2025,Saudi Arabia,31,3,34,0.9117647058823529
+NZ,New Zealand,2025,Serbia,3,1,4,0.75
+NZ,New Zealand,2025,Sierra Leone,0,1,1,0.0
+NZ,New Zealand,2025,Singapore,222,7,229,0.9694323144104804
+NZ,New Zealand,2025,Slovakia,6,0,6,1.0
+NZ,New Zealand,2025,Slovenia,1,0,1,1.0
+NZ,New Zealand,2025,Solomon Islands,32,1,33,0.9696969696969697
+NZ,New Zealand,2025,South Africa,43,17,60,0.7166666666666667
+NZ,New Zealand,2025,South Sudan,1,0,1,1.0
+NZ,New Zealand,2025,Spain,82,1,83,0.9879518072289156
+NZ,New Zealand,2025,Sri Lanka,1491,344,1835,0.8125340599455041
+NZ,New Zealand,2025,State of Palestine,1,2,3,0.3333333333333333
+NZ,New Zealand,2025,Sudan,2,4,6,0.3333333333333333
+NZ,New Zealand,2025,Suriname,2,0,2,1.0
+NZ,New Zealand,2025,Sweden,52,2,54,0.9629629629629629
+NZ,New Zealand,2025,Switzerland,150,3,153,0.9803921568627451
+NZ,New Zealand,2025,Syrian Arab Republic,3,7,10,0.3
+NZ,New Zealand,2025,Taiwan,358,1,359,0.9972144846796658
+NZ,New Zealand,2025,Thailand,979,24,1003,0.9760717846460618
+NZ,New Zealand,2025,Timor-Leste,34,0,34,1.0
+NZ,New Zealand,2025,Tonga,64,14,78,0.8205128205128205
+NZ,New Zealand,2025,Trinidad and Tobago,1,1,2,0.5
+NZ,New Zealand,2025,Tunisia,1,2,3,0.3333333333333333
+NZ,New Zealand,2025,Tuvalu,19,0,19,1.0
+NZ,New Zealand,2025,Türkiye,15,19,34,0.4411764705882353
+NZ,New Zealand,2025,Uganda,2,4,6,0.3333333333333333
+NZ,New Zealand,2025,Ukraine,9,1,10,0.9
+NZ,New Zealand,2025,United Arab Emirates,8,0,8,1.0
+NZ,New Zealand,2025,United Kingdom of Great Britain and Northern Ireland,213,3,216,0.9861111111111112
+NZ,New Zealand,2025,United Republic of Tanzania,1,4,5,0.2
+NZ,New Zealand,2025,United States of America,2012,28,2040,0.9862745098039216
+NZ,New Zealand,2025,Uruguay,9,2,11,0.8181818181818182
+NZ,New Zealand,2025,Uzbekistan,1,4,5,0.2
+NZ,New Zealand,2025,Vanuatu,19,5,24,0.7916666666666666
+NZ,New Zealand,2025,Venezuela (Bolivarian Republic of),9,4,13,0.6923076923076923
+NZ,New Zealand,2025,Viet Nam,711,126,837,0.8494623655913979
+NZ,New Zealand,2025,Yemen,0,7,7,0.0
+NZ,New Zealand,2025,Zambia,2,1,3,0.6666666666666666
+NZ,New Zealand,2025,Zimbabwe,26,45,71,0.36619718309859156

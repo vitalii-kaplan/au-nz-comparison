@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import re
 import shutil
 import subprocess
 import sys
@@ -51,6 +52,26 @@ def require_initial_inputs() -> None:
 def run(command: list[str], *, cwd: Path = ROOT) -> None:
     print(f"+ {' '.join(command)}", flush=True)
     subprocess.run(command, cwd=cwd, check=True)
+
+
+def format_cms_table(name: str, contents: str) -> str:
+    """Apply journal presentation rules to the CMS copy of a generated table."""
+    contents = re.sub(r"(?<=\d),(?=\d{3}(?:\D|$))", "", contents)
+    if name == "country_specific_results.tex":
+        contents = contents.replace(
+            "Largest displayed country-specific AU-minus-NZ differences among countries with at least 50 decisions in each destination",
+            "Largest approval-rate differences by applicant origin",
+        )
+        contents = contents.replace(
+            "Country & AU $n$ & NZ $n$",
+            "Origin & AU decisions & NZ decisions",
+        )
+        contents = contents.replace(
+            "Notes: The complete table contains all",
+            "Notes: The table shows the ten largest absolute differences among origins "
+            "with at least 50 recorded decisions in each destination. The full analysis includes all",
+        )
+    return contents
 
 
 def reproduce_cms(*, au_scope: str, skip_preparation: bool) -> None:
@@ -106,6 +127,8 @@ def reproduce_cms(*, au_scope: str, skip_preparation: bool) -> None:
         for kind in ("tables", "figures"):
             for asset in sorted((stage / "article" / kind).glob("*.tex")):
                 contents = asset.read_text(encoding="utf-8")
+                if kind == "tables":
+                    contents = format_cms_table(asset.name, contents)
                 if asset.name == "country_difference_forest.tex":
                     contents = contents.replace(r"width=0.84\textwidth", r"width=0.68\textwidth")
                 if asset.name == "pooled_standardized_probabilities.tex":

@@ -41,6 +41,10 @@ The main pipeline runs these generators after the statistical results pass and b
 
 These five generators produce exactly the seven tables and seven figures imported by the manuscript. They verify the relevant analysis manifests and output hashes before writing publication artifacts.
 
+The seven-sector CMS rebuild applies the journal's table formatting when it copies the generated tables into `article_cms/tables/`. After rebuilding, run `python3 scripts/export_cms_figures.py` to export the current figure inputs as standalone vector PDFs beside their LaTeX sources in `article_cms/figures/`. The export uses pdfLaTeX, PGFPlots and the `standalone` class.
+
+Run `python3 scripts/export_cms_supplements.py` to regenerate the CMS additional CSVs from the seven-sector preparation audit and verified artifact manifest. The export selects the pooled model, joins threshold decision totals to the sensitivity estimates, and gives the harmonised origin-by-year input columns reader-facing names. See the [additional file upload order](../article_cms/SUBMISSION.md#additional-file-upload-order) and the [supplementary data guide](../article_cms/supplements/README.md).
+
 To regenerate only publication artifacts after a successful analysis run:
 
 ```sh

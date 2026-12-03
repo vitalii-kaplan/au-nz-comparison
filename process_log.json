@@ -1463,6 +1463,105 @@
         "article_cms/manuscript.tex",
         "article_cms/manuscript.pdf"
       ]
+    },
+    {
+      "id": "072",
+      "date": "2026-12-03",
+      "phase": "cms_submission_requirements",
+      "status": "statically_validated",
+      "summary": "Saved the current CMS Original Article requirements and project-specific submission steps.",
+      "verification": [
+        "Checked the live journal and publisher guidance and compared it with the current seven-sector manuscript and its inclusive word count."
+      ],
+      "artifacts": [
+        "article_cms/SUBMISSION.md",
+        "article_cms/README.md"
+      ]
+    },
+    {
+      "id": "073",
+      "date": "2026-12-03",
+      "phase": "cms_publication_figures_and_tables",
+      "status": "empirically_verified",
+      "summary": "Exported seven standalone CMS figures and reformatted the editable publication tables.",
+      "changes": [
+        "Added a reproducible vector PDF export from the manuscript's existing PGFPlots inputs.",
+        "Applied CMS-only table formatting during reproduction, shortened the country-specific table title and moved its selection rule into the note."
+      ],
+      "verification": [
+        "Reproduced the seven-sector results using prepared inputs, passed all 32 tests and rebuilt the manuscript.",
+        "Compared numeric table entries with the prior version after normalising thousands separators and confirmed that all values matched.",
+        "Inspected the seven rendered figures and Table 9 and verified single-page PDFs with embedded fonts, no raster images, compliant dimensions and file sizes."
+      ],
+      "artifacts": [
+        "article_cms/figures/",
+        "article_cms/tables/",
+        "article_cms/manuscript.pdf",
+        "article_cms/SUBMISSION.md",
+        "scripts/export_cms_figures.py",
+        "scripts/reproduce_article.py",
+        "scripts/README.md"
+      ]
+    },
+    {
+      "id": "074",
+      "date": "2026-12-03",
+      "phase": "cms_supplementary_results",
+      "status": "statically_validated",
+      "summary": "Prepared the selected supporting results for the seven-sector CMS manuscript.",
+      "changes": [
+        "Exported five CSVs covering Australian sector totals, all matched-origin results, pooled model diagnostics and influence, and minimum-decision sensitivity.",
+        "Cited the files in order and added manuscript descriptions and an upload inventory."
+      ],
+      "verification": [
+        "Verified result hashes, reconciled sector totals with the preparation audit, checked pooled-only diagnostics and checked all four decision thresholds.",
+        "Rebuilt the manuscript and verified all five additional-file citations and descriptions."
+      ],
+      "artifacts": [
+        "article_cms/supplements/",
+        "article_cms/manuscript.tex",
+        "article_cms/manuscript.pdf",
+        "article_cms/SUBMISSION.md",
+        "scripts/export_cms_supplements.py",
+        "scripts/README.md"
+      ]
+    },
+    {
+      "id": "075",
+      "date": "2026-12-03",
+      "phase": "cms_supplementary_analysis_data",
+      "status": "empirically_verified",
+      "summary": "Packaged the harmonised annual decision counts and documented the six supporting files.",
+      "changes": [
+        "Exported 1,385 destination-origin-year records from the verified prepared-data artifact, retaining values and giving count columns reader-facing names.",
+        "Added a supplementary data guide and linked Additional file 6 from the manuscript and submission inventory."
+      ],
+      "verification": [
+        "Checked that every exported row matched the source after renaming columns and independently reproduced both pooled approval rates, the 177 matched origins, the 11.52-point gap and all four threshold sample sizes.",
+        "Rebuilt the manuscript and verified the data availability statement and Additional file 6 description in the PDF."
+      ],
+      "artifacts": [
+        "article_cms/supplements/additional-file-6-harmonised-decision-counts.csv",
+        "article_cms/supplements/README.md",
+        "article_cms/manuscript.tex",
+        "article_cms/manuscript.pdf",
+        "article_cms/SUBMISSION.md",
+        "scripts/export_cms_supplements.py"
+      ]
+    },
+    {
+      "id": "076",
+      "date": "2026-12-03",
+      "phase": "cms_repository_anonymisation_plan",
+      "status": "statically_validated",
+      "summary": "Documented how to handle the author-identifying repository URL and earlier preprint during double-anonymous review.",
+      "verification": [
+        "Checked the cross-link between the README and submission guide and updated the guide to the latest inclusive word count."
+      ],
+      "artifacts": [
+        "article_cms/SUBMISSION.md",
+        "article_cms/README.md"
+      ]
     }
   ]
 }

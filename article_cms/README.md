@@ -2,9 +2,11 @@
 
 ## Purpose and status
 
+See the [submission guide](SUBMISSION.md) for the requirements checked on 3 December 2026 and the current preparation sequence.
+
 This directory is reserved for preparing the matched-origin article for submission to *Comparative Migration Studies* (CMS), Springer Nature journal 40878. It is separate from `../article/`, which remains the source of record for the published preprint and its reproducible publication artifacts.
 
-The [LaTeX working draft](manuscript.tex) and its [PDF](manuscript.pdf) use the official December 2024 Springer Nature template with double spacing, page and line numbers, and alphabetical author–year references. The author-identified draft includes the CMS declarations. Six [simulated reviews](review/round-01-reviewer-report.md) of frozen Draft 01 are recorded. The author response, word-limit edits, and preparation of the double-anonymous package are upcoming checklist items.
+The [LaTeX working draft](manuscript.tex) and its [PDF](manuscript.pdf) use the official December 2024 Springer Nature template with double spacing, page and line numbers, and alphabetical author–year references. The author-identified draft includes the CMS declarations. The six [simulated reviews](review/round-01-reviewer-report.md) of frozen Draft 01 and the [author response](review/round-01-author-response.md) are recorded. The current draft is within the word limit. Preparation of the double-anonymous package is next.
 
 Build locally from this directory with `latexmk -pdf -interaction=nonstopmode -halt-on-error manuscript.tex`. The draft carries local copies of the bibliography and the figure and table inputs. The reference and class files come from the [official Springer Nature template package](https://www.springernature.com/gp/authors/campaigns/latex-author-support). The clean build was verified with TeX Live 2024. CMS specifies TeX Live 2021 for its submission system.
 
@@ -90,7 +92,7 @@ The following findings are based on the repository state inspected on 2 December
 | --- | --- | --- |
 | Journal format | `../article/article.tex` uses the LLNCS class and bibliography style. | Create a CMS-specific working copy using the current Springer Nature template and journal citation style. Do not overwrite the preprint source. |
 | Word limit | The proofread PDF contains about 7,500 words by a conservative count of PDF text tokens, including references, tables and figure text and excluding page and line labels. | Repeat the inclusive count on the final submission version. |
-| Review anonymity | The working draft contains the author, email and ORCID. The text and bibliography identify the public repository and earlier author work. | Produce a separate title page and an anonymized review package according to the live submission workflow. Preserve necessary source and data citations. Record the earlier preprint and its DOI in the portal and cover letter. |
+| Review anonymity | The working draft contains the author, email and ORCID, and the GitHub URL identifies the author. | Prepare a separate title page and review copy. Omit the named GitHub link and repository citation from reviewer-facing files, retain the source dataset citation, and provide the GitHub link and preprint disclosure to the editor. [Review instructions](SUBMISSION.md#repository-and-preprint-during-review) |
 | Declarations | The CMS draft includes the required headings and an AI-use statement for CMS preparation. | Confirm the full AI-use statement against the history of the submitted version. |
 | Data and code availability | The draft identifies the dataset DOI, repository, and seven-sector rebuild configuration. The rebuild produces its checksum manifest at `data/results/cms-all-sectors/data/results/manifests/artifact_manifest.csv`. | Cite the exact commit or release once the submission revision is recorded in version control. |
 | Figures and tables | Publication artifacts are generated as LaTeX inputs under `../article/figures/` and `../article/tables/`. | Check title and legend limits, monochrome table rules, final dimensions, embedded fonts, and whether each figure needs a separate upload file. |

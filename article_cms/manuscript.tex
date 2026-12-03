@@ -135,6 +135,8 @@ Australia's records combine Foreign Affairs and Defence in one sector. New Zeala
 
 Within those sectors, we selected records coded \texttt{Outside Australia} for client location and \texttt{Primary} for applicant type. We used the reported decision month and financial year to reconstruct calendar years 2022--2025. July through December belong to the starting year of the financial year, and January through June belong to the following year. Each calendar year contains all 12 months. We then summed grants and refusals by calendar year and published citizenship label.
 
+Additional file~1 reports decision counts, shares and grant rates by Australian sector before origin harmonisation.
+
 \subsection{Common decision measure and validation}
 
 Table~\ref{tab:scope-by-destination} compares the definitions used by the two agencies. Harmonisation aligns country names while retaining the sources' citizenship and nationality concepts \citep{DHAStudentVisaProgram2024,INZStudentVisaDecisions2022,INZStudentVisaDecisions2023,INZStudentVisaDecisions2024,INZStudentVisaDecisions2025}.
@@ -172,7 +174,7 @@ We pool the four harmonised years by destination and origin. The pooled data con
 
 \subsection{Research repository}
 
-The research repository is available on GitHub \citep{Kaplan2026AUNZComparisonRepository}. All repository paths cited in this article are relative to the repository root. The article\_cms/ directory contains the manuscript and supplementary material, including \mbox{article\_cms/Improvements.md}. The file data/README.md records the source files, snapshot dates and checksums and explains how to download and extract the Zenodo inputs. The scripts/, src/ and tests/ directories contain the preparation and reproduction utilities, statistical modules and validation tests, respectively.
+The research repository is available on GitHub \citep{Kaplan2026AUNZComparisonRepository}. All repository paths cited in this article are relative to the repository root. The article\_cms/ directory contains the manuscript and the supporting tables in \mbox{article\_cms/supplements/}. The file data/README.md records the source files, snapshot dates and checksums and explains how to download and extract the Zenodo inputs. The scripts/, src/ and tests/ directories contain the preparation and reproduction utilities, statistical modules and validation tests, respectively.
 
 
 \section{Methods}
@@ -279,7 +281,7 @@ Figure~\ref{fig:descriptive-ecdfs} shows the distributions of approval rates and
 
 \subsection{Matched-Country Approval-Rate Differences}
 
-Of the 177 matched origins, 112 had higher rates in Australia, 56 in New Zealand, and nine had equal rates. The mean Australian-minus-New Zealand difference was 11.52 percentage points (95\% CI 8.16 to 14.88). The median difference was 5.22 points (bootstrap 95\% CI 1.46 to 10.13; Table~\ref{tab:matched-country-comparison}). These differences compare the two recorded populations. Australia's seven sectors and New Zealand's pooled visa categories can yield different course and sponsorship mixes within an origin. The Australian sector counts, shares, and grant rates are reported in the repository supplement at article\_cms/Improvements.md.
+Of the 177 matched origins, 112 had higher rates in Australia, 56 in New Zealand, and nine had equal rates. The mean Australian-minus-New Zealand difference was 11.52 percentage points (95\% CI 8.16 to 14.88). The median difference was 5.22 points (bootstrap 95\% CI 1.46 to 10.13; Table~\ref{tab:matched-country-comparison}). These differences compare the two recorded populations. Australia's seven sectors and New Zealand's pooled visa categories can yield different course and sponsorship mixes within an origin.
 
 \input{tables/matched_country_comparison}
 
@@ -313,6 +315,8 @@ Origins with higher rates in Australia generally had higher rates in New Zealand
 
 Of the 177 origin-specific comparisons, 68 met the rule for the Pearson chi-square test and 109 used Fisher's exact test. After Benjamini--Hochberg adjustment, 61 remained significant at the 0.05 false-discovery-rate threshold. Of these, 49 had higher recorded rates in Australia and 12 in New Zealand. The supplementary ratio estimates required a zero-cell correction in 49 comparisons.
 
+Additional file~2 gives the complete counts, rates, effect estimates and test results for all 177 matched origins.
+
 Table~\ref{tab:country-specific-results} and Figure~\ref{fig:country-difference-forest} show the 10 and 20 largest absolute differences, respectively, among origins with at least 50 decisions per destination. The Newcombe intervals in both displays are pointwise. In the table, the gaps range from $-21.0$ points for Thailand to 40.5 points for Afghanistan. All ten remained significant after adjustment across the full family of 177 tests.
 
 \input{tables/country_specific_results}
@@ -337,7 +341,7 @@ The pooled fixed-effect model retained 168 origins and 1,327,769 decisions after
 \label{fig:pooled-standardized-probabilities}
 \end{figure}
 
-The model converged in five iterations without fitting warnings. The Pearson dispersion ratio was 53.34, indicating substantial unexplained variation under the grouped binomial specification \citep{Williams1982}. The largest Cook's distances were for the Australian observations for Bangladesh (97.84), Nepal (90.71), and the Philippines (63.55) \citep{Pregibon1981}. These observations were retained. The cluster-robust interval allows for dependence within origins. The shared coefficient still compresses substantial variation in the destination association, so the contrast is reported as a secondary summary of the fitted model.
+The model converged in five iterations without fitting warnings. The Pearson dispersion ratio was 53.34, indicating substantial unexplained variation under the grouped binomial specification \citep{Williams1982}. The largest Cook's distances were for the Australian observations for Bangladesh (97.84), Nepal (90.71), and the Philippines (63.55) \citep{Pregibon1981}. These observations were retained. The cluster-robust interval allows for dependence within origins. The shared coefficient still compresses substantial variation in the destination association, so the contrast is reported as a secondary summary of the fitted model. Additional file~3 reports the model diagnostics, and Additional file~4 lists the observations with the largest Cook's distances.
 
 \section{Sensitivity Analysis}
 
@@ -347,7 +351,7 @@ The minimum decision thresholds of 20, 50, and 100 retained 96, 74, and 61 origi
 
 \input{tables/sensitivity_analysis}
 
-Pearson correlation increased from 0.682 across all origins to 0.822 at the 100-decision threshold. Spearman correlation increased from 0.665 to 0.817. All correlation intervals excluded zero (Table~\ref{tab:sensitivity-concordance}).
+Pearson correlation increased from 0.682 across all origins to 0.822 at the 100-decision threshold. Spearman correlation increased from 0.665 to 0.817. All correlation intervals excluded zero (Table~\ref{tab:sensitivity-concordance}). Additional file~5 gives the full estimates, intervals, tests and decision totals at each threshold.
 
 \begin{figure}
 \centering
@@ -391,7 +395,7 @@ In a follow-up study, we plan to use the same seven-sector Australian data and p
 \section*{Declarations}
 
 \subsection*{Availability of data and materials}
-The public aggregate source tables analysed in this study are available in the Country-to-Visa dataset on Zenodo \citep{Kaplan2026CountryToVisaDataset}, \url{https://doi.org/10.5281/zenodo.21446641}. The research repository provides the \texttt{all-sectors} configuration and rebuild instructions in article\_cms/README.md \citep{Kaplan2026AUNZComparisonRepository}. The rebuild generates the derived tables and figures, an input and output checksum manifest, and the complete results for 177 matched origins.
+The public aggregate source tables analysed in this study are available in the Country-to-Visa dataset on Zenodo \citep{Kaplan2026CountryToVisaDataset}, \url{https://doi.org/10.5281/zenodo.21446641}. Additional file~6 provides the harmonised annual decision counts used in the analysis. The research repository provides the \texttt{all-sectors} configuration and rebuild instructions in article\_cms/README.md \citep{Kaplan2026AUNZComparisonRepository}. The guide in \mbox{article\_cms/supplements/README.md} explains the fields and units in the additional files. The rebuild generates the derived tables and figures, an input and output checksum manifest, and the complete results for 177 matched origins.
 
 \subsection*{Competing interests}
 The author declares no competing interests.
@@ -407,6 +411,20 @@ Not applicable.
 
 \subsection*{AI use in manuscript preparation}
 OpenAI Codex assisted with LaTeX formatting, figure layout, drafting the declarations from author-supplied information, and preparing the sourced visa-sector comparison and its accompanying text. The author takes responsibility for the manuscript.
+
+\section*{Additional files}
+
+Additional file~1 (CSV). Australian sector totals. Grants, refusals, decision counts, shares and grant rates for the seven sectors before origin harmonisation.
+
+Additional file~2 (CSV). Origin-specific approval-rate differences. Decision counts, approval rates, effect estimates, intervals and test results for all 177 matched origins. Rates and rate differences are expressed as proportions.
+
+Additional file~3 (CSV). Pooled model diagnostics. Convergence, dispersion and other checks for the pooled origin fixed-effects model, including the origins excluded because their recorded outcomes did not vary.
+
+Additional file~4 (CSV). Influential observations in the pooled model. The 20 origin--destination observations with the largest Cook's distances, with fitted probabilities, residuals and leverage.
+
+Additional file~5 (CSV). Minimum-decision sensitivity results. Paired differences, correlations, intervals, test results and decision totals at thresholds of 0, 20, 50 and 100 decisions in each destination. Paired rate differences are expressed as proportions.
+
+Additional file~6 (CSV). Harmonised annual decision counts. Positive and negative decisions, their sum and the approval proportion for each observed destination, applicant origin and calendar year from 2022 to 2025.
 
 \bibliography{bibliography}
 
