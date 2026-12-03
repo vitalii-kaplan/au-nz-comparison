@@ -1245,6 +1245,224 @@
         "scripts/README.md",
         "article_cms/review/round-01-author-response.md"
       ]
+    },
+    {
+      "id": "059",
+      "date": "2026-12-03",
+      "phase": "cms_manuscript_proofreading",
+      "status": "statically_validated",
+      "summary": "Proofread and tightened the CMS manuscript while preserving the abstract and results.",
+      "changes": [
+        "Consolidated repeated explanations of study scope, source provenance, matching, and interpretation.",
+        "Tightened transitions between the Introduction, Methods, Results and Discussion while preserving all five questions and publication assets."
+      ],
+      "verification": [
+        "Verified the abstract byte-for-byte and checked that all citation keys, section headings, asset inputs and numerical results were retained.",
+        "Compiled and inspected the revised PDF. The inclusive PDF token estimate decreased from 8,970 to 7,500 after excluding line and page labels."
+      ],
+      "artifacts": [
+        "article_cms/manuscript.tex",
+        "article_cms/manuscript.pdf",
+        "article_cms/README.md"
+      ]
+    },
+    {
+      "id": "060",
+      "date": "2026-12-03",
+      "phase": "cms_data_section_structure",
+      "status": "statically_validated",
+      "summary": "Consolidated the Australian data selection and sector crosswalk in Section 3.2.",
+      "changes": [
+        "Limited Section 3.1 to the source releases and their table summaries.",
+        "Moved the New Zealand coverage list, Australian sector-selection rationale, filters and calendar-year preparation into Section 3.2."
+      ],
+      "verification": [
+        "Rebuilt the PDF and verified that the crosswalk explanation appears once, under Section 3.2, and references Table 3."
+      ],
+      "artifacts": [
+        "article_cms/manuscript.tex",
+        "article_cms/manuscript.pdf"
+      ]
+    },
+    {
+      "id": "061",
+      "date": "2026-12-03",
+      "phase": "cms_repository_path_clarification",
+      "status": "statically_validated",
+      "summary": "Clarified how readers resolve repository-relative paths in the CMS manuscript and removed explicit path-font styling from prose references.",
+      "changes": [
+        "Moved and expanded the repository-navigation explanation at the end of the Data section.",
+        "Defined the repository root and described the article_cms, data, scripts, src and tests directories.",
+        "Rendered prose file references as ordinary text instead of using the LaTeX path command."
+      ],
+      "verification": [
+        "Rebuilt the 33-page manuscript PDF successfully with resolved citations and cross-references.",
+        "Inspected the rendered repository explanation and Improvements.md reference and confirmed that prose paths use the ordinary body font.",
+        "Validated process_log.json and git diff whitespace."
+      ],
+      "artifacts": [
+        "article_cms/manuscript.tex",
+        "article_cms/manuscript.pdf"
+      ]
+    },
+    {
+      "id": "062",
+      "date": "2026-12-03",
+      "phase": "cms_repository_subsection",
+      "status": "statically_validated",
+      "summary": "Created Section 3.5, Research repository, at the end of Data.",
+      "changes": [
+        "Placed the direct GitHub link and repository citation in the opening sentence.",
+        "Described the repository layout and how to resolve paths from its root."
+      ],
+      "verification": [
+        "Compiled the manuscript and verified the section number, opening citation, and clickable link in the PDF."
+      ],
+      "artifacts": [
+        "article_cms/manuscript.tex",
+        "article_cms/manuscript.pdf"
+      ]
+    },
+    {
+      "id": "063",
+      "date": "2026-12-03",
+      "phase": "cms_repository_citation_style",
+      "status": "statically_validated",
+      "summary": "Used the standard author-year citation for the GitHub repository in Section 3.5.",
+      "changes": [
+        "Removed the direct hyperlink from the opening sentence and kept the repository URL in its reference-list entry."
+      ],
+      "verification": [
+        "Checked the journal's Original Articles citation guidance and confirmed the compiled author-year citation and reference-list link."
+      ],
+      "artifacts": [
+        "article_cms/manuscript.tex",
+        "article_cms/manuscript.pdf"
+      ]
+    },
+    {
+      "id": "064",
+      "date": "2026-12-03",
+      "phase": "cms_repository_reference_title",
+      "status": "statically_validated",
+      "summary": "Updated the title of the GitHub repository reference.",
+      "changes": [
+        "Used the approved title Australian and New Zealand Student Visa Decisions: GitHub Research Repository.",
+        "Restored the previous capitalization of the Section 3.5 heading."
+      ],
+      "verification": [
+        "Rebuilt the PDF and verified the reference title, Kaplan 2026b citation, and clickable GitHub URL."
+      ],
+      "artifacts": [
+        "article_cms/bibliography.bib",
+        "article_cms/manuscript.tex",
+        "article_cms/manuscript.pdf"
+      ]
+    },
+    {
+      "id": "065",
+      "date": "2026-12-03",
+      "phase": "cms_validation_coverage_wording",
+      "status": "statically_validated",
+      "summary": "Aligned the wording of CMS Section 5.1 with the earlier manuscript.",
+      "changes": [
+        "Restored the fuller description of the validation checks and the transition from coverage to paired analyses.",
+        "Retained the CMS study's origin counts, overlap percentages and treatment of absent records."
+      ],
+      "verification": [
+        "Checked the figures against the CMS coverage table and verified the revised prose and table reference in the rebuilt PDF."
+      ],
+      "artifacts": [
+        "article_cms/manuscript.tex",
+        "article_cms/manuscript.pdf"
+      ]
+    },
+    {
+      "id": "066",
+      "date": "2026-12-03",
+      "phase": "cms_abstract_weighting_wording",
+      "status": "statically_validated",
+      "summary": "Clarified the equal weighting of matched origins in the abstract's opening sentence.",
+      "changes": [
+        "Stated that the 11.52-point mean difference gives each of the 177 matched origins equal weight."
+      ],
+      "verification": [
+        "Checked the estimate and interval against the manuscript results and verified the revised sentence in the rebuilt PDF."
+      ],
+      "artifacts": [
+        "article_cms/manuscript.tex",
+        "article_cms/manuscript.pdf"
+      ]
+    },
+    {
+      "id": "067",
+      "date": "2026-12-03",
+      "phase": "cms_abstract_opening_comparison",
+      "status": "statically_validated",
+      "summary": "Reordered the abstract opening to introduce the study and compare the two weighting approaches.",
+      "verification": [
+        "Checked the decision-weighted rates against the CMS descriptive table and verified the revised abstract in the rebuilt PDF."
+      ],
+      "artifacts": [
+        "article_cms/manuscript.tex",
+        "article_cms/manuscript.pdf"
+      ]
+    },
+    {
+      "id": "068",
+      "date": "2026-12-03",
+      "phase": "cms_abstract_gap_transition",
+      "status": "statically_validated",
+      "summary": "Made the transition from the overall approval rates to the larger equal-origin gap explicit.",
+      "verification": [
+        "Verified the revised transition, estimate and confidence interval in the rebuilt PDF."
+      ],
+      "artifacts": [
+        "article_cms/manuscript.tex",
+        "article_cms/manuscript.pdf"
+      ]
+    },
+    {
+      "id": "069",
+      "date": "2026-12-03",
+      "phase": "cms_data_matching_limitations",
+      "status": "statically_validated",
+      "summary": "Revised Limitations to explain the reporting differences and the uncertainty that remains after matching.",
+      "verification": [
+        "Checked the wording against the documented sector crosswalk and verified the table reference in the rebuilt PDF."
+      ],
+      "artifacts": [
+        "article_cms/manuscript.tex",
+        "article_cms/manuscript.pdf"
+      ]
+    },
+    {
+      "id": "070",
+      "date": "2026-12-03",
+      "phase": "cms_followup_wording",
+      "status": "statically_validated",
+      "summary": "Framed the follow-up study as planned work in the Conclusion.",
+      "verification": [
+        "Verified the revised paragraph in the rebuilt PDF."
+      ],
+      "artifacts": [
+        "article_cms/manuscript.tex",
+        "article_cms/manuscript.pdf"
+      ]
+    },
+    {
+      "id": "071",
+      "date": "2026-12-03",
+      "phase": "cms_conclusion_study_answers",
+      "status": "statically_validated",
+      "summary": "Added five numbered answers to the study questions in the Conclusion.",
+      "verification": [
+        "Checked all five answers against the Introduction and Results and verified the numbered list and table reference in the rebuilt PDF."
+      ],
+      "artifacts": [
+        "article_cms/manuscript.tex",
+        "article_cms/manuscript.pdf"
+      ]
     }
   ]
 }
