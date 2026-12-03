@@ -4,7 +4,7 @@
 
 This directory is reserved for preparing the matched-origin article for submission to *Comparative Migration Studies* (CMS), Springer Nature journal 40878. It is separate from `../article/`, which remains the source of record for the published preprint and its reproducible publication artifacts.
 
-The [LaTeX working draft](manuscript.tex) and its [PDF](manuscript.pdf) use the official December 2024 Springer Nature template with double spacing, page and line numbers, and alphabetical author–year references. The author-identified draft includes the CMS declarations. Simulated review, word-limit edits, and preparation of the double-anonymous package are upcoming checklist items.
+The [LaTeX working draft](manuscript.tex) and its [PDF](manuscript.pdf) use the official December 2024 Springer Nature template with double spacing, page and line numbers, and alphabetical author–year references. The author-identified draft includes the CMS declarations. Six [simulated reviews](review/round-01-reviewer-report.md) of frozen Draft 01 are recorded. The author response, word-limit edits, and preparation of the double-anonymous package are upcoming checklist items.
 
 Build locally from this directory with `latexmk -pdf -interaction=nonstopmode -halt-on-error manuscript.tex`. The draft carries local copies of the bibliography and the figure and table inputs. The reference and class files come from the [official Springer Nature template package](https://www.springernature.com/gp/authors/campaigns/latex-author-support). The clean build was verified with TeX Live 2024. CMS specifies TeX Live 2021 for its submission system.
 
@@ -12,7 +12,26 @@ For initial submission, CMS lists editable LaTeX as an accepted main manuscript 
 
 Journal requirements were checked on 2 December 2026. Recheck the instructions before submission.
 
-The CMS draft uses six Australian course-based sectors throughout and includes a sourced [sector crosswalk](nz-sector-evidence.md). The analyses cover 176 matched origins. Recreate the results, tables, figures and PDF with `python3 scripts/reproduce_article.py --au-scope six-course-sectors --run-tests --build-pdf` from the repository root. The [preparation and reproduction instructions](../scripts/README.md) explain the output locations.
+The CMS working draft covers all seven Australian sectors, including Foreign Affairs or Defence, and includes a sourced [sector crosswalk](nz-sector-evidence.md). The analyses cover 177 matched origins.
+
+## Reproduce the CMS analysis
+
+From the repository root, extract the archived [Country-to-Visa dataset](https://doi.org/10.5281/zenodo.21446641) as described in the [data instructions](../data/README.md). The rebuild uses Python 3.10 or newer, base R via `Rscript`, and a TeX installation with pdfLaTeX, BibTeX, PGFPlots, and `latexmk`. The [prepared-table schema](../data/schema.json) defines the legacy `Total applications` field as the sum of recorded positive and negative decisions.
+
+```sh
+python3 scripts/reproduce_article.py --au-scope all-sectors --build-pdf
+```
+
+The command produces `article_cms/manuscript.pdf` and the following results under `data/results/cms-all-sectors/`.
+
+| Generated file within that directory | What to verify |
+| --- | --- |
+| `data/prepared/comparison/matched_country_2022-2025.csv` | 177 origins with decisions in both destinations |
+| `data/results/paired/matched_difference_summary.csv` | `mean_difference` rounds to 11.52 percentage points after multiplying by 100 |
+| `data/results/country_tests/country_specific_effects_and_tests.csv` | The complete estimates and adjusted tests for all 177 origins |
+| `data/results/manifests/artifact_manifest.csv` | Numerical and publication artifacts with their SHA-256 checksums. Paths are relative to the seven-sector output directory. |
+
+Check the regenerated numerical results using those files. To identify the exact PDF reviewed in round one, verify its checksum against the separate [frozen Draft 01 record](review/draft-01.md). That archived review used six sectors. A fresh PDF is a new build and has its own checksum.
 
 ## Article and public record
 
@@ -70,19 +89,19 @@ The following findings are based on the repository state inspected on 2 December
 | Area | Current state | Required action |
 | --- | --- | --- |
 | Journal format | `../article/article.tex` uses the LLNCS class and bibliography style. | Create a CMS-specific working copy using the current Springer Nature template and journal citation style. Do not overwrite the preprint source. |
-| Word limit | The 9,000-word inclusive audit is pending for the revised six-sector draft. | Establish a reproducible journal-count method, then reduce the manuscript to a safe margin below 9,000 words including references. |
+| Word limit | The 9,000-word inclusive audit is pending for the revised seven-sector draft. | Establish a reproducible journal-count method, then reduce the manuscript to a safe margin below 9,000 words including references. |
 | Review anonymity | The working draft contains the author, email and ORCID. The text and bibliography identify the public repository and earlier author work. | Produce a separate title page and an anonymized review package according to the live submission workflow. Preserve necessary source and data citations. Record the earlier preprint and its DOI in the portal and cover letter. |
 | Declarations | The CMS draft includes the required headings and an AI-use statement for CMS preparation. | Confirm the full AI-use statement against the history of the submitted version. |
-| Data and code availability | The draft identifies the dataset DOI and the repository with reproduction instructions. | Add the exact release or commit for the submission if available. |
+| Data and code availability | The draft identifies the dataset DOI, repository, and seven-sector rebuild configuration. The rebuild produces its checksum manifest at `data/results/cms-all-sectors/data/results/manifests/artifact_manifest.csv`. | Cite the exact commit or release once the submission revision is recorded in version control. |
 | Figures and tables | Publication artifacts are generated as LaTeX inputs under `../article/figures/` and `../article/tables/`. | Check title and legend limits, monochrome table rules, final dimensions, embedded fonts, and whether each figure needs a separate upload file. |
 | Cover letter and metadata | Not prepared. | Prepare the cover letter, author metadata, keywords, declarations, preprint disclosure, suggested reviewers if useful, and APC/waiver decision. |
 | Scope argument | The manuscript already discusses student mobility, visa policy, and origin--destination relations. | Sharpen the specific contribution to comparative migration studies and explain why the descriptive matched-origin evidence advances the field while remaining non-causal. |
 
 ## Submission to-do plan
 
-See [Improvements.md](Improvements.md#3-remaining-priorities-for-the-six-sector-study) for the remaining study-design and interpretation checks before simulated review.
+See [Improvements.md](Improvements.md#3-remaining-priorities-for-the-cms-study) for the remaining study-design and interpretation checks before simulated review.
 
-The CMS manuscript reports the pooled six-sector comparison. Year-to-year analysis and origin-composition weighting belong to the next study, which will use the same dataset.
+The CMS manuscript reports the pooled seven-sector comparison. Year-to-year analysis and origin-composition weighting belong to the next study, which will use the same dataset.
 
 - [x] 1. Verify and freeze the evidence base.
 - [x] 2. Create the CMS manuscript draft.
@@ -120,8 +139,8 @@ Completion gate: a CMS-formatted draft builds cleanly without altering scientifi
 
 - Use [frozen review draft 01](review/draft-01.md), which identifies the exact PDF and its build inputs.
 - Have Codex act as a simulated CMS reviewer on a versioned draft before any word-limit cuts. Assess journal fit, the contribution to migration studies, data comparability, methods, the link between evidence and claims, limitations, and presentation. Use [the repository's statistical reviewer instructions](../agents/STATISTICS_REVIEWER.md) for the statistical assessment.
-- Create `review/round-01-reviewer-report.md` for the manuscript version reviewed, an editorial recommendation, and numbered major and minor comments with section references and requested changes.
-- Create `review/round-01-author-response.md` for point-by-point responses, planned actions, and the locations of any revisions once applied. Add separate numbered files for further rounds as needed.
+- Six [round-one reviewer reports](review/round-01-reviewer-report.md) are complete in one file. Each gives a recommendation and numbered comments with references to the frozen PDF.
+- The [round-one author response](review/round-01-author-response.md) records the edits for Reviewers 1–3, 5 and 6 and the decision to defer Reviewer 4. Add separate numbered files for further rounds as needed.
 - Label each report as a simulation. Use the findings to identify material that needs clarification or should be preserved during compression.
 
 ### 5. Revise for journal fit and reduce to no more than 9,000 words, including references

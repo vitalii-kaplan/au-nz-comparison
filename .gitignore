@@ -43,6 +43,7 @@ data/results/**/*.csv
 data/results/**/*.parquet
 data/results/**/*.sqlite
 data/results/cms-six-sector/
+data/results/cms-all-sectors/
 
 # LaTeX build artifacts.
 article/*.aux

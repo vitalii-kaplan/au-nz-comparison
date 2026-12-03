@@ -10,6 +10,11 @@ import sys
 import tempfile
 from pathlib import Path
 
+if __package__:
+    from .prepare_australia import ALL_SECTOR_SCOPE, BASELINE_SCOPE, SIX_SECTOR_SCOPE
+else:
+    from prepare_australia import ALL_SECTOR_SCOPE, BASELINE_SCOPE, SIX_SECTOR_SCOPE
+
 
 ROOT = Path(__file__).resolve().parents[1]
 REQUIRED_INITIAL_INPUTS = (
@@ -27,6 +32,10 @@ PREPARATION_MODULES = (
     "scripts.extract_un_m49",
     "scripts.check_country_names",
 )
+CMS_RESULTS = {
+    SIX_SECTOR_SCOPE: "cms-six-sector",
+    ALL_SECTOR_SCOPE: "cms-all-sectors",
+}
 
 
 def require_initial_inputs() -> None:
@@ -44,9 +53,9 @@ def run(command: list[str], *, cwd: Path = ROOT) -> None:
     subprocess.run(command, cwd=cwd, check=True)
 
 
-def reproduce_cms(*, skip_preparation: bool) -> None:
+def reproduce_cms(*, au_scope: str, skip_preparation: bool) -> None:
     """Run the existing analysis in a workspace containing only CMS inputs."""
-    output = ROOT / "data/results/cms-six-sector"
+    output = ROOT / "data/results" / CMS_RESULTS[au_scope]
     with tempfile.TemporaryDirectory(prefix="au-nz-cms-") as directory:
         stage = Path(directory)
         for name in ("src", "scripts"):
@@ -56,7 +65,7 @@ def reproduce_cms(*, skip_preparation: bool) -> None:
         shutil.copy2(ROOT / "data/schema.json", stage / "data/schema.json")
         if skip_preparation:
             for source, destination in (
-                ("australia/six-course-sectors", "australia"),
+                (f"australia/{au_scope}", "australia"),
                 ("new-zealand", "new-zealand"),
             ):
                 prepared = ROOT / "data/prepared" / source
@@ -73,10 +82,10 @@ def reproduce_cms(*, skip_preparation: bool) -> None:
             ], cwd=stage)
             run([
                 sys.executable, "-m", "scripts.prepare_australia",
-                "--au-scope", "six-course-sectors",
+                "--au-scope", au_scope,
             ], cwd=stage)
             au = stage / "data/prepared/australia"
-            for prepared in (au / "six-course-sectors").glob("*.csv"):
+            for prepared in (au / au_scope).glob("*.csv"):
                 shutil.copy2(prepared, au / prepared.name)
         run([sys.executable, "-m", "scripts.check_country_names"], cwd=stage)
         run([sys.executable, "-m", "src.analysis_15_run_pipeline"], cwd=stage)
@@ -92,6 +101,8 @@ def reproduce_cms(*, skip_preparation: bool) -> None:
             target = output / relative
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(stage / relative, target)
+        if au_scope == SIX_SECTOR_SCOPE:
+            return
         for kind in ("tables", "figures"):
             for asset in sorted((stage / "article" / kind).glob("*.tex")):
                 contents = asset.read_text(encoding="utf-8")
@@ -122,18 +133,21 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "--au-scope",
-        choices=("higher-education", "six-course-sectors"),
-        default="higher-education",
-        help="select the original Higher Education or CMS six-course-sector analysis",
+        choices=(BASELINE_SCOPE, *CMS_RESULTS),
+        default=BASELINE_SCOPE,
+        help="select the published preprint, historical six-sector analysis, or current CMS analysis",
     )
-    return parser.parse_args()
+    args = parser.parse_args()
+    if args.build_pdf and args.au_scope == SIX_SECTOR_SCOPE:
+        parser.error("The six-sector review PDF is archived at article_cms/review/draft-01.pdf")
+    return args
 
 
 def main() -> int:
     args = parse_args()
-    cms = args.au_scope == "six-course-sectors"
+    cms = args.au_scope in CMS_RESULTS
     if cms:
-        reproduce_cms(skip_preparation=args.skip_preparation)
+        reproduce_cms(au_scope=args.au_scope, skip_preparation=args.skip_preparation)
     else:
         if not args.skip_preparation:
             require_initial_inputs()

@@ -1,22 +1,26 @@
 # Data Preparation and Article Reproduction
 
-The scripts in this directory reproduce the current article. Statistical calculations remain in `src/`; publication generators only transform verified result artifacts into the LaTeX tables and PGFPlots figures imported by `article/article.tex`.
+The scripts in this directory reproduce the CMS manuscript and the published preprint. Statistical calculations are in `src/`. The publication generators transform verified results into LaTeX tables and PGFPlots figures.
 
 ## End-to-end command
 
-After downloading and selectively extracting the source files described in [`../data/README.md`](../data/README.md), run:
+After downloading and selectively extracting the source files described in the [data README](../data/README.md), run the CMS rebuild from the repository root:
+
+```sh
+python3 scripts/reproduce_article.py --au-scope all-sectors --build-pdf
+```
+
+This mode prepares and harmonises the Australian offshore primary decisions in all seven sectors and the pooled NZ inputs. It runs the analysis in an isolated workspace, saves results under `data/results/cms-all-sectors/`, and regenerates the CMS tables, figures and `article_cms/manuscript.pdf`. The [CMS rebuild instructions](../article_cms/README.md#reproduce-the-cms-analysis) list the checks and result paths.
+
+To reproduce the published preprint, use the Higher Education default:
 
 ```sh
 python3 scripts/reproduce_article.py --run-tests --build-pdf
 ```
 
-Without options, `reproduce_article.py` prepares the source data, runs the dependency-ordered statistical pipeline, and regenerates every article table and figure. `--run-tests` adds the complete unit and integration test suite. `--build-pdf` compiles `article/article.pdf` with `latexmk`.
+The default build writes `article/article.pdf`. The repository-wide `--run-tests` suite includes checks that use the prepared inputs and results from the preprint pipeline. Use `--skip-preparation` when the prepared tables for the requested scope already exist and correspond to the current source inputs.
 
-Use `--skip-preparation` only when the prepared AU/NZ tables already exist and are known to correspond to the current source inputs.
-
-Australian preparation defaults to `--au-scope higher-education`. To build source-label tables for the six course-based sectors in a separate directory, run `python3 -m scripts.prepare_australia --au-scope six-course-sectors`.
-
-Use `python3 scripts/reproduce_article.py --au-scope six-course-sectors --run-tests --build-pdf` to reproduce the CMS article. This mode prepares and harmonises the six-sector AU and pooled NZ inputs, runs the full analysis in an isolated workspace, saves the results and manifests under `data/results/cms-six-sector/`, and regenerates the CMS tables and figures. With `--build-pdf` it compiles `article_cms/manuscript.pdf`. The [CMS sector evidence notes](../article_cms/nz-sector-evidence.md) describe the scope. For `--skip-preparation`, supply the prepared source-label tables from a previous run or the standalone preparation commands.
+Use `--au-scope six-course-sectors` to reproduce the six-sector analytical results and publication inputs in `data/results/cms-six-sector/`. The six-sector review PDF is [archived with Draft 01](../article_cms/review/draft-01.md). For `--skip-preparation`, supply the prepared source-label tables from a previous run or prepare them with `python3 -m scripts.prepare_australia --au-scope all-sectors` or the six-sector equivalent.
 
 ## Preparation scripts
 

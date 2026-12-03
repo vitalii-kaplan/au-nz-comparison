@@ -49,6 +49,7 @@ The CMS population uses the following Australian filter:
 WHERE client_location = 'Outside Australia'
   AND applicant_type = 'Primary'
   AND sector IN (
+    'Foreign Affairs or Defence Sector',
     'Higher Education Sector',
     'Independent ELICOS Sector',
     'Non-Award Sector',
@@ -85,21 +86,37 @@ The fixed-origin comparison shows a 6.13-point reduction attributable to changin
 
 Rebuild from the repository root with `python3 -m src.compare_au_course_sectors` after reproducing the original tables. The outputs include [the original-schema pooled AU table](../data/results/robustness/au-six-sector/student_visa_decisions_2022-2025-m49.csv), [the original-schema pooled matched table](../data/results/robustness/au-six-sector/matched_country_2022-2025.csv), [the AU comparison by origin](../data/results/robustness/au-six-sector/comparison_by_origin.csv), [the sector summary](../data/results/robustness/au-six-sector/sector_summary.csv), and the annual versions in the same directory. The [audit](../data/support/au-six-sector-audit.json) records counts, filters, exclusions and hashes. The generated CSVs are local reproducible outputs.
 
-## 3. Remaining priorities for the six-sector study
+## 3. Remaining priorities for the CMS study
 
-1. **Additional direct mean on the model's retained origins.** Skipped for the first review at the author's direction. The main analysis reports the direct mean on 176 matched origins and the adjusted contrast on 167 origins.
+1. **Additional direct mean on the model's retained origins.** Skipped for the first review at the author's direction. The working manuscript reports the direct mean on 177 matched origins and the adjusted contrast on 168 origins.
 2. **Define what the uncertainty describes.** Completed in Methods. The draft specifies the working assumptions behind the intervals and tests and distinguishes statistical uncertainty from population-scope and composition differences.
 3. **Align the abstract and conclusion.** Completed. The abstract explicitly states that the adjusted interval includes zero. The conclusion describes the origin–destination variation as motivation for research into applicant composition and decision processes.
-4. **Freeze the draft.** Completed in the [review record](review/draft-01.md).
+4. **Record the review baseline.** [Draft 01](review/draft-01.md) uses the six-sector specification. The working manuscript now uses all seven Australian sectors.
 
-### Exploratory checks on the current tables
+### Historical exploratory model check
 
-Restricting the direct paired mean to the 167 origins with both outcomes across the two destinations gives **+10.45 points**. Dropping the nine invariant origins does not explain the smaller model estimate. This calculation needs a documented validation step before entering the manuscript.
+In the six-sector Draft 01, restricting the direct paired mean to the 167 origins with both outcomes across the two destinations gave **+10.45 points**. This exploratory calculation applies to Draft 01.
+
+### Current Australian sector totals and scope sensitivity
+
+The [seven-sector preparation audit](../data/results/cms-all-sectors/data/support/australia-all-sectors-preparation-audit.json) records 1,179,712 decisions before origin harmonisation and 1,179,649 after 63 exclusions. Shares below use the pre-harmonisation total. Each sector's grant rate uses its own grants plus refusals.
+
+| Australian sector | Decisions | Share | Grant rate |
+| --- | ---: | ---: | ---: |
+| Foreign Affairs or Defence | 13,531 | 1.15% | 99.57% |
+| Higher Education | 737,452 | 62.51% | 86.66% |
+| Independent ELICOS | 146,545 | 12.42% | 84.71% |
+| Non-Award | 66,511 | 5.64% | 99.51% |
+| Postgraduate Research | 21,958 | 1.86% | 97.68% |
+| Schools | 34,987 | 2.97% | 90.27% |
+| Vocational Education and Training | 158,728 | 13.45% | 52.83% |
+
+The seven-sector matched population has 177 origins, with a mean gap of **11.52 points**. Palau is the additional match, with 97 Australian grants and five New Zealand approvals and no refusals or declines in either source. On the 176 origins present under both filters, the equally weighted mean is **11.59 points** with all sectors and **9.91 points** with the six course-based sectors alone. Reproduce the fixed-support check by running both scope commands in the [scripts README](../scripts/README.md), joining their `data/prepared/comparison/matched_country_2022-2025.csv` outputs on `country`, and taking the unweighted mean of `rate_difference_au_minus_nz` within each scope on the joint set.
 
 ### Year-to-year analysis reserved for the next study
 
-The CMS article reports the pooled six-sector comparison. Its Limitations section acknowledges that pooling can conceal annual variation, and its Conclusion identifies year-to-year analysis as a topic for the next study. The companion article will be updated separately to use the current six-sector dataset.
+The CMS article reports the pooled seven-sector comparison. Its Limitations section acknowledges that pooling can conceal annual variation, and its Conclusion identifies year-to-year analysis as a topic for the next study. The companion article will be updated separately to use the current seven-sector dataset. The [seven-sector annual results](../data/results/cms-all-sectors/data/results/temporal/annual_matched_difference_summary.csv) are available for that work.
 
-Retain the [six-sector annual results](../data/results/cms-six-sector/data/results/temporal/annual_matched_difference_summary.csv) and the exploratory fixed-support calculation for that work. Among the **121 origins observed in both destinations in all four years**, the exploratory equally weighted annual means are **+1.54, +6.93, +7.95 and +8.16 points** for 2022–2025. Giving each year equal weight yields **+6.15 points**. That comparison changes both origin support and time weights. Examine each separately and check the period through 2024 given the change in INZ's 2025 coverage wording.
+The [six-sector annual results](../data/results/cms-six-sector/data/results/temporal/annual_matched_difference_summary.csv) retain the historical scope. In that specification, among the 121 origins shared in all four years, the exploratory annual means were **+1.54, +6.93, +7.95 and +8.16 points**. Giving each year equal weight yielded **+6.15 points**. The companion analysis can examine origin support and time weights separately and assess the period through 2024 given the change in INZ's 2025 coverage wording.
 
 Keep the sector mismatch as a scope limitation. More models cannot recover a shared sector composition from the pooled NZ data.

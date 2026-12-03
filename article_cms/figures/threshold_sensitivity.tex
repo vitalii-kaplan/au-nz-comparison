@@ -3,8 +3,8 @@
 \centering
 \begin{tikzpicture}
 \begin{axis}[width=0.96\linewidth,height=5.7cm,xtick={0,20,50,100},xlabel={Minimum decisions in each destination},ylabel={Difference (percentage points)},title={(a) Paired differences},ymajorgrids=true,legend style={font=\tiny,draw=none,at={(0.97,0.97)},anchor=north east},label style={font=\scriptsize},title style={font=\small},tick label style={font=\scriptsize}]
-\addplot+[blue!80!black,thick,mark=*,error bars/.cd,y dir=both,y explicit] coordinates {(0,9.91156458515) += (0,3.21429270201) -= (0,3.21429270201) (20,6.53480146557) += (0,3.09533203279) -= (0,3.09533203279) (50,5.33499017707) += (0,3.10010969019) -= (0,3.10010969019) (100,5.3705285034) += (0,3.3515557789) -= (0,3.3515557789)};\addlegendentry{Mean}
-\addplot+[red!80!black,thick,mark=square*,error bars/.cd,y dir=both,y explicit] coordinates {(0,4.47932501615) += (0,4.34021233789) -= (0,3.67711808348) (20,2.22627373148) += (0,3.45434175915) -= (0,2.2668483917) (50,1.36940750418) += (0,4.24941900983) -= (0,1.58676471972) (100,1.17364358622) += (0,4.00345909468) -= (0,1.4083390206)};\addlegendentry{Median}
+\addplot+[blue!80!black,thick,mark=*,error bars/.cd,y dir=both,y explicit] coordinates {(0,11.5238768343) += (0,3.36081788559) -= (0,3.36081788559) (20,7.64793931635) += (0,2.93647934725) -= (0,2.93647934725) (50,6.27318308774) += (0,2.85516111605) -= (0,2.85516111605) (100,6.31536876808) += (0,3.10368503265) -= (0,3.10368503265)};\addlegendentry{Mean}
+\addplot+[red!80!black,thick,mark=square*,error bars/.cd,y dir=both,y explicit] coordinates {(0,5.22349272349) += (0,4.90199894161) -= (0,3.76150531662) (20,2.72838815879) += (0,4.11815938543) -= (0,2.1914154405) (50,2.09187432233) += (0,4.66835884996) -= (0,1.65956275677) (100,1.46198740687) += (0,4.40136369256) -= (0,1.13145420038)};\addlegendentry{Median}
 \end{axis}
 \end{tikzpicture}
 \end{minipage}%
@@ -13,8 +13,8 @@
 \centering
 \begin{tikzpicture}
 \begin{axis}[width=0.96\linewidth,height=5.7cm,xtick={0,20,50,100},xlabel={Minimum decisions in each destination},ylabel={Correlation},title={(b) Concordance},ymin=0.25,ymax=0.95,ymajorgrids=true,legend style={font=\tiny,draw=none,at={(0.97,0.03)},anchor=south east},label style={font=\scriptsize},title style={font=\small},tick label style={font=\scriptsize}]
-\addplot+[blue!80!black,thick,mark=*,error bars/.cd,y dir=both,y explicit] coordinates {(0,0.71713574426) += (0,0.0649566677379) -= (0,0.0803730667726) (20,0.766455911808) += (0,0.0723525515117) -= (0,0.0989562966077) (50,0.798172699611) += (0,0.0718090716495) -= (0,0.104962565552) (100,0.80320417471) += (0,0.0759108419493) -= (0,0.115653617927)};\addlegendentry{Pearson}
-\addplot+[red!80!black,thick,mark=square*,error bars/.cd,y dir=both,y explicit] coordinates {(0,0.676090613213) += (0,0.0969529974651) -= (0,0.115478933617) (20,0.81536661003) += (0,0.0525119754571) -= (0,0.0800136298222) (50,0.817338815502) += (0,0.0617085687317) -= (0,0.106839145882) (100,0.834445845766) += (0,0.0612876795848) -= (0,0.108419356272)};\addlegendentry{Spearman}
+\addplot+[blue!80!black,thick,mark=*,error bars/.cd,y dir=both,y explicit] coordinates {(0,0.68214396002) += (0,0.0716558013087) -= (0,0.087688489703) (20,0.791736140459) += (0,0.0645637739597) -= (0,0.0889277923364) (50,0.816705669504) += (0,0.0641220109655) -= (0,0.0935452852517) (100,0.821707297561) += (0,0.06776791411) -= (0,0.103130772626)};\addlegendentry{Pearson}
+\addplot+[red!80!black,thick,mark=square*,error bars/.cd,y dir=both,y explicit] coordinates {(0,0.664568591726) += (0,0.0991215295224) -= (0,0.116240055972) (20,0.816688656649) += (0,0.0536431957194) -= (0,0.082177340121) (50,0.803450573862) += (0,0.0703996943405) -= (0,0.113765347388) (100,0.817186673718) += (0,0.0685221643914) -= (0,0.114910702633)};\addlegendentry{Spearman}
 \end{axis}
 \end{tikzpicture}
 \end{minipage}

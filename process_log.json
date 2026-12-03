@@ -1093,6 +1093,158 @@
         "article_cms/review/draft-01.pdf",
         "article_cms/review/draft-01.sha256"
       ]
+    },
+    {
+      "id": "052",
+      "date": "2026-12-02",
+      "phase": "cms_simulated_peer_review",
+      "status": "statically_validated",
+      "summary": "Recorded three simulated peer reviews of frozen Draft 01 in one Markdown file.",
+      "changes": [
+        "Assessed the comparative migration contribution, administrative population comparability, and statistical interpretation in three reviewer reports.",
+        "Linked the completed reports from the submission checklist. The author response remains pending."
+      ],
+      "verification": [
+        "Verified the frozen PDF and build inputs against the recorded hashes.",
+        "Checked manuscript references against the numbered PDF and confirmed both 167-origin analytical subsets against the matched counts."
+      ],
+      "artifacts": [
+        "article_cms/review/round-01-reviewer-report.md",
+        "article_cms/README.md"
+      ]
+    },
+    {
+      "id": "053",
+      "date": "2026-12-02",
+      "phase": "cms_additional_simulated_peer_review",
+      "status": "statically_validated",
+      "summary": "Expanded the frozen Draft 01 peer-review record from three to six reports.",
+      "changes": [
+        "Added separate reviews of country-level policy interpretation, computational reproducibility, and quantitative presentation to the existing Markdown file.",
+        "Updated the submission checklist to link the expanded review record."
+      ],
+      "verification": [
+        "Checked country-level examples and the direction of the 55 adjusted findings against the complete results table.",
+        "Checked the documented six-sector rebuild route, generated-file locations, and references to the frozen PDF."
+      ],
+      "artifacts": [
+        "article_cms/review/round-01-reviewer-report.md",
+        "article_cms/README.md"
+      ]
+    },
+    {
+      "id": "054",
+      "date": "2026-12-03",
+      "phase": "cms_reviewer_1_revision",
+      "status": "statically_validated",
+      "summary": "Revised the CMS manuscript's comparative migration framing in response to Reviewer 1.",
+      "changes": [
+        "Explained the choice of destinations and added one central research question that connects to all five original questions.",
+        "Tightened the abstract, literature review, discussion and conclusion around the comparison of recorded decisions.",
+        "Recorded the point-by-point response and the Git commit identifying the frozen manuscript source."
+      ],
+      "verification": [
+        "Compiled and inspected the revised 36-page PDF. The abstract retains the headline paired result and states that the adjusted interval includes zero.",
+        "Compared the Data, Methods, Results, Sensitivity Analysis and Declarations sections with Draft 01 and verified all 22 frozen checksums."
+      ],
+      "artifacts": [
+        "article_cms/manuscript.tex",
+        "article_cms/manuscript.pdf",
+        "article_cms/review/draft-01.md",
+        "article_cms/review/round-01-author-response.md"
+      ]
+    },
+    {
+      "id": "055",
+      "date": "2026-12-03",
+      "phase": "cms_all_sector_primary_analysis",
+      "status": "empirically_verified",
+      "summary": "Included the combined Australian Foreign Affairs or Defence sector and rebuilt the CMS manuscript around all seven Australian sectors.",
+      "changes": [
+        "Added an all-sectors reproduction mode while retaining the published Higher Education and archived six-sector analytical scopes.",
+        "Regenerated the prepared counts, matched inputs, analysis outputs, tables, figures and working PDF. Updated the manuscript's scope, estimates, sensitivity analysis and interpretation.",
+        "Documented the partial coverage overlap with the NZ government scholarship route and the unresolved Defence and visa-category composition differences."
+      ],
+      "verification": [
+        "Checked 19 completed pipeline stages, 64 registered artifact hashes, all 14 imported publication assets, and the final rendered PDF text.",
+        "Verified 177 matched origins and cross-checked the six-versus-seven comparison on the common 176-origin support.",
+        "Verified all 22 frozen Draft 01 hashes using the recorded Git revision for the updated publication inputs."
+      ],
+      "artifacts": [
+        "article_cms/manuscript.tex",
+        "article_cms/manuscript.pdf",
+        "article_cms/tables/",
+        "article_cms/figures/",
+        "article_cms/Improvements.md",
+        "scripts/reproduce_article.py",
+        "data/results/cms-all-sectors/"
+      ]
+    },
+    {
+      "id": "056",
+      "date": "2026-12-03",
+      "phase": "cms_reviewer_2_revision",
+      "status": "statically_validated",
+      "summary": "Completed the manuscript wording changes for Reviewer 2 on data comparability.",
+      "changes": [
+        "Added a side-by-side table of offshore location, applicant role, published origin concept, coverage, decision period, unit and denominator.",
+        "Linked the paired result to the supplementary sector breakdown and specified the all-sectors rebuild in Data Availability.",
+        "Recorded the completed responses and retained the final code-version citation as a submission-package task."
+      ],
+      "verification": [
+        "Verified source definitions against the Australian programme report and INZ visa guidance.",
+        "Compiled the revised PDF and checked the comparative scope table, reconciliation, headline estimates, and reproduction wording in the rendered document."
+      ],
+      "artifacts": [
+        "article_cms/manuscript.tex",
+        "article_cms/manuscript.pdf",
+        "article_cms/bibliography.bib",
+        "article_cms/review/round-01-author-response.md"
+      ]
+    },
+    {
+      "id": "057",
+      "date": "2026-12-03",
+      "phase": "cms_reviewer_3_revision",
+      "status": "statically_validated",
+      "summary": "Revised the statistical interpretation of the seven-sector CMS analysis in response to Reviewer 3.",
+      "changes": [
+        "Defined the working model for origin-level intervals and distinguished the signed-rank and mean procedures.",
+        "Made the change in the mean gap across minimum-decision thresholds explicit and presented the regression as a secondary fitted summary.",
+        "Identified the country-specific intervals as pointwise and distinguished the display rule from the family of adjusted tests."
+      ],
+      "verification": [
+        "Checked the threshold estimates and both 168-origin subsets against the seven-sector outputs.",
+        "Compiled the revised PDF and checked the updated statistical wording and headline estimates."
+      ],
+      "artifacts": [
+        "article_cms/manuscript.tex",
+        "article_cms/manuscript.pdf",
+        "article_cms/review/round-01-author-response.md"
+      ]
+    },
+    {
+      "id": "058",
+      "date": "2026-12-03",
+      "phase": "cms_reviewers_5_6_revision",
+      "status": "empirically_verified",
+      "summary": "Addressed reproducibility and quantitative presentation for Reviewers 5 and 6.",
+      "changes": [
+        "Added a reproducibility paragraph in Methods, put the CMS rebuild first in the scripts instructions, and documented checks for the generated results and the frozen review PDF.",
+        "Distinguished the full decision-weighted and matched-origin comparisons, renamed the association sections, and clarified the main figure captions.",
+        "Recorded the responses and the author's decision to defer Reviewer 4."
+      ],
+      "verification": [
+        "Rebuilt the article from working sources and archived inputs in an isolated copy without prepared tables or analysis outputs.",
+        "Matched all 64 registered artifact hashes and checked 177 matched origins, the 11.52-point mean, and the rebuilt PDF wording."
+      ],
+      "artifacts": [
+        "article_cms/manuscript.tex",
+        "article_cms/manuscript.pdf",
+        "article_cms/README.md",
+        "scripts/README.md",
+        "article_cms/review/round-01-author-response.md"
+      ]
     }
   ]
 }

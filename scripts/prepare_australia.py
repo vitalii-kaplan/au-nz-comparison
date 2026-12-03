@@ -31,6 +31,7 @@ FILTERS = {
 }
 BASELINE_SCOPE = "higher-education"
 SIX_SECTOR_SCOPE = "six-course-sectors"
+ALL_SECTOR_SCOPE = "all-sectors"
 SIX_COURSE_SECTORS = (
     FILTERS["sector"],
     "Independent ELICOS Sector",
@@ -42,6 +43,12 @@ SIX_COURSE_SECTORS = (
 SECTOR_SCOPES = {
     BASELINE_SCOPE: (FILTERS["sector"],),
     SIX_SECTOR_SCOPE: SIX_COURSE_SECTORS,
+    ALL_SECTOR_SCOPE: (*SIX_COURSE_SECTORS, "Foreign Affairs or Defence Sector"),
+}
+SECTOR_FUNNEL_KEYS = {
+    BASELINE_SCOPE: "outside_primary_higher_education_rows",
+    SIX_SECTOR_SCOPE: "outside_primary_six_course_sectors_rows",
+    ALL_SECTOR_SCOPE: "outside_primary_all_sectors_rows",
 }
 OUTPUT_COLUMNS = [
     "Country",
@@ -77,11 +84,11 @@ def parse_args() -> argparse.Namespace:
         help="Australian sector coverage (default: %(default)s)",
     )
     args = parser.parse_args()
-    if args.au_scope == SIX_SECTOR_SCOPE:
-        args.output_dir = args.output_dir or DEFAULT_OUTPUT_DIR / SIX_SECTOR_SCOPE
-        args.report = args.report or DEFAULT_REPORT.with_name("australia-six-course-sectors-preparation-audit.json")
+    if args.au_scope != BASELINE_SCOPE:
+        args.output_dir = args.output_dir or DEFAULT_OUTPUT_DIR / args.au_scope
+        args.report = args.report or DEFAULT_REPORT.with_name(f"australia-{args.au_scope}-preparation-audit.json")
         if args.output_dir.resolve() == DEFAULT_OUTPUT_DIR.resolve() or args.report.resolve() == DEFAULT_REPORT.resolve():
-            parser.error("Six-sector preparation requires a separate output directory and report")
+            parser.error("Expanded sector preparation requires a separate output directory and report")
     else:
         args.output_dir = args.output_dir or DEFAULT_OUTPUT_DIR
         args.report = args.report or DEFAULT_REPORT
@@ -203,10 +210,7 @@ def extract(
     input_path: Path, *, au_scope: str = BASELINE_SCOPE
 ) -> tuple[dict[int, list[dict[str, Any]]], dict[str, Any]]:
     sectors = SECTOR_SCOPES[au_scope]
-    sector_funnel_key = (
-        "outside_primary_higher_education_rows"
-        if au_scope == BASELINE_SCOPE else "outside_primary_six_course_sectors_rows"
-    )
+    sector_funnel_key = SECTOR_FUNNEL_KEYS[au_scope]
     annual_totals: dict[int, dict[str, list[int]]] = {
         year: defaultdict(lambda: [0, 0, 0]) for year in TARGET_YEARS
     }
@@ -227,6 +231,7 @@ def extract(
         year: [0, 0, 0] for year in TARGET_YEARS
     }
     selected_rows_by_year = {year: 0 for year in TARGET_YEARS}
+    sector_counts = {sector: [0, 0] for sector in sectors}
 
     with input_path.open("r", encoding="utf-8-sig", newline="") as handle:
         reader = csv.DictReader(handle)
@@ -271,6 +276,8 @@ def extract(
                 raise ValueError(f"line {line_number}: empty citizenship_country")
             if source_total <= 0:
                 raise ValueError(f"line {line_number}: selected source total is not positive")
+            sector_counts[row["sector"]][0] += approved
+            sector_counts[row["sector"]][1] += source_total
 
             if "computed_grant_rate" in row and row["computed_grant_rate"].strip():
                 source_rate = float(row["computed_grant_rate"])
@@ -340,6 +347,11 @@ def extract(
         "selected_source_rate_failures": selected_rate_failures,
         "annual": annual_audit,
     }
+    if au_scope == ALL_SECTOR_SCOPE:
+        audit["sector_totals"] = {
+            sector: {"grants": grants, "refusals": decisions - grants, "decisions": decisions}
+            for sector, (grants, decisions) in sector_counts.items()
+        }
     return annual_rows, audit
 
 

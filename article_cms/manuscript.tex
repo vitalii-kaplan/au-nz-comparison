@@ -24,9 +24,9 @@
 \email{vitalii.v.kaplan@gmail.com}
 
 \abstract{%
-Across 176 matched applicant origins, Australia's recorded student visa approval rate was higher by an equally weighted mean of 9.91 percentage points (95\% confidence interval 6.70 to 13.13). The size and direction of the difference varied by origin. We analysed public decision counts for 2022--2025, covering primary applicants outside Australia in six course-based sectors and the pooled visa categories in New Zealand's offshore releases. We calculated rates as grants or approvals divided by grants or approvals plus refusals or declines. Rates were positively correlated across destinations (Pearson $r=0.717$), and 55 origin-specific differences remained significant after adjustment for multiple testing. The mean difference remained positive at each minimum-decision threshold. The origin-adjusted model estimated a smaller difference of 4.8 points (95\% confidence interval $-2.3$ to 11.9). This interval includes zero. The results describe aggregate outcomes in the two administrative populations and leave the reasons for the observed differences unresolved.
+To examine how recorded student visa approval rates differ across destinations for the same applicant origins, we compared Australia and New Zealand across 177 matched origins and found that Australia's rate was higher by an equally weighted mean of 11.52 percentage points (95\% confidence interval 8.16 to 14.88). The size and direction of the difference varied by origin. We analysed public decision counts for 2022--2025, covering primary applicants outside Australia across all seven reported sectors and the pooled visa categories in New Zealand's offshore releases. We calculated approval rates as grants divided by grants plus refusals in Australia and approvals divided by approvals plus declines in New Zealand. Origins with higher rates in one destination tended to have higher rates in the other (Pearson $r=0.682$), and 61 origin-specific differences remained significant after adjustment for multiple testing. The mean difference remained positive and ranged from 6.27 to 7.65 points when minimum decision counts were required in both destinations. The secondary origin-adjusted model estimated a difference of 4.9 points (95\% confidence interval $-2.0$ to 11.8). This interval includes zero. The results describe aggregate outcomes in the two administrative populations and leave the reasons for the observed differences unresolved.
 }
-\keywords{student visas, Australia, New Zealand, administrative data, matched-origin analysis, approval decisions, ISM}
+\keywords{student visas, Australia, New Zealand, administrative data, matched-origin analysis, approval decisions, international student mobility}
 
 \maketitle
 
@@ -36,37 +36,25 @@ Across 176 matched applicant origins, Australia's recorded student visa approval
 
 \section{Introduction}
 
-International education is a major form of cross-border mobility and an important part of national higher-education systems. UNESCO reported 6.9 million internationally mobile students worldwide in 2025 \citep{UNESCO2025}. In Australia, international students have been positioned simultaneously as learners, consumers, economic contributors, and prospective members of society \citep{HongEtAl2023}. In New Zealand, international education is similarly connected to questions of temporary mobility and possible longer-term settlement \citep{KingEtAl2024}. Participation, however, requires more than admission to an institution. Prospective students must also obtain state permission to enter and remain. Student-visa decisions are therefore an important administrative gateway between educational aspirations and realised mobility.
+A student visa decision is one stage in the process of moving abroad to study. Education providers decide whom to admit, and immigration authorities determine whether applicants qualify for permission to enter or stay as students \citep{Neumayer2006,Mau2015}. Completed visa decisions therefore give migration researchers a way to study a specific administrative stage between applying for a visa and taking up study.
 
-Visa policy structures access to international mobility \citep{Neumayer2006,Mau2015}, but published visa statistics are difficult to compare across countries. Agencies may report applications, completed decisions, or grants, and may use different origin concepts, visa categories, periods, and outcome definitions. A national approval percentage can consequently reflect differences in the outcomes recorded within origin groups, the mix of origins contributing decisions, and the administrative population included in a publication. Cross-national comparison requires these distinctions to be made explicit rather than treated as interchangeable \citep{Kaplan2026CrossNationalDataPaper,Kaplan2026CountryToVisaDataset}.
+Australia and New Zealand offer an informative comparison because both administer student visa programmes for people applying from abroad and publish decision records covering many of the same applicant origins. The two systems organise their records differently. Australia reports grant rates by course sector, while New Zealand's offshore releases pool several visa categories, including routes defined by funding or programme arrangements \citep{DHAStudentVisaProgram2024,INZStudentVisaDecisions2022,INZStudentVisaDecisions2023,INZStudentVisaDecisions2024,INZStudentVisaDecisions2025}. The overlap in published origins makes it possible to compare approval rates for shared origin groups across the two systems. The findings apply to the visa populations defined by these records.
 
-Previous research has shown that international student mobility is shaped by conditions in both origin and destination countries \citep{PerkinsNeumayer2014,Weber2023}. Studies of visa-policy change have also connected immigration rules with applications, approvals, enrolment, and destination choice \citep{Chen2023,Gonnot2025,GharibEtAl2026}. Together, these studies establish the importance of visa policy and country context, but they do not provide a matched-origin statistical comparison of Australian and New Zealand student-visa decision outcomes. Without such a comparison, differences between national rates cannot be separated from the fact that the two destinations may record decisions for different origin-country populations.
+Studies of student mobility have documented the roles of both origin and destination conditions, while studies of visa reform have distinguished what happens at the application, decision, and enrolment stages \citep{PerkinsNeumayer2014,Weber2023,Gonnot2025}. This article brings those strands together by comparing recorded visa decisions for the same published origins across two destinations. It shows that origins with relatively high approval rates in one destination also tend to have high rates in the other, while the size and direction of the gaps vary across origins. That combination helps researchers see which approval patterns are shared and where applicant composition and decision processes warrant further study.
 
-This gap is part of a broader explanatory problem. Our earlier study of New Zealand student visa decisions showed that approval-rate variation within one destination was associated with application volume and with regional, economic, development, and health characteristics of applicant origins \citep{Kaplan2026NZVisaApproval}. Origin-country context is therefore important, but it may not be sufficient. If the same published origin labels have different decision approval rates in Australia and New Zealand, explanations must also consider how an origin-specific applicant population relates to a particular destination's immigration system. The relevant unit is then the origin--destination pair rather than the origin or destination considered alone.
+The central question is how similar recorded student visa approval patterns are across Australia and New Zealand and where they diverge for the same published applicant origins. We examine public decision counts for 2022--2025, covering primary applicants outside Australia across all seven reported sectors and the pooled visa categories in New Zealand's offshore releases. We define the approval rate as the share of positive outcomes among recorded grants and refusals in Australia or approvals and declines in New Zealand.
 
-This article compares public records for 2022--2025. The Australian records cover primary applicants outside Australia across six course-based sectors. The New Zealand offshore releases pool several student visa categories. We define the approval rate in both destinations as grants or approvals divided by grants or approvals plus refusals or declines.
+Five research questions connect the overall decision populations to the comparison across shared origins. First, how do Australia and New Zealand differ in recorded decision totals, aggregate approval rates, and the distributions of totals and rates across origins? This establishes the scale and coverage of the records on each side. Second, across origins observed in both destinations, which destination has the higher approval rate on average, and by how much? Third, do origins with higher approval rates in one destination also tend to have higher rates in the other? The second question compares rate levels, and the third assesses whether the pattern across origins is shared. Fourth, which origin-specific differences are statistically supported? This identifies where the rates diverge within that broader pattern. Fifth, what average association between destination and approval does a model with origin fixed effects estimate? We then examine how excluding origins with small decision totals changes the paired differences and the association between the destinations' rates.
 
-The analysis addresses five research questions. First, how do Australia and New Zealand differ in recorded decision scale, aggregate approval rates, and country-level distributions of decision totals and approval rates? Second, when the same published origins are compared, are approval rates generally higher in Australia or New Zealand, and by how much? Third, do origins with higher approval rates in one destination also tend to have higher rates in the other? Fourth, which origin-specific differences between the destinations are statistically supported? Fifth, does an average association between destination and approval remain after accounting for origin-country differences? The sensitivity analysis then examines whether the main conclusions change when origins with small decision totals are excluded.
-
-The study uses a reproducible matched-origin approach to answer these questions. It validates the source data before comparison, retains decision counts rather than relying on rounded percentages, matches 176 published origins observed in both destinations, and keeps aggregate, country-weighted, country-specific, and model-adjusted summaries distinct. Country tests account for multiple comparisons, the grouped binomial model uses origin effects and cluster-robust uncertainty, and pre-specified denominator thresholds assess sensitivity to sparse records. Origins absent from one destination are treated as unobserved rather than assigned zero decisions.
-
-The results show a positive average Australian-minus-New Zealand difference across matched origins and substantial variation between them. The average difference remains positive at each minimum-decision threshold. The origin-adjusted estimate is less precise and its interval includes zero. The comparative contribution is to show how recorded outcomes vary across origin--destination pairs under explicit administrative definitions.
-
-The article is organised as follows. Section~2 reviews research on student mobility, visa policy, and origin--destination relationships. Section~3 describes the data sources, study populations, and harmonisation of published origin labels. Section~4 defines the statistical comparisons and model. Sections~5 and~6 present the results and sensitivity checks. Sections~7 and~8 discuss their interpretation and limitations, and Section~9 concludes by identifying the implications for further comparative research.
+The analysis matches 177 published origins using harmonised names and retains decision counts for each destination. It distinguishes the decision-weighted summaries from the equally weighted paired comparison, the origin-specific estimates, and the model-based summary. The origin--destination pair is the unit used to describe each recorded rate. The aggregate records leave the reasons for differences unresolved.
 
 \section{Literature Review}
 
-International student mobility is not governed only by educational opportunities, institutional reputation, or student demand. National visa systems determine who may cross the border for study and under what conditions, placing immigration administration between educational aspiration and realised mobility. Hong, Lingard, and Hardy frame Australian international education through intersecting economic, consumer-protection, diversity, and social concerns \citep{HongEtAl2023}. Gharib, Dibb, and Zhang extend this policy perspective across destinations by connecting changes in visa regulation with destination choice and enrolment patterns \citep{GharibEtAl2026}. Crumley-Effinger brings the discussion to students' everyday lives, showing how visa conditions continue to shape academic and employment decisions after entry \citep{CrumleyEffinger2024}. Read together, these contributions position visa administration as part of the structure of international education rather than as an external procedural detail.
+Research on international student mobility places visa administration between educational plans and actual movement. Studies of application preparation describe the work prospective students do to navigate admission and visa requirements \citep{KhanalGaulee2019}. Research also connects student visas with conditions for study and work after arrival and with longer-term migration plans \citep{CrumleyEffinger2024,KingEtAl2024,JoshiZiguras2024}. The present analysis focuses on the completed visa decision, the point at which the administration records a positive or negative outcome for the applications included in these releases.
 
-The administrative dimension of mobility begins before enrolment and extends beyond graduation. Khanal and Gaulee locate visa acquisition within a longer pre-departure process of gathering information, navigating admission requirements, and preparing documentary evidence \citep{KhanalGaulee2019}. Crumley-Effinger carries that argument beyond entry by showing that legal status continues to regulate study and work \citep{CrumleyEffinger2024}, while Joshi and Ziguras connect post-study policy to labour shortages, graduate retention, and skilled-migration objectives \citep{JoshiZiguras2024}. King, Gomes, Shannon, and Lu show that student pathways include temporary and continuing mobility alongside aspirations for permanent settlement in New Zealand and Canada \citep{KingEtAl2024}. Pearson, McNamara, and McMichael add that programme design and crisis conditions can alter the opportunities available to particular student groups \citep{PearsonEtAl2022}. Tang, Perales, Rowe, and Baxter then follow the pathway into the labour market, where education, immigration status, and destination-country institutions remain connected after course completion \citep{TangEtAl2022}.
+Studies of visa policy show why applications, completed decisions, and enrolments describe different stages. Chen, Howell, and Smith relate US student visa restrictiveness to the composition of international college enrolment \citep{Chen2023}. Gharib, Dibb, and Zhang examine how changes in visa regulation are associated with enrolment trends and destination choices across several countries \citep{GharibEtAl2026}. Gonnot and Lanati examine changes in applications, approvals, and enrolments following Canada's Student Partners Program \citep{Gonnot2025}. Applications measure demand expressed through visa submissions, approvals record a positive administrative outcome, and enrolments indicate that students took up study. Comparing completed visa outcomes draws attention to the administrative stage even where the records cannot trace individuals from application to enrolment.
 
-Changes in immigration policy can alter both the process of student migration and the population ultimately observed in educational institutions. Chen, Howell, and Smith show that United States visa restrictiveness is related to the composition of international college enrolment \citep{Chen2023}. Gharib, Dibb, and Zhang examine how visa-rule changes across several destinations are associated with enrolment trends and destination choices \citep{GharibEtAl2026}. Gonnot and Lanati provide the closest quantitative precedent for the present focus by evaluating Canada's Student Partners Program \citep{Gonnot2025}. Their analysis shows that the reform changed application numbers, approval rates, and community college enrolment for eligible origins. Accordingly, the present study treats approval decisions as a distinct mechanism between policy and realised mobility. Visa outcomes should not be inferred from enrolment totals alone because policy can affect who applies, who is approved, and who subsequently enrols.
-
-Observed differences between destinations cannot be reduced to applicant-origin labels alone. Perkins and Neumayer show that student flows depend on characteristics of both origins and destinations \citep{PerkinsNeumayer2014}. Weber and Van Mol refine this point by finding that destination characteristics operate differently across levels of origin-country development \citep{Weber2023}. Gonnot and Lanati demonstrate from another direction that changing a destination-side visa process can alter approval and migration outcomes for specified origins \citep{Gonnot2025}.
-
-Our earlier study of New Zealand student visa decisions \citep{Kaplan2026NZVisaApproval} showed that applicant-origin context is important for understanding approval rates: observed variation was associated with application volume, regional and income classifications, and public development and health indicators. The present matched-origin comparison shows, however, that origin is not the whole explanation. It asks what remains when the same published origin labels are compared across Australia and New Zealand. Statistically supported differences remain, showing that the origin label alone does not sufficiently describe the observed pattern. This result does not establish that a particular destination policy caused the differences, because the two sources do not contain comparable applicant characteristics or a policy-based identification design.
-
-These contributions define both the starting point and the boundary of this study. Crumley-Effinger foregrounds student experience \citep{CrumleyEffinger2024}. Perkins and Neumayer, followed by Weber and Van Mol, locate mobility within origin--destination relationships \citep{PerkinsNeumayer2014,Weber2023}. Gharib, Dibb, and Zhang and Gonnot and Lanati examine the consequences of visa-policy change \citep{GharibEtAl2026,Gonnot2025}. Joshi and Ziguras consider post-study rights \citep{JoshiZiguras2024}, while Tang, Perales, Rowe, and Baxter follow international graduates into later employment \citep{TangEtAl2022}. The present article takes the next comparative step because the reviewed literature does not provide a matched-origin statistical comparison of Australian and New Zealand student-visa decision outcomes. It uses harmonised public counts for 176 matched origins during 2022--2025 to establish whether the destinations differ, how large and heterogeneous the differences are, and whether the overall direction persists across complementary quantitative summaries. It does not attribute those differences to named immigration policies, administrative practices, documentary quality, or officer behaviour. Explaining why the same published origins have different approval rates across destinations requires destination-policy and applicant-level evidence that lies outside the scope of this analysis.
+Comparative research has linked student flows to characteristics of both origins and destinations \citep{PerkinsNeumayer2014,Weber2023}. An earlier study of New Zealand also found associations between approval rates and origin-level characteristics \citep{Kaplan2026NZVisaApproval}. Comparing Australia and New Zealand for the same published origins extends this line of inquiry to recorded decision outcomes across destinations. The comparison shows which aspects of the pattern recur and where rates diverge. Comparable evidence on applicant characteristics and decision processes would be needed to explain the gaps.
 
 \section{Data}
 
@@ -99,12 +87,12 @@ Year & Source label & Origin rows & Additional fields after 2022 \\
 \end{tabular}
 \end{table}
 
-The Australian input is the decision-based student visa grant-rate table from the same dataset. We select primary applicants outside Australia across the six course-based sectors in Table~\ref{tab:au-nz-sector-overlap}. We use recorded grants and refusals and recalculate rates from their counts. The artifact metadata date the source snapshot to 30 April 2026, while the preserved filename ends in 2026-02-28. The filename, checksum and extraction instructions are documented in \path{data/README.md} \citep{Kaplan2026AUNZComparisonRepository}.
+The Australian input is the decision-based student visa grant-rate table from the same dataset. We select all seven sectors in Table~\ref{tab:au-nz-sector-overlap} and keep records coded \texttt{Outside Australia} for client location and \texttt{Primary} for applicant type. We use recorded grants and refusals and recalculate rates from their counts. The artifact metadata date the source snapshot to 30 April 2026, while the preserved filename ends in 2026-02-28. The filename, checksum and extraction instructions are documented in \path{data/README.md} \citep{Kaplan2026AUNZComparisonRepository}.
 
 Australian periods are published by financial year and month. Months from July through December are assigned to the financial-year starting year, while January through June are assigned to the following year. Calendar years 2022--2025 each contain all 12 months drawn from two adjacent financial years. After the population filters are applied, grants and refusals are aggregated by calendar year and published citizenship label. Table~\ref{tab:au-prepared-tables} reports the source-label coverage before country-name harmonisation.
 
 \begin{table}
-\caption{Australian offshore primary decisions across six course-based sectors before origin harmonisation}
+\caption{Australian offshore primary decisions across all seven sectors before origin harmonisation}
 \label{tab:au-prepared-tables}
 \centering
 \small
@@ -112,19 +100,19 @@ Australian periods are published by financial year and month. Months from July t
 \hline
 Year & Source rows & Country labels & Grants & Refusals & Decisions \\
 \hline
-2022 & 42922 & 191 & 248239 & 51251 & 299490 \\
-2023 & 45265 & 192 & 296870 & 76035 & 372905 \\
-2024 & 38393 & 186 & 223993 & 44269 & 268262 \\
-2025 & 36738 & 188 & 197183 & 28341 & 225524 \\
+2022 & 44254 & 193 & 251386 & 51258 & 302644 \\
+2023 & 46839 & 198 & 300140 & 76052 & 376192 \\
+2024 & 39952 & 192 & 227465 & 44285 & 271750 \\
+2025 & 38431 & 196 & 200767 & 28359 & 229126 \\
 \hline
-Combined & 163318 & 208 & 966285 & 199896 & 1166181 \\
+Combined & 169476 & 210 & 979758 & 199954 & 1179712 \\
 \hline
 \end{tabular}
 \end{table}
 
 \subsection{Visa-category and sector coverage}
 
-Immigration New Zealand describes these releases as decisions completed during the calendar year for applicants outside New Zealand at application \citep{INZStudentVisaDecisions2022,INZStudentVisaDecisions2023,INZStudentVisaDecisions2024,INZStudentVisaDecisions2025}. Each nationality row pools the listed visa categories. Australia classifies most student visa decisions by main course and reports Foreign Affairs or Defence sponsorship separately \citep{DHAStudentVisaProgram2024}. We assessed potential study coverage using the official visa and course definitions (Table~\ref{tab:au-nz-sector-overlap}). The Australian population includes the six course-based sectors. The combined Foreign Affairs or Defence sector is defined by sponsorship across course types and falls outside the selected scope.
+Immigration New Zealand describes these releases as decisions completed during the calendar year for applicants outside New Zealand at application \citep{INZStudentVisaDecisions2022,INZStudentVisaDecisions2023,INZStudentVisaDecisions2024,INZStudentVisaDecisions2025}. Each nationality row pools the listed visa categories. Australia classifies most student visa decisions by main course and reports Foreign Affairs or Defence sponsorship separately \citep{DHAStudentVisaProgram2024}. We assessed potential study coverage using the official visa and course definitions (Table~\ref{tab:au-nz-sector-overlap}). The Australian population includes six course-based sectors and the combined Foreign Affairs or Defence sector. Inclusion of the combined sector extends the Australian population to government-sponsored study, for which the MFAT-funded New Zealand Scholarship Student route provides a partial counterpart.
 
 \begin{table}[tbp]
 \caption{Potential overlap between Australian sectors and New Zealand visa coverage}
@@ -140,13 +128,39 @@ Non-Award Sector & The Exchange Student route covers tertiary exchanges. Exchang
 Postgraduate Research Sector & New Zealand recognises research degrees, and INZ's Fee Paying Student guidance addresses PhD applicants. The annual tables do not identify research-degree decisions \citep{NZQAQualificationsFramework,INZFeePayingStudentVisa}. \\
 Schools Sector & The Fee Paying and Exchange routes explicitly permit school study and school-to-school exchanges, respectively \citep{INZFeePayingStudentVisa,INZExchangeStudentVisa}. \\
 Vocational Education and Training Sector & Approved vocational certificates and diplomas can overlap with the broader Fee Paying route for tertiary study \citep{NZQATertiaryEducation,INZFeePayingStudentVisa}. \\
+Foreign Affairs or Defence Sector & The MFAT-funded New Zealand Scholarship Student route is a counterpart for Foreign Affairs-sponsored study. The published NZ categories provide no separate Defence counterpart \citep{DHAStudentVisaProgram2024,INZGovernmentScholarshipStudentVisa}. \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
+Australia's records combine Foreign Affairs and Defence in one sector. New Zealand's Foreign Government Supported Student route, explicitly named in the 2025 release, involves support from the student's home government \citep{INZForeignGovernmentStudentVisa,INZStudentVisaDecisions2025}. The pooled counts leave the actual share of sponsored decisions unobserved. The release descriptions also leave open whether the additional category in the 2025 wording reflects changed coverage or documentation.
+
 \subsection{Common decision measure and validation}
 
-Both destinations are compared using completed positive and negative decisions. The total is approvals plus declines for New Zealand and grants plus refusals for Australia. The decision approval rate is the positive outcome count divided by this total. Official New Zealand application volume is kept conceptually separate because it may also include withdrawals or other cases and does not always equal approvals plus declines. In the compatibility output, \texttt{Total applications} is a legacy column name for the two-outcome decision total and must not be interpreted as application volume.
+Table~\ref{tab:scope-by-destination} identifies the records used in each destination. Home Affairs defines client location at lodgement and reports citizenship. INZ defines location at application and reports nationality. Harmonisation aligns published origin names for pairing. The two sources retain their own administrative definitions \citep{DHAStudentVisaProgram2024,INZStudentVisaDecisions2022,INZStudentVisaDecisions2023,INZStudentVisaDecisions2024,INZStudentVisaDecisions2025}.
+
+\begin{table}[tbp]
+\caption{Scope of included student visa decision records}
+\label{tab:scope-by-destination}
+\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.18\linewidth}*{2}{>{\raggedright\arraybackslash}X}@{}}
+\toprule
+Dimension & Australia & New Zealand \\
+\midrule
+Offshore & \texttt{client\_location = Outside Australia} at lodgement & Outside New Zealand at application \\
+Applicant role & \texttt{applicant\_type = Primary} & Student visa categories listed in each release. No applicant-role field. \\
+Origin label & Published citizenship & Published nationality \\
+Visa coverage & All seven Australian sectors & Pooled visa categories listed for each year \\
+Decision period & Calendar years 2022--2025, reconstructed from decision month and financial year & Calendar years 2022--2025, as published \\
+Analytical unit & Aggregate outcome counts by origin and year & Aggregate outcome counts by origin and year \\
+Denominator & Grants plus refusals & Approvals plus declines \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The INZ coverage descriptions omit the separate Dependent Child Student Visa \citep{INZDependentChildStudentVisa}. Coverage of that route is assessed from the published category lists. The pooled records do not provide an applicant-role field for checking individual cases.
+
+The approval rate divides recorded positive outcomes by the decision denominator in Table~\ref{tab:scope-by-destination}. New Zealand's published application volume may include withdrawals or other cases. In the compatibility output, the legacy column \texttt{Total applications} contains the two-outcome decision denominator.
 
 Preparation checks verify the required fields, unique annual origin keys, non-negative integer counts, agreement between source and recalculated totals, rates bounded between zero and one, and complete month coverage for the reconstructed Australian calendar years. Aggregated rates are recalculated from summed counts rather than averaged from published percentages. The prepared New Zealand combined table reproduces all 179 rows and five retained fields of the earlier study dataset \citep{Kaplan2026NZVisaApproval}. For Australia, the audit confirms conservation of the selected source counts and exact reconciliation of the combined totals with the four annual tables.
 
@@ -154,14 +168,14 @@ Preparation checks verify the required fields, unique annual origin keys, non-ne
 
 Origin labels are harmonised separately within every annual table before the four years are combined. Labels are checked against the official English UN M49 country-or-area names \citep{UNSDM49} and then against reviewed destination-specific and general aliases. If multiple labels resolve to the same name, their counts are summed and their rate is recalculated. Source-label tables remain unchanged, and every renaming, exception, and exclusion is recorded in the audit.
 
-We pool the four harmonised years by destination and origin. The pooled data contain 205 Australian and 179 New Zealand origins, with 176 in common. Taiwan is retained in both destinations and Kosovo in Australia as reviewed non-M49 exceptions. The Australian source contains 63 decisions with excluded or unmapped labels: 61 Not Specified, one Refugee, and one Netherlands Antilles. Destination-only origins contribute to destination-specific summaries.
+We pool the four harmonised years by destination and origin. The pooled data contain 207 Australian and 179 New Zealand origins, with 177 in common. Taiwan is retained in both destinations and Kosovo in Australia as reviewed non-M49 exceptions. The Australian total falls from 1,179,712 to 1,179,649 after excluding 63 decisions with excluded or unmapped labels: 61 Not Specified, one Refugee, and one Netherlands Antilles. Destination-only origins contribute to destination-specific summaries.
 
 
 \section{Methods}
 
 \subsection{Analytical Roadmap}
 
-The methods address the five research questions in the order stated in the Introduction. Descriptive summaries address the first question, paired differences address the second, cross-destination concordance addresses the third, country-specific estimates and tests address the fourth, and grouped binomial regression with origin-country effects addresses the fifth. Sections 4.2 and 4.3 first describe the computational workflow and comparability requirements that apply across the analyses. The five question-specific methods then begin in Section 4.4 and follow the order stated above.
+The methods address the five research questions in the order stated in the Introduction. Descriptive summaries address the first question, paired differences address the second, cross-destination association addresses the third, country-specific estimates and tests address the fourth, and grouped binomial regression with origin-country effects addresses the fifth. Sections 4.2 and 4.3 first describe the computational workflow and comparability requirements that apply across the analyses. The five question-specific methods then begin in Section 4.4 and follow the order stated above.
 
 \subsection{Computational Workflow}
 
@@ -171,9 +185,9 @@ The contract distinguishes three analytical perspectives. A decision-weighted su
 
 Before constructing the comparison tables, we checked the schema, origin keys, outcome counts and recalculated rates, coverage of calendar years 2022--2025, country-name rules, and agreement between pooled counts and annual sums. These checks establish the consistency and coverage of the recorded data.
 
-Four analysis-ready tables were then constructed. The pooled long table contains one row for each represented destination--country pair. It preserves the full coverage of each destination and supports the questions about scale, distributions, applicant-origin composition, and destination-level modelling. The pooled matched table contains one row for each country represented in both destinations, with separate AU and NZ counts and rates and the AU-minus-NZ rate difference. This table supports the questions about paired differences, cross-destination concordance, and country-specific effects. The country-year long table contains one row for each represented destination--country--year combination and supports annual coverage and validation. The matched country-year table contains one row for each country and year observed in both destinations and supports annual comparability checks.
+Four analysis-ready tables were then constructed. The pooled long table contains one row for each represented destination--country pair. It preserves the full coverage of each destination and supports the questions about scale, distributions, applicant-origin composition, and destination-level modelling. The pooled matched table contains one row for each country represented in both destinations, with separate AU and NZ counts and rates and the AU-minus-NZ rate difference. This table supports the questions about paired differences, cross-destination association, and country-specific effects. The country-year long table contains one row for each represented destination--country--year combination and supports annual coverage and validation. The matched country-year table contains one row for each country and year observed in both destinations and supports annual comparability checks.
 
-Rows with fewer than 20 or 50 decisions are retained and flagged for the sensitivity analysis. The public repository documents the six-sector preparation and reproduction commands in \path{scripts/README.md} \citep{Kaplan2026AUNZComparisonRepository}.
+The reproducibility workflow uses the archived Country-to-Visa source tables and the \texttt{all-sectors} configuration \citep{Kaplan2026CountryToVisaDataset,Kaplan2026AUNZComparisonRepository}. The rebuild prepares the annual counts, harmonises origin labels, and runs the analyses before generating the manuscript tables and figures. It records software versions, checksums of analytical inputs and outputs, and the full country-specific results. The instructions in \path{article_cms/README.md} identify the command and output files for verifying the 177 matched origins and the 11.52-point mean difference.
 
 \subsection{Missingness and Comparability Gate}
 
@@ -189,17 +203,17 @@ We also summarise the distribution of decision totals and approval rates across 
 
 \subsection{Matched-Country Approval-Rate Comparison}
 
-The second research question concerns the direction and magnitude of differences for the same origin countries. It asks whether Australian approval rates are generally higher or lower than New Zealand rates, and by how much. The analysis therefore uses the 176 origins represented in both pooled destination tables. For each country, the paired difference is the Australian approval rate minus the New Zealand approval rate. Each country contributes one difference, so this comparison is country-weighted rather than decision-weighted. We report the mean, median, standard deviation, quartiles, range, and the number of positive, negative, and zero differences. An ordered dot plot shows the full distribution relative to zero.
+The second research question concerns the direction and magnitude of differences for the same origin countries. It asks whether Australian approval rates are generally higher or lower than New Zealand rates, and by how much. The analysis therefore uses the 177 origins represented in both pooled destination tables. For each country, the paired difference is the Australian approval rate minus the New Zealand approval rate. Each country contributes one difference, so this comparison is country-weighted rather than decision-weighted. We report the mean, median, standard deviation, quartiles, range, and the number of positive, negative, and zero differences. An ordered dot plot shows the full distribution relative to zero.
 
-The primary inferential procedure is a two-sided Wilcoxon signed-rank test \citep{Wilcoxon1945}. This test combines the direction and rank magnitude of the paired country differences to assess whether their signed-rank distribution is centred on zero. The nine exact zero differences are removed under the Wilcoxon convention, leaving 167 pairs in the test. The reported $p$-value uses a normal approximation with tie adjustment and continuity correction. Because the procedure evaluates the signed-rank distribution, it is not interpreted simply as a test of whether the median difference is zero.
+The two-sided Wilcoxon signed-rank test uses the direction and ranked magnitude of the paired differences to test for a shift from zero, assuming a distribution symmetric about zero under the null \citep{Wilcoxon1945}. Under the Wilcoxon convention, the nine exact zero differences are discarded, leaving 168 pairs for this test. The reported $p$-value uses a normal approximation with tie adjustment and continuity correction.
 
-Mean-based inference provides a complementary estimate of the average country-weighted difference. We report the mean paired difference with a conventional 95\% Student-$t$ interval. A two-sided paired $t$-test is included as a sensitivity analysis of whether the mean difference is zero. Both mean-based calculations retain all 176 paired differences, including the nine exact zeros, and rely on stronger distributional assumptions than the Wilcoxon procedure.
+We report the mean of all 177 paired differences, including the nine exact zeros. The Student-$t$ interval and two-sided paired $t$-test use the approximately normal sampling distribution of the mean under the working model described below. The paired test addresses whether the mean difference in that model is zero.
 
 The median is reported to describe the central country difference with less sensitivity to extreme values. Its uncertainty is estimated using a percentile bootstrap interval based on 10,000 resamples, the fixed seed 20260927, and type-7 bootstrap quantiles \citep{Efron1979,Efron1987,HyndmanFan1996}. This interval concerns the median itself and is analytically separate from the Wilcoxon signed-rank test.
 
-\subsection{Cross-Destination Concordance}
+\subsection{Association Between Destination Approval Rates}
 
-The third research question asks whether origin countries with higher approval rates in Australia also tend to have higher approval rates in New Zealand. We calculate Pearson correlation and Spearman rank correlation across the 176 matched countries. Pearson correlation measures the linear association between the two sets of approval rates. Spearman correlation measures whether the country rankings move together and is less affected by the numerical distances between rates. Tied values receive average ranks. Two-sided tests assess the null hypothesis of zero correlation. The 95\% interval for Pearson correlation uses Fisher's $z$ transformation. The 95\% interval for Spearman correlation is a percentile interval based on 10,000 paired bootstrap resamples of complete country pairs with the fixed seed 20260927 \citep{Efron1979,Efron1987}.
+The third research question asks whether origin countries with higher approval rates in Australia also tend to have higher approval rates in New Zealand. We calculate Pearson correlation and Spearman rank correlation across the 177 matched countries. Pearson correlation measures the linear association between the two sets of approval rates. Spearman correlation measures whether the country rankings move together and is less affected by the numerical distances between rates. Tied values receive average ranks. Two-sided tests assess the null hypothesis of zero correlation. The 95\% interval for Pearson correlation uses Fisher's $z$ transformation. The 95\% interval for Spearman correlation is a percentile interval based on 10,000 paired bootstrap resamples of complete country pairs with the fixed seed 20260927 \citep{Efron1979,Efron1987}.
 
 To examine the relationship visually, we plot the matched-country rates in a scatterplot with the same 0--100 scale on both axes. The resulting plot is shown in Figure~\ref{fig:approval-rate-concordance} in the Results section. An equality line identifies countries with identical Australian and New Zealand rates and serves as a visual reference rather than a fitted regression. The correlation coefficients measure whether country-level rates move together. They do not measure agreement, demonstrate equal approval levels, or explain the country-specific differences examined in the next analysis.
 
@@ -207,45 +221,45 @@ To examine the relationship visually, we plot the matched-country rates in a sca
 
 The fourth research question asks which origin countries show evidence of different approval probabilities between the two destinations. For each matched origin country, we arrange the approved and declined decision counts for Australia and New Zealand in a $2\times2$ table of destination by decision outcome. From this table, we calculate one approval rate and one decision total for each destination. The decision totals provide the denominator information needed to estimate uncertainty and conduct the country-specific tests.
 
-The primary effect is the Australian rate minus the New Zealand rate. Its 95\% confidence interval uses the Newcombe hybrid-score method, which accounts for each destination's approval rate and decision total through separate Wilson score intervals \citep{Newcombe1998}. For each country, we choose the hypothesis test based on the expected counts under the null hypothesis, before calculating the $p$-value. We use Pearson's chi-square test without continuity correction when all four expected counts are at least five. Otherwise, we use a two-sided Fisher exact test. This pre-specified expected-count rule is a conventional choice for sparse $2\times2$ tables, although alternative recommendations exist \citep{Campbell2007}. Countries with zero observed cells remain in the primary analysis.
+The primary effect is the Australian rate minus the New Zealand rate. Its pointwise 95\% confidence interval uses the Newcombe hybrid-score method, which accounts for each destination's approval rate and decision total through separate Wilson score intervals \citep{Newcombe1998}. For each country, we choose the hypothesis test based on the expected counts under the null hypothesis, before calculating the $p$-value. We use Pearson's chi-square test without continuity correction when all four expected counts are at least five. Otherwise, we use a two-sided Fisher exact test. This pre-specified expected-count rule is a conventional choice for sparse $2\times2$ tables, although alternative recommendations exist \citep{Campbell2007}. Countries with zero observed cells remain in the primary analysis.
 
 Risk ratios and odds ratios are retained in the complete result table as supplementary relative effect measures. Their 95\% confidence intervals are calculated on the logarithmic scale and then transformed back to the ratio scale. When any observed cell is zero, a Haldane--Anscombe correction of 0.5 is added to all four cells for estimating these two ratios only \citep{GartZweifel1967}. The correction is recorded for each affected country. Because fixed continuity corrections can distort estimates in sparse or unbalanced tables \citep{SweetingEtAl2004}, it is not applied to the primary rate difference, its Newcombe interval, or the selected hypothesis test.
 
-We apply Benjamini--Hochberg adjustment across the 176 country tests at a false-discovery-rate threshold of 0.05 \citep{BenjaminiHochberg1995}. The forest plot displays the 20 largest absolute differences among countries with at least 50 decisions in each destination.
+We apply Benjamini--Hochberg adjustment across the 177 country tests at a false-discovery-rate threshold of 0.05 \citep{BenjaminiHochberg1995}. This adjustment applies to the tests. The Newcombe intervals address each origin separately.
 
 \subsection{Binomial Regression}
 
-The fifth research question asks whether destination is associated with approval probability after controlling for origin-country differences. We fit a grouped binomial logistic regression to approval and decline counts rather than applying ordinary least squares to country percentages \citep{NelderWedderburn1972}. New Zealand is the reference destination, so the destination coefficient is the adjusted log odds for Australia relative to New Zealand. The pooled specification contains a destination indicator and origin-country fixed effects.
+The fifth research question asks whether destination is associated with approval probability after controlling for origin-country differences. The grouped binomial logistic regression uses approval and decline counts, so the decision denominators enter the fit \citep{NelderWedderburn1972}. Origin fixed effects allow different baseline rates, while one destination coefficient represents a common Australian-minus-New Zealand log-odds difference across the retained origins.
 
-Countries for which every included decision had the same outcome provide no finite estimate of a country fixed effect under this maximum-likelihood specification \citep{AlbertAnderson1984}. They are excluded before fitting and listed in the model diagnostics. The model uses CR1 sandwich standard errors clustered by origin country \citep{CameronMiller2015}, drawing on sandwich covariance methods for correlated generalized linear models \citep{LiangZeger1986}. We report the destination coefficient, robust standard error, normal-based Wald interval and test, odds ratio, and standardised predicted probabilities. Pooled predictions are averaged equally over retained matched origins, so the target is the equally weighted retained-origin population rather than the distribution of individual applicants \citep{MullerMacLehose2014}. The AU-minus-NZ probability contrast is calculated from these standardised predictions with delta-method uncertainty \citep{Oehlert1992}.
+Countries for which every included decision had the same outcome provide no finite estimate of a country fixed effect under this maximum-likelihood specification \citep{AlbertAnderson1984}. They are excluded before fitting and listed in the model diagnostics. The model uses CR1 sandwich standard errors clustered by origin country \citep{CameronMiller2015}, drawing on sandwich covariance methods for correlated generalized linear models \citep{LiangZeger1986}. We report the destination coefficient, robust standard error, normal-based Wald interval and test, odds ratio, and standardised predicted probabilities. After fitting, we give each retained origin equal weight when averaging its predicted approval probability for each destination \citep{MullerMacLehose2014}. The difference is a secondary summary of the fitted model for the 168 retained origins. The AU-minus-NZ probability contrast is calculated from these standardised predictions with delta-method uncertainty \citep{Oehlert1992}.
 
 \subsection{Robustness and Interpretation}
 
-The paired intervals and tests treat matched origins as independent units of analysis. The mean interval uses a Student-$t$ approximation, the bootstrap resamples complete origin pairs, and the signed-rank test uses a symmetric null distribution of paired differences. Correlation intervals also use origins as independent pairs. Origin-specific intervals and tests use working assumptions of independent decisions within and across destinations for an origin. Benjamini--Hochberg error control assumes independent tests or appropriate positive dependence. The regression allows dependence within origins in its uncertainty estimates and assumes independence across origin clusters. The aggregate records cannot establish whether repeat applicants or shared providers create additional dependence. These intervals quantify statistical uncertainty under the stated assumptions. They do not capture uncertainty from differences in sector coverage or applicant composition within matched origins.
+The observed mean is calculated from the complete set of 177 matched origins in these releases. For paired intervals and tests, the working model treats the origin pairs as independent draws from a distribution of comparable pairs under the same coverage and matching rules. The bootstrap resamples complete origin pairs, and the correlation intervals also use independent origin pairs. This interpretation describes variation across hypothetical sets of comparable pairs. The records provide the observed mean directly, and the design supports descriptive conclusions for the observed origins and period.
 
-We repeat the analyses after requiring each included country to have at least 20, 50, or 100 recorded decisions in both Australia and New Zealand. We also use a threshold of zero, which keeps the full matched-country sample . At every threshold, we recalculate the mean paired difference and Student-$t$ interval, the median paired difference and bootstrap interval, the Wilcoxon and paired-$t$ tests, and Pearson and Spearman approval-rate correlations with their stated intervals. The thresholds are not selected by their statistical significance. Effect estimates and uncertainty intervals remain central to the comparison rather than being replaced by test results.
+Origin-specific intervals and tests assume independent decisions within and across destinations for a given origin. Benjamini--Hochberg error control assumes independent tests or appropriate positive dependence. The regression uncertainty allows dependence within origins and assumes independence across origin clusters. Repeat applicants or shared providers may create additional dependence that the aggregate records cannot identify. Differences in sector coverage and applicant composition within origins lie outside the uncertainty measured by these intervals.
 
-Finally, we checked that the reported analyses were reproducible, complete, and described within the study's interpretation limits. These checks assessed reporting quality and did not add substantive findings.
+We repeat the analyses after requiring each included country to have at least 20, 50, or 100 recorded decisions in both Australia and New Zealand. We also use a threshold of zero, which keeps the full matched-country sample. At every threshold, we recalculate the mean paired difference and Student-$t$ interval, the median paired difference and bootstrap interval, the Wilcoxon and paired-$t$ tests, and Pearson and Spearman approval-rate correlations with their stated intervals. The thresholds are not selected by their statistical significance. Effect estimates and uncertainty intervals remain central to the comparison rather than being replaced by test results.
 
 \section{Results}
 
 \subsection{Validation and Coverage}
 
-The data-validation checks passed. Of 208 origins represented in either destination, 176 occurred in both, 29 only in Australia, and three only in New Zealand.
+The data-validation checks passed. Of 209 origins represented in either destination, 177 occurred in both, 30 only in Australia, and two only in New Zealand.
 
-Table~\ref{tab:comparability-coverage} gives the pooled and annual overlap. The matched share was 84.6\% in the pooled data and ranged from 75.5\% to 77.2\% annually.
+Table~\ref{tab:comparability-coverage} gives the pooled and annual overlap. The matched share was 84.7\% in the pooled data and ranged from 74.7\% to 77.7\% annually.
 
 \input{tables/comparability_coverage}
 
-The paired analyses use the 176 origins observed in both destinations. The model further restricts this population to origins with outcome variation.
+The paired analyses use the 177 origins observed in both destinations. The model further restricts this population to origins with outcome variation.
 
 \subsection{Destination Scale and Country-Level Distributions}
 
-Australia recorded 1,166,118 decisions across 205 origins. New Zealand recorded 148,746 across 179 origins. The decision-weighted approval rates were 82.9\% and 81.3\%, respectively (Table~\ref{tab:descriptive-comparison}). These rates reflect the decision volumes and origin composition within each source population.
+Australia recorded 1,179,649 decisions across 207 origins. New Zealand recorded 148,746 across 179 origins. The decision-weighted approval rates were 83.1\% and 81.3\%, respectively (Table~\ref{tab:descriptive-comparison}). These rates reflect the decision volumes and origin composition within each source population.
 
 \input{tables/descriptive_comparison}
 
-The median origin approval rate was 90.0\% in Australia (interquartile range 70.0\% to 97.7\%) and 82.7\% in New Zealand (54.4\% to 98.3\%). Median origin decision totals were 86 in Australia and 27 in New Zealand. The corresponding upper quartiles were 1134 and 261.5 decisions, indicating right-skewed volumes.
+The median origin approval rate was 90.9\% in Australia (interquartile range 71.7\% to 98.1\%) and 82.7\% in New Zealand (54.4\% to 98.3\%). Median origin decision totals were 100 in Australia and 27 in New Zealand. The corresponding upper quartiles were 1134.5 and 261.5 decisions, indicating right-skewed volumes.
 
 Figure~\ref{fig:decision-volume-log10-bins} groups origin-country decision totals by order of magnitude. Both destinations recorded many low-volume origins, while the highest-volume origins had substantially larger totals in Australia.
 
@@ -267,31 +281,31 @@ Figure~\ref{fig:descriptive-ecdfs} shows the distributions of approval rates and
 
 \subsection{Matched-Country Approval-Rate Differences}
 
-Of the 176 matched origins, 105 had higher rates in Australia, 62 in New Zealand, and nine had equal rates. The mean Australian-minus-New Zealand difference was 9.91 percentage points (95\% CI 6.70 to 13.13). The median difference was 4.48 points (bootstrap 95\% CI 0.80 to 8.82; Table~\ref{tab:matched-country-comparison}).
+Of the 177 matched origins, 112 had higher rates in Australia, 56 in New Zealand, and nine had equal rates. The mean Australian-minus-New Zealand difference was 11.52 percentage points (95\% CI 8.16 to 14.88). The median difference was 5.22 points (bootstrap 95\% CI 1.46 to 10.13; Table~\ref{tab:matched-country-comparison}). These differences compare the two recorded populations. Australia's seven sectors and New Zealand's pooled visa categories can yield different course and sponsorship mixes within an origin. The Australian sector counts, shares, and grant rates are reported in the repository supplement at \path{article_cms/Improvements.md}.
 
 \input{tables/matched_country_comparison}
 
-The Wilcoxon signed-rank test used 167 nonzero differences ($W=3561.5$, $p<0.001$). The paired $t$-test included all 176 origins ($t(175)=6.09$, $p<0.001$).
+The Wilcoxon signed-rank test used 168 nonzero differences ($W=3163.5$, $p<0.001$). The paired $t$-test included all 177 origins ($t(176)=6.77$, $p<0.001$).
 
 \begin{figure}
 \centering
 \input{figures/matched_difference_distribution}
-\caption{Ordered country-level differences in approval rates for 176 origins represented in both destinations, with the mean and median differences and their 95\% confidence intervals. Differences are Australia minus New Zealand in percentage points. The grey dashed line marks equality. The blue band is the Student-$t$ interval for the mean, and the red band is the percentile-bootstrap interval for the median. These bands describe uncertainty in the summary estimates rather than the distribution of individual country differences.}
+\caption{Ordered country-level differences in approval rates for 177 origins represented in both destinations, with the mean and median differences and their 95\% confidence intervals. Differences are Australia minus New Zealand in percentage points. The grey dashed line marks equality. The solid line shows the mean and the dotted line shows the median. The shaded bands show the Student-$t$ interval for the mean and the percentile-bootstrap interval for the median. These bands describe uncertainty in the summary estimates rather than the distribution of individual country differences.}
 \label{fig:matched-difference-distribution}
 \end{figure}
 
-The ordered differences in Figure~\ref{fig:matched-difference-distribution} also show substantial heterogeneity. Some countries had higher rates in New Zealand, while the largest positive differences approached 100 percentage points. The overall positive result therefore does not imply a common difference for every origin. Small-denominator and threshold sensitivity analyses remain necessary before interpreting the most extreme country values.
+The ordered differences in Figure~\ref{fig:matched-difference-distribution} show substantial heterogeneity in both directions. The largest positive difference was 100 points for Djibouti, based on six Australian decisions and one New Zealand decision. The denominator sensitivity analysis shows how requiring more decisions per destination changes the comparison.
 
-\subsection{Cross-Destination Concordance}
+\subsection{Association Between Destination Approval Rates}
 
-The approval rates were positively associated across destinations (Table~\ref{tab:approval-rate-concordance}). Pearson correlation was 0.717 (95\% CI 0.637 to 0.782), and Spearman rank correlation was 0.676 (bootstrap 95\% CI 0.561 to 0.773). Both tests gave $p<0.001$.
+The approval rates were positively associated across destinations (Table~\ref{tab:approval-rate-concordance}). Pearson correlation was 0.682 (95\% CI 0.594 to 0.754), and Spearman rank correlation was 0.665 (bootstrap 95\% CI 0.548 to 0.764). Both tests gave $p<0.001$.
 
 \input{tables/approval_rate_concordance}
 
 \begin{figure}
 \centering
 \input{figures/approval_rate_concordance}
-\caption{Australian and New Zealand approval rates for 176 matched origin countries. Both axes use the same scale. The dashed equality line indicates equal rates and is not a fitted model.}
+\caption{Australian and New Zealand approval rates for 177 matched origin countries. Both axes use the same scale. Points above the dashed equality line have higher recorded approval rates in Australia.}
 \label{fig:approval-rate-concordance}
 \end{figure}
 
@@ -299,16 +313,16 @@ These coefficients do not imply agreement. Many observations lie above or below 
 
 \subsection{Country-Specific Differences}
 
-Of the 176 origin-specific comparisons, 70 met the rule for the Pearson chi-square test and 106 used Fisher's exact test. After Benjamini--Hochberg adjustment, 55 remained significant at the 0.05 false-discovery-rate threshold. The supplementary ratio estimates required a zero-cell correction in 48 comparisons.
+Of the 177 origin-specific comparisons, 68 met the rule for the Pearson chi-square test and 109 used Fisher's exact test. After Benjamini--Hochberg adjustment, 61 remained significant at the 0.05 false-discovery-rate threshold. Of these, 49 had higher recorded rates in Australia and 12 in New Zealand. The supplementary ratio estimates required a zero-cell correction in 49 comparisons.
 
-The ten largest absolute differences shown in Table~\ref{tab:country-specific-results} include differences in both directions. Among those displayed, Afghanistan had the largest positive gap (40.5 points) and Lao People's Democratic Republic the largest negative gap ($-23.1$ points). All ten remained significant after adjustment.
+Table~\ref{tab:country-specific-results} and Figure~\ref{fig:country-difference-forest} show the 10 and 20 largest absolute differences, respectively, among origins with at least 50 decisions per destination. The Newcombe intervals in both displays are pointwise. In the table, the gaps range from $-21.0$ points for Thailand to 40.5 points for Afghanistan. All ten remained significant after adjustment across the full family of 177 tests.
 
 \input{tables/country_specific_results}
 
 \begin{figure}
 \centering
 \input{figures/country_difference_forest}
-\caption{Selected country-specific AU-minus-NZ approval-rate differences with Newcombe 95\% confidence intervals. The plot shows the 20 largest absolute differences among countries with at least 50 decisions in each destination. The complete analysis includes all 176 matched countries.}
+\caption{Selected country-specific AU-minus-NZ approval-rate differences with pointwise Newcombe 95\% confidence intervals. The plot shows the 20 largest absolute differences among countries with at least 50 decisions in each destination. The complete analysis includes all 177 matched countries.}
 \label{fig:country-difference-forest}
 \end{figure}
 
@@ -316,7 +330,7 @@ The forest plot shows differences in both directions among origins with at least
 
 \subsection{Binomial Regression Results}
 
-The pooled fixed-effect model retained 167 origins and 1,314,431 decisions after excluding nine outcome-invariant origins. The Australian destination coefficient was 0.382 (cluster-robust SE 0.277). The odds ratio was 1.47 (95\% CI 0.85 to 2.52, $p=0.168$). Standardised probabilities were 79.0\% for Australia and 74.2\% for New Zealand, an adjusted contrast of 4.8 percentage points (95\% CI $-2.3$ to 11.9). The interval includes zero.
+The pooled fixed-effect model retained 168 origins and 1,327,769 decisions after excluding nine outcome-invariant origins. The Australian destination coefficient was 0.400 (cluster-robust SE 0.273). The odds ratio was 1.49 (95\% CI 0.87 to 2.55, $p=0.143$). Standardised probabilities were 80.6\% for Australia and 75.7\% for New Zealand, an adjusted contrast of 4.9 percentage points (95\% CI $-2.0$ to 11.8). The interval includes zero.
 
 \input{tables/pooled_binomial_regression_results}
 
@@ -325,35 +339,36 @@ Figure~\ref{fig:pooled-standardized-probabilities} shows the standardised destin
 \begin{figure}
 \centering
 \input{figures/pooled_standardized_probabilities}
-\caption{Origin-adjusted approval probabilities and their Australian-minus-New Zealand contrast from the pooled country-fixed-effect binomial model. Points are standardised estimates and error bars are 95\% confidence intervals. Probabilities are averaged equally over the 167 retained matched origins.}
+\caption{Origin-adjusted approval probabilities and their Australian-minus-New Zealand contrast from the pooled country-fixed-effect binomial model. Points are standardised estimates and error bars are 95\% confidence intervals. Probabilities are averaged equally over the 168 retained matched origins.}
 \label{fig:pooled-standardized-probabilities}
 \end{figure}
 
-The model converged in five iterations without fitting warnings. The Pearson dispersion ratio was 54.34, indicating substantial unexplained variation under the grouped binomial specification \citep{Williams1982}. The largest Cook's distances were for the Australian observations for Bangladesh (97.33), Nepal (94.55), and the Philippines (63.74) \citep{Pregibon1981}. These observations were retained. The cluster-robust interval addresses within-origin dependence, and the common coefficient summarises the fitted association across retained origins.
+The model converged in five iterations without fitting warnings. The Pearson dispersion ratio was 53.34, indicating substantial unexplained variation under the grouped binomial specification \citep{Williams1982}. The largest Cook's distances were for the Australian observations for Bangladesh (97.84), Nepal (90.71), and the Philippines (63.55) \citep{Pregibon1981}. These observations were retained. The cluster-robust interval allows for dependence within origins. The shared coefficient still compresses substantial variation in the destination association, so the contrast is reported as a secondary summary of the fitted model.
 
 \section{Sensitivity Analysis}
 
+We assessed sensitivity to the Australian sponsorship sector by comparing rates with and without Foreign Affairs or Defence decisions. On the 176 origins represented in both variants, using the same New Zealand counts, the mean gap was 11.59 percentage points with all seven sectors and 9.91 points with the six course-based sectors alone. The comparison holds the origin set fixed and measures the change associated with the Australian filter.
 
-The minimum decision thresholds of 20, 50, and 100 retained 94, 70, and 58 origins (Table~\ref{tab:sensitivity-paired}). The mean differences were 6.53, 5.33, and 5.37 percentage points, respectively. Each mean interval excluded zero. The corresponding median estimates were positive, while their bootstrap intervals included zero. The signed-rank tests evaluate a separate hypothesis and remained significant at each threshold.
+The minimum decision thresholds of 20, 50, and 100 retained 96, 74, and 61 origins (Table~\ref{tab:sensitivity-paired}). Relative to the full-sample mean of 11.52 points, the corresponding mean differences were smaller at 7.65, 6.27, and 6.32 points. All three remained positive and their intervals excluded zero. Each threshold changes which origins contribute to the equal-weighted mean. The corresponding median estimates were positive and their bootstrap intervals excluded zero. The signed-rank tests evaluate a separate hypothesis and remained significant at each threshold.
 
 \input{tables/sensitivity_analysis}
 
-Pearson correlation increased from 0.717 across all origins to 0.803 at the 100-decision threshold. Spearman correlation increased from 0.676 to 0.834. All correlation intervals excluded zero (Table~\ref{tab:sensitivity-concordance}).
+Pearson correlation increased from 0.682 across all origins to 0.822 at the 100-decision threshold. Spearman correlation increased from 0.665 to 0.817. All correlation intervals excluded zero (Table~\ref{tab:sensitivity-concordance}).
 
 \begin{figure}
 \centering
 \input{figures/threshold_sensitivity}
-\caption{Sensitivity to pre-specified minimum decision denominators in both destinations. Panel (a) shows country-weighted mean and median Australian-minus-New Zealand differences. Panel (b) shows Pearson and Spearman approval-rate concordance. Error bars are the corresponding 95\% intervals.}
+\caption{Sensitivity to pre-specified minimum decision denominators in both destinations. Panel (a) shows country-weighted mean and median Australian-minus-New Zealand differences. Panel (b) shows Pearson and Spearman correlations between destination approval rates. Error bars are the corresponding 95\% intervals.}
 \label{fig:threshold-sensitivity}
 \end{figure}
 
 \section{Discussion}
 
-The equally weighted matched-origin comparison found a positive mean gap of 9.91 points, with higher Australian rates for 105 of 176 origins. The mean difference remained positive under the minimum-decision thresholds. The model-based contrast was smaller, at 4.8 points, and its interval included zero. These summaries describe different features of the observed decisions and carry different uncertainty.
+The overall decision-weighted approval rates were 83.1\% in Australia and 81.3\% in New Zealand, a gap of about 1.8 percentage points. This comparison gives each recorded decision equal weight and uses the full study population in each destination. Giving each of the 177 matched origins equal weight yields a mean gap of 11.52 points, with higher recorded rates in Australia for 112 origins. Among origins meeting the minimum-decision thresholds, the mean remained positive and ranged from 6.27 to 7.65 points. The secondary model contrast of 4.9 points summarises fitted approval probabilities for 168 origins under a common destination coefficient. Its interval includes zero.
 
-The positive concordance indicates that origins with relatively high rates in one destination tended to have relatively high rates in the other. The origin-level gaps show how the joint distribution differs across destinations. Together these patterns motivate an origin--destination perspective without identifying the contribution of applicant characteristics or destination policies.
+Origins with relatively high approval rates in one destination tended to have relatively high rates in the other. The paired differences also show that a shared pattern across origins can coexist with substantial gaps for particular origins. This combination is what the matched-origin comparison adds to the study of the visa decision stage. It identifies where further evidence about applicant composition and decision processes would help explain the observed differences.
 
-Fifty-five origin-specific differences remained significant after adjustment for multiple testing, and these differences varied in direction and size. Substantial overdispersion and influential observations indicate that a single destination coefficient leaves much of that variation unexplained. The model summary is useful alongside the direct paired comparison and the origin-specific estimates.
+Sixty-one origin-specific differences remained significant after adjustment for multiple testing, and these differences varied in direction and size. The overdispersion and influence diagnostics illustrate how much variation remains under a model with one destination coefficient.
 
 This relational interpretation is consistent with research showing that international student mobility reflects characteristics of both origins and destinations \citep{PerkinsNeumayer2014,Weber2023}. It also accords with evidence that a destination-side visa reform can change applications and approval outcomes for selected origins \citep{Gonnot2025}. The present study adds a matched-origin comparison of recorded visa decisions, but it cannot identify the mechanism producing any particular difference. Applicant selection, visa-category coverage, evidentiary requirements, institutional composition, policy priorities, and administrative practice remain possible explanations rather than findings of this analysis.
 
@@ -363,9 +378,9 @@ Further explanatory work could examine whether associations with regional classi
 
 \section{Limitations}
 
-The releases cover differently defined student visa populations. Official visa and course definitions support potential overlap with the selected Australian sectors. Matching nationality labels and using a common denominator support a descriptive comparison of recorded outcomes in the specified populations. New Zealand's pooled tables provide no course-sector counts to verify how closely the populations align or to apply common sector weights. The rates exclude withdrawals and other outcomes.
+The releases cover differently defined student visa populations. Official visa and course definitions support overlap in study coverage, including some government-sponsored study. Australia's combined sector also includes Defence sponsorship. Matching published origin labels and using a common denominator support a descriptive comparison of recorded outcomes in the specified populations. New Zealand's pooled tables provide no course-sector or visa-category counts to verify the mix within origins or to apply common weights. The rates exclude withdrawals and other outcomes.
 
-The paired analyses cover 176 origins with recorded decisions in both destinations. Thirty-two origins were observed in one destination only. The regression excludes nine outcome-invariant origins, so the standardised comparison gives equal weight to the 167 retained origins.
+The paired analyses cover 177 origins with recorded decisions in both destinations. Thirty-two origins were observed in one destination only. The regression excludes nine outcome-invariant origins, so the standardised comparison gives equal weight to the 168 retained origins.
 
 The records are aggregated by applicant origin and do not contain individual characteristics, application evidence, institutional information, or reasons for decisions. The observed differences cannot identify why an application was approved or refused, distinguish applicant selection from destination policy or administrative practice, compare otherwise similar applicants, or estimate an individual's probability of approval. The findings are therefore aggregate associations and do not establish that a particular policy caused an origin-specific difference. Many origins also had small decision totals. The threshold checks showed that the overall direction was robust to excluding these origins, but estimates for individual small-denominator origins remain less stable.
 
@@ -373,16 +388,14 @@ Finally, pooling decisions from 2022--2025 can conceal year-to-year variation. T
 
 \section{Conclusion}
 
-The six-sector Australian population and the pooled New Zealand offshore releases show a positive average gap across matched origins. Differences varied across origins, and the model-adjusted interval included zero. The results describe the recorded populations and motivate further investigation of origin--destination differences in applicant composition and processing context.
+The seven-sector Australian population and the pooled New Zealand offshore releases show a positive average gap across matched origins. Differences varied across origins, and the model-adjusted interval included zero. The results describe the recorded populations and motivate further investigation of origin--destination differences in applicant composition and processing context.
 
-Approval rates varied across origins within each destination and across destinations for the same origin. This variation motivates further research into applicant composition and visa decision processes.
-
-The next study will use the same six-sector Australian data and pooled New Zealand releases to examine how the comparison varies from year to year. It will also examine how the distribution of decisions across origins and alternative weighting of national summaries shape the observed differences.
+The next study will use the same seven-sector Australian data and pooled New Zealand releases to examine how the comparison varies from year to year. It will also examine how the distribution of decisions across origins and alternative weighting of national summaries shape the observed differences.
 
 \section*{Declarations}
 
 \subsection*{Availability of data and materials}
-The public aggregate source tables analysed in this study are available in the Country-to-Visa dataset on Zenodo \citep{Kaplan2026CountryToVisaDataset}, \url{https://doi.org/10.5281/zenodo.21446641}. The analysis code and instructions for regenerating the derived tables and figures are available in the public research repository \citep{Kaplan2026AUNZComparisonRepository}.
+The public aggregate source tables analysed in this study are available in the Country-to-Visa dataset on Zenodo \citep{Kaplan2026CountryToVisaDataset}, \url{https://doi.org/10.5281/zenodo.21446641}. The research repository provides the \texttt{all-sectors} configuration and rebuild instructions in \path{article_cms/README.md} \citep{Kaplan2026AUNZComparisonRepository}. The rebuild generates the derived tables and figures, an input and output checksum manifest, and the complete results for 177 matched origins.
 
 \subsection*{Competing interests}
 The author declares no competing interests.

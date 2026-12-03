@@ -3,11 +3,12 @@
 from __future__ import annotations
 
 import csv
+import shutil
 import tempfile
 import unittest
 from pathlib import Path
 
-from src.analysis_14_interpretation_checks import run
+from src.analysis_14_interpretation_checks import RESULT_MANIFESTS, run
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -15,7 +16,19 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class InterpretationBoundaryTest(unittest.TestCase):
     def arguments(self, target: Path, text_files: list[Path] | None = None) -> dict[str, object]:
-        return {"contract_path": ROOT / "data/results/validation/analysis_contract.csv", "registry_path": ROOT / "data/results/manifests/result_table_registry.csv", "step13_manifest": ROOT / "data/results/manifests/13_validate_outputs.json", "manifest_dir": ROOT / "data/results/manifests", "output_path": target / "checks.csv", "text_files": text_files or []}
+        source_manifests = ROOT / "data/results/manifests"
+        test_manifests = target / "manifests"
+        test_manifests.mkdir()
+        for name in RESULT_MANIFESTS:
+            shutil.copy2(source_manifests / name, test_manifests / name)
+        return {
+            "contract_path": ROOT / "data/results/validation/analysis_contract.csv",
+            "registry_path": source_manifests / "result_table_registry.csv",
+            "step13_manifest": source_manifests / "13_validate_outputs.json",
+            "manifest_dir": test_manifests,
+            "output_path": target / "checks.csv",
+            "text_files": text_files or [],
+        }
 
     def test_all_registered_results_have_reporting_boundaries(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
