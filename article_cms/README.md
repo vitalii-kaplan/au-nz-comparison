@@ -4,9 +4,11 @@
 
 See the [submission guide](SUBMISSION.md) for the requirements checked on 3 December 2026 and the current preparation sequence.
 
+CMS received version 1.0 on **4 December 2026**. The portal shows **technical check** in progress. The receipt and PDF comparison are recorded locally in `submission/RECEIPT.md`.
+
 This directory is reserved for preparing the matched-origin article for submission to *Comparative Migration Studies* (CMS), Springer Nature journal 40878. It is separate from `../article/`, which remains the source of record for the published preprint and its reproducible publication artifacts.
 
-The [LaTeX working draft](manuscript.tex) and its [PDF](manuscript.pdf) use the official December 2024 Springer Nature template with double spacing, page and line numbers, and alphabetical author–year references. The author-identified draft includes the CMS declarations. The six [simulated reviews](review/round-01-reviewer-report.md) of frozen Draft 01 and the [author response](review/round-01-author-response.md) are recorded. The current draft is within the word limit. Preparation of the double-anonymous package is next.
+The [LaTeX working draft](manuscript.tex) and its [PDF](manuscript.pdf) use the official December 2024 Springer Nature template with double spacing, page and line numbers, and alphabetical author–year references. The author-identified draft includes the CMS declarations. The six [simulated reviews](review/round-01-reviewer-report.md) of frozen Draft 01 and the [author response](review/round-01-author-response.md) are recorded. The current draft is within the word limit. The anonymous review copy and editor-facing drafts are in the [local submission files](SUBMISSION.md#local-submission-files).
 
 Build locally from this directory with `latexmk -pdf -interaction=nonstopmode -halt-on-error manuscript.tex`. The draft carries local copies of the bibliography and the figure and table inputs. The reference and class files come from the [official Springer Nature template package](https://www.springernature.com/gp/authors/campaigns/latex-author-support). The clean build was verified with TeX Live 2024. CMS specifies TeX Live 2021 for its submission system.
 
@@ -112,7 +114,7 @@ The CMS manuscript reports the pooled seven-sector comparison. Year-to-year anal
 - [ ] 5. Revise for journal fit and reduce to no more than 9,000 words, including references.
 - [ ] 6. Prepare the remaining submission materials.
 - [ ] 7. Validate the submission package.
-- [ ] 8. Obtain author approval and submit.
+- [x] 8. Submit the manuscript. The portal confirmed receipt on 4 December 2026.
 
 ### 1. Freeze and verify the evidence base
 
@@ -179,7 +181,7 @@ Completion gate: a clean, internally consistent package passes both repository v
 
 - Present the final manuscript, title page, cover letter, declarations, supplement list, word count, and submission checklist for author approval.
 - Submit only after the author confirms the factual declarations, APC/waiver choice, final title, affiliation, and corresponding-author details.
-- Record the submitted version, date, journal manuscript number, and exact file hashes in `process_log.json` without recording private portal credentials.
+- Record the submitted version and status in `process_log.json`. Keep the portal submission ID and local file checksums in `submission/RECEIPT.md` and its companion checksum list.
 
 ## Proposed directory contents
 

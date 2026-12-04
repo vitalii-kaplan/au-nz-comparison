@@ -1,6 +1,8 @@
 # Comparative Migration Studies submission guide
 
-Checked on 3 December 2026 for an **Original Article**. The [current CMS draft](manuscript.pdf) is 35 pages and approximately **8,237 words**, including references, table text, captions, figure labels and the Additional files descriptions. The count excludes page and line numbers. That leaves about **763 words** below the journal's 9,000-word limit. The immediate priority is a separate title page and a double-anonymous review package.
+**Status on 4 December 2026.** CMS received submission version 1.0 and began technical checks. The local record in `submission/RECEIPT.md` preserves the portal status, submission ID, PDF comparison and file checksums.
+
+Requirements checked on 3 December 2026 for an **Original Article**. The [author-identified working manuscript](manuscript.pdf) is 35 pages and approximately **8,237 words**, including references, table text, captions, figure labels and the Additional files descriptions. The count excludes page and line numbers. That leaves about **763 words** below the journal's 9,000-word limit. The portal-generated anonymous review PDF has 34 pages.
 
 ## Journal requirements
 
@@ -19,9 +21,16 @@ Checked on 3 December 2026 for an **Original Article**. The [current CMS draft](
 
 ## Repository and preprint during review
 
-- **Reviewer-facing files.** Omit the named GitHub URL and its repository citation from Section 3.5, Methods, Data Availability and the review bibliography. Point reviewers to Additional file 6 for the harmonised counts and Additional files 1–5 for the supporting results. Keep the Country-to-Visa source citation and cite earlier research in the third person. Remove the link to the author-identified working PDF from any reviewer-facing copy of the supplementary data guide. If code is shared with reviewers, provide a clean archive and check the files and metadata for identifiers. [Springer Nature double-anonymous submission instructions](https://www.springernature.com/gp/snapp/submitting/how-to-submit/double-anonymous)
+- **Reviewer-facing files.** Omit the repository subsection, the named GitHub URL and its repository citation. Enter the data availability statement in the portal field as instructed there. Cite Additional file 6 for the harmonised counts and Additional files 1–5 for supporting results in the manuscript. Keep the Country-to-Visa source citation and cite earlier research in the third person. Remove the link to the author-identified working PDF from any reviewer-facing copy of the supplementary data guide. If code is shared with reviewers, provide a clean archive and check the files and metadata for identifiers. [Springer Nature double-anonymous submission instructions](https://www.springernature.com/gp/snapp/submitting/how-to-submit/double-anonymous)
 - **Editor-facing materials.** Give the editor the full GitHub URL in an editor-only field or cover letter. Disclose the earlier preprint DOI, licence and difference in scope. Verify file visibility in the signed-in portal before submission. [Springer preprint policy](https://link.springer.com/brands/springer/journal-policies#Preprints)
 - **Author-identified and publication versions.** Keep the full GitHub reference in the author-identified working manuscript. Restore it in the publication version and cite the exact code release or commit where available.
+
+## Local submission files
+
+- Upload `submission/anonymised-manuscript.zip` in the portal's anonymised manuscript field. It contains the editable LaTeX source and its dependencies. The title page, cover letter and six supplementary CSVs go in their separate fields.
+- `submission/reviewer/manuscript.pdf` is the local review PDF. `submission/reviewer/latex/` contains the editable manuscript, review bibliography, template dependencies, seven figure PDFs and editable tables. `submission/reviewer/additional-files/` contains the six CSVs and the review version of the data guide.
+- `submission/editor-only/title-page.pdf` and `submission/editor-only/cover-letter.pdf` are the editor-facing upload files. Their editable LaTeX sources are in the same directory. Use the [working manuscript's declarations](manuscript.tex) for the portal fields and confirm the APC arrangements before submitting. The public guidelines list no signature requirement for either PDF. Follow any separate confirmation the portal requests. [CMS submission guidelines](https://link.springer.com/journal/40878/submission-guidelines#cover-letter)
+- Rebuild the reviewer files from the repository root with `python3 scripts/prepare_cms_review.py`. The working files under `submission/` are local and excluded from Git. Upload only the files requested in the relevant portal fields and check the preview for reviewer visibility.
 
 Run the full reproduction and test command from the repository root.
 

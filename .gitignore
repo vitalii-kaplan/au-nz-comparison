@@ -26,6 +26,7 @@ agents/
 
 # Manuscript working notes that are not publication artifacts.
 article/titles.txt
+article_cms/submission/
 
 # Downloaded Zenodo artifacts and selectively extracted immutable data.
 # Recreate these files using data/README.md.

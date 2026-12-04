@@ -1562,6 +1562,122 @@
         "article_cms/SUBMISSION.md",
         "article_cms/README.md"
       ]
+    },
+    {
+      "id": "077",
+      "date": "2026-12-03",
+      "phase": "cms_double_anonymous_submission_files",
+      "status": "statically_validated",
+      "summary": "Built the local reviewer package and drafted the editor-facing title page and cover letter.",
+      "changes": [
+        "Separated the reviewer-facing LaTeX source, figure PDFs, editable tables, six CSVs and data guide from the editor-facing files.",
+        "Omitted direct author identifiers and the named repository reference from the reviewer package and retained the published data and literature citations.",
+        "Recorded the preprint and GitHub URLs in the cover letter and flagged affiliation and author declarations for confirmation."
+      ],
+      "verification": [
+        "Compiled and visually checked the title page, cover letter and first page of the review manuscript.",
+        "Checked the review source, PDF metadata, hyperlinks, citations and package assets. Verified that the author-identified manuscript and bibliography were unchanged."
+      ],
+      "artifacts": [
+        "article_cms/submission/reviewer/",
+        "article_cms/submission/editor-only/",
+        "article_cms/SUBMISSION.md",
+        "scripts/prepare_cms_review.py"
+      ]
+    },
+    {
+      "id": "078",
+      "date": "2026-12-04",
+      "phase": "cms_title_page_affiliation",
+      "status": "statically_validated",
+      "summary": "Added the author-supplied institutional affiliation and address to the editor-only title page.",
+      "verification": [
+        "Rebuilt the title-page PDF and confirmed the exact supplied wording in the rendered text."
+      ],
+      "artifacts": [
+        "article_cms/submission/editor-only/title-page.tex",
+        "article_cms/submission/editor-only/title-page.pdf",
+        "article_cms/SUBMISSION.md"
+      ]
+    },
+    {
+      "id": "079",
+      "date": "2026-12-04",
+      "phase": "cms_editor_contact_details",
+      "status": "statically_validated",
+      "summary": "Added the author-supplied university email as a second contact in the editor-facing drafts.",
+      "verification": [
+        "Rebuilt the title page and cover letter and verified the new email link in both PDFs."
+      ],
+      "artifacts": [
+        "article_cms/submission/editor-only/title-page.pdf",
+        "article_cms/submission/editor-only/cover-letter.pdf"
+      ]
+    },
+    {
+      "id": "080",
+      "date": "2026-12-04",
+      "phase": "cms_editor_documents_finalised",
+      "status": "statically_validated",
+      "summary": "Finalised the editor-facing title page and cover letter for upload.",
+      "verification": [
+        "Checked the public journal instructions for signature requirements and verified the content and links in both rebuilt PDFs."
+      ],
+      "artifacts": [
+        "article_cms/submission/editor-only/title-page.pdf",
+        "article_cms/submission/editor-only/cover-letter.pdf",
+        "article_cms/SUBMISSION.md"
+      ]
+    },
+    {
+      "id": "081",
+      "date": "2026-12-04",
+      "phase": "cms_anonymised_manuscript_archive",
+      "status": "statically_validated",
+      "summary": "Prepared the anonymised LaTeX ZIP requested by the submission portal.",
+      "verification": [
+        "Rebuilt the anonymous reviewer copy, checked archive integrity and verified that the ZIP contains only the 18 LaTeX build files."
+      ],
+      "artifacts": [
+        "article_cms/submission/anonymised-manuscript.zip",
+        "article_cms/SUBMISSION.md",
+        "scripts/prepare_cms_review.py"
+      ]
+    },
+    {
+      "id": "082",
+      "date": "2026-12-04",
+      "phase": "cms_portal_data_availability",
+      "status": "statically_validated",
+      "summary": "Adjusted the anonymous manuscript to the portal instruction that the data availability statement belongs in the form.",
+      "verification": [
+        "Rebuilt the local reviewer PDF and upload ZIP and verified that the manuscript retains the source citation and cites Additional file 6 without a standalone data availability statement."
+      ],
+      "artifacts": [
+        "article_cms/submission/anonymised-manuscript.zip",
+        "article_cms/submission/reviewer/manuscript.pdf",
+        "article_cms/SUBMISSION.md",
+        "scripts/prepare_cms_review.py"
+      ]
+    },
+    {
+      "id": "083",
+      "date": "2026-12-04",
+      "phase": "cms_submission_received",
+      "status": "empirically_verified",
+      "summary": "Recorded the CMS receipt for version 1.0 and the portal status of technical checks in progress.",
+      "verification": [
+        "Read the status from the author-provided portal screenshot and recorded the submission ID in the local receipt.",
+        "Confirmed that the downloaded 34-page portal PDF matched the local review text and links, with all seven figures, 12 tables and six additional-file references present.",
+        "Verified all 11 local artifact checksums. The receipt screenshot did not establish which separate attachments were uploaded."
+      ],
+      "artifacts": [
+        "article_cms/submission/RECEIPT.md",
+        "article_cms/submission/v1.0-local.sha256",
+        "article_cms/submission/anonymised-manuscript.pdf",
+        "article_cms/SUBMISSION.md",
+        "article_cms/README.md"
+      ]
     }
   ]
 }
