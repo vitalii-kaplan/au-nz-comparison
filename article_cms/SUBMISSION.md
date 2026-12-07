@@ -1,6 +1,8 @@
 # Comparative Migration Studies submission guide
 
-**Status on 4 December 2026.** CMS received submission version 1.0 and began technical checks. The local record in `submission/RECEIPT.md` preserves the portal status, submission ID, PDF comparison and file checksums.
+**Status on 7 December 2026.** CMS returned submission version 1.0 to the submitting author's menu during technical checks and requested an editable manuscript within two days of receipt. The local LaTeX ZIP is complete and passes its archive-integrity check, but the earlier portal evidence did not show whether the ZIP remained attached or was classified as the editable manuscript. Re-upload `submission/anonymised-manuscript.zip` in the manuscript-upload field, inspect the newly compiled PDF, and resubmit without changing anything else. The local record in `submission/RECEIPT.md` preserves the portal status, submission ID, PDF comparison, file checksums and amendment request. The prepared reply is in `submission/TECHNICAL_CHECK_REPLY.md` and has not been sent.
+
+Research Square confirmed enrolment in the optional In Review service for this submission. Posting is unconfirmed. If the author chooses to opt out, the action must occur before posting. See the local receipt for the email record. [Opt-out instructions](https://support.springernature.com/en/support/solutions/articles/6000271849-can-i-opt-out-of-in-review-through-my-research-square-account-)
 
 Requirements checked on 3 December 2026 for an **Original Article**. The [author-identified working manuscript](manuscript.pdf) is 35 pages and approximately **8,237 words**, including references, table text, captions, figure labels and the Additional files descriptions. The count excludes page and line numbers. That leaves about **763 words** below the journal's 9,000-word limit. The portal-generated anonymous review PDF has 34 pages.
 

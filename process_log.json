@@ -1678,6 +1678,53 @@
         "article_cms/SUBMISSION.md",
         "article_cms/README.md"
       ]
+    },
+    {
+      "id": "084",
+      "date": "2026-12-04",
+      "phase": "cms_research_square_enrolment",
+      "status": "statically_validated",
+      "summary": "Recorded the In Review enrolment email for the CMS submission and the pre-posting opt-out option.",
+      "verification": [
+        "Matched the author-supplied email to the local CMS receipt by submission ID and title and checked Springer Nature's opt-out guidance.",
+        "The email confirmed enrolment. Public posting and opt-out were unconfirmed, and the CMS technical-check status was unchanged."
+      ],
+      "artifacts": [
+        "article_cms/submission/RECEIPT.md",
+        "article_cms/SUBMISSION.md"
+      ]
+    },
+    {
+      "id": "085",
+      "date": "2026-12-07",
+      "phase": "cms_editable_manuscript_request",
+      "status": "statically_validated",
+      "summary": "Recorded the CMS technical-check request for an editable manuscript and prepared a post-resubmission reply.",
+      "verification": [
+        "Preserved the distinction between the complete local LaTeX ZIP and the unverified portal attachment inventory for submission version 1.0.",
+        "Verified the archive member list and confirmed with unzip -t that the local ZIP has no compressed-data errors.",
+        "Recorded the journal instruction to change nothing else and marked the portal amendment and email reply as prepared, not submitted or sent."
+      ],
+      "artifacts": [
+        "article_cms/submission/TECHNICAL_CHECK_REPLY.md",
+        "article_cms/submission/RECEIPT.md",
+        "article_cms/SUBMISSION.md"
+      ]
+    },
+    {
+      "id": "086",
+      "date": "2026-12-07",
+      "phase": "cms_author_identified_archive",
+      "status": "empirically_verified",
+      "summary": "Prepared a separate author-identified CMS LaTeX archive from the working manuscript.",
+      "verification": [
+        "Verified ZIP integrity and matched the extracted manuscript source byte for byte to the CMS working source.",
+        "Compiled the extracted archive in a clean directory. The 35-page PDF includes the author name and its extracted text matches the working PDF.",
+        "The archive is available locally. No upload was performed."
+      ],
+      "artifacts": [
+        "article_cms/submission/author-identified-manuscript.zip"
+      ]
     }
   ]
 }
