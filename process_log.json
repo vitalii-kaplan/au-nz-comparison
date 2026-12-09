@@ -1725,6 +1725,87 @@
       "artifacts": [
         "article_cms/submission/author-identified-manuscript.zip"
       ]
+    },
+    {
+      "id": "087",
+      "date": "2026-12-08",
+      "phase": "cms_separate_file_amendment",
+      "status": "empirically_verified",
+      "summary": "Prepared separate anonymised manuscript, figure, table and support files in response to the editor's follow-up.",
+      "verification": [
+        "Used the original review ZIP and adjusted its 14 figure and table references to resolve files in one directory.",
+        "A clean build produced a 34-page PDF with identical layout-preserving extracted text to the prior local review PDF and resolved citations and references.",
+        "The local upload set and email draft are ready. Portal upload and email delivery are pending."
+      ],
+      "artifacts": [
+        "article_cms/submission/separate-upload/",
+        "article_cms/submission/RECEIPT.md",
+        "article_cms/submission/TECHNICAL_CHECK_REPLY.md",
+        "article_cms/SUBMISSION.md"
+      ]
+    },
+    {
+      "id": "088",
+      "date": "2026-12-08",
+      "phase": "cms_flat_review_archive",
+      "status": "statically_validated",
+      "summary": "Packaged the previously compiled anonymised separate-upload files in a flat ZIP.",
+      "verification": [
+        "Checked archive integrity and verified that all 18 entries are at the archive root and match the source files byte for byte."
+      ],
+      "artifacts": [
+        "article_cms/submission/anonymised-manuscript-flat.zip"
+      ]
+    },
+    {
+      "id": "089",
+      "date": "2026-12-08",
+      "phase": "cms_portal_upload_files",
+      "status": "statically_validated",
+      "summary": "Collected the flat anonymised ZIP, seven numbered EPS figures and 12 editable DOCX tables in the portal upload folder.",
+      "verification": [
+        "Validated each EPS with Ghostscript and checked it against the journal's 10 MB limit.",
+        "Matched DOCX table numbering to the review build's LaTeX labels and checked editable table structure and row widths against the LaTeX source.",
+        "Confirmed that the upload ZIP is byte-identical to the validated flat ZIP. Preserved the unpacked source files under flat-latex-source.",
+        "DOCX follows the journal's editable table-object guidance. The signed-in portal's table extensions were unconfirmed."
+      ],
+      "artifacts": [
+        "article_cms/submission/separate-upload/",
+        "article_cms/submission/TECHNICAL_CHECK_REPLY.md",
+        "article_cms/SUBMISSION.md"
+      ]
+    },
+    {
+      "id": "090",
+      "date": "2026-12-08",
+      "phase": "cms_csv_table_upload_files",
+      "status": "statically_validated",
+      "summary": "Replaced the 12 Word upload tables with numbered CSVs at the author's request.",
+      "verification": [
+        "Checked that all 12 UTF-8 CSVs round-trip with their captions, table rows, panel labels and notes.",
+        "Preserved the DOCX originals in docx-table-backup. CSV acceptance in the portal's Tables field is unconfirmed."
+      ],
+      "artifacts": [
+        "article_cms/submission/separate-upload/",
+        "article_cms/submission/TECHNICAL_CHECK_REPLY.md",
+        "article_cms/SUBMISSION.md"
+      ]
+    },
+    {
+      "id": "091",
+      "date": "2026-12-08",
+      "phase": "cms_tiff_figure_upload_files",
+      "status": "statically_validated",
+      "summary": "Replaced the seven separate EPS figure uploads with TIFFs rendered directly from the original PDFs.",
+      "verification": [
+        "Decoded all seven TIFFs and verified 600 dpi, lossless LZW compression and file sizes below 10 MB.",
+        "Preserved the EPS files in eps-figure-backup. The flat manuscript ZIP and CSV tables were retained."
+      ],
+      "artifacts": [
+        "article_cms/submission/separate-upload/",
+        "article_cms/submission/TECHNICAL_CHECK_REPLY.md",
+        "article_cms/SUBMISSION.md"
+      ]
     }
   ]
 }
